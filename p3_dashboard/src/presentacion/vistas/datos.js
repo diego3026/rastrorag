@@ -1,6 +1,7 @@
 /* Capa de PRESENTACIÓN · vistas de datos: carga, calibración y políticas sobre commits reales */
 import UI from "../graficas.js";
 import almacen from "../../datos/almacen.js";
+import { aviso } from "../aviso.js";
 import { estado, cambiar, fijarParametro, exportarEscenario, importarEscenario } from "../../aplicacion/estado.js";
 import { RASTRO, EJEMPLOS, MEDICION, leer, seriesDesfase, calibrar, politicas, puntoOperacion } from "../../aplicacion/servicios.js";
 
@@ -35,7 +36,7 @@ export const datos = {
   render() {
     const ds = estado.datos.desfase;
     $("#tbl-desfase").innerHTML = ds.length ? `<tr><th>serie</th><th class="num">puntos</th><th class="num">D final</th><th></th></tr>` +
-      ds.map((s, i) => `<tr><td>${esc(s.nombre)}</td><td class="num">${s.puntos.length}</td><td class="num">${f(s.puntos[s.puntos.length - 1].D, 3)}</td><td><button class="peq" data-quitar="${i}">Quitar</button></td></tr>`).join("") : "";
+      ds.map((s, i) => `<tr><td>${esc(s.nombre)}</td><td class="num">${s.puntos.length}</td><td class="num">${f(s.puntos[s.puntos.length - 1].D, 3)}</td><td><button class="btn fantasma" data-quitar="${i}">Quitar</button></td></tr>`).join("") : "";
     document.querySelectorAll("[data-quitar]").forEach((b) => b.addEventListener("click", () => cambiar((s) => s.datos.desfase.splice(+b.dataset.quitar, 1))));
     const q = estado.datos.calidad;
     $("#res-calidad").textContent = q ? `Cargados ${q.puntos.length} pares (D, Q) de «${q.nombre}». Ve a Calibración para estimar γ.` : "";
@@ -54,11 +55,11 @@ async function manejar(tipo, archivo) {
   } catch (e) { msg(tipo === "desfase" ? "#msg-desfase" : tipo === "calidad" ? "#msg-calidad" : "#msg-git", false, e.message); }
 }
 function cargarDesfase(txt, nombre) {
-  try { const series = leer.desfase(txt); cambiar((s) => { s.datos.desfase = s.datos.desfase.concat(series); }); msg("#msg-desfase", true, `«${nombre}»: ${series.length} serie(s) cargada(s).`); }
+  try { const series = leer.desfase(txt); cambiar((s) => { s.datos.desfase = s.datos.desfase.concat(series); }); msg("#msg-desfase", true, `«${nombre}»: ${series.length} serie(s) cargada(s).`); aviso("Desfase cargado: ya puedes calibrar c"); }
   catch (e) { msg("#msg-desfase", false, e.message); }
 }
 function cargarCalidad(txt, nombre) {
-  try { const puntos = leer.calidad(txt); cambiar((s) => { s.datos.calidad = { nombre, puntos }; }); msg("#msg-calidad", true, `«${nombre}»: ${puntos.length} pares (D, Q).`); }
+  try { const puntos = leer.calidad(txt); cambiar((s) => { s.datos.calidad = { nombre, puntos }; }); msg("#msg-calidad", true, `«${nombre}»: ${puntos.length} pares (D, Q).`); aviso("Calidad cargada: ya puedes calibrar γ"); }
   catch (e) { msg("#msg-calidad", false, e.message); }
 }
 function usarGit(ej) { gitTmp = { gitlog: ej.gitlog, lstree: ej.lstree, nombre: ej.nombre }; $("#in-t0").value = ej.t0; $("#in-N").value = ""; procesarGit(); }
@@ -67,7 +68,7 @@ function procesarGit() {
     if (!gitTmp.gitlog) throw new Error("Primero carga historial.txt (o usa un ejemplo).");
     const r = leer.git(gitTmp.gitlog, gitTmp.lstree, $("#in-t0").value, $("#in-N").value);
     cambiar((s) => { s.datos.git = { nombre: gitTmp.nombre, gitlog: gitTmp.gitlog, lstree: gitTmp.lstree, t0: r.t0, N: $("#in-N").value || null }; });
-    msg("#msg-git", true, `${gitTmp.nombre}: ${r.commits} commits, ${r.N} archivos en el índice, ${r.dias} días desde ${r.t0}. Listo para Políticas y Calibración.`);
+    aviso(`Historial de ${gitTmp.nombre} listo`); msg("#msg-git", true, `${gitTmp.nombre}: ${r.commits} commits, ${r.N} archivos en el índice, ${r.dias} días desde ${r.t0}. Listo para Políticas y Calibración.`);
   } catch (e) { msg("#msg-git", false, e.message); }
 }
 
@@ -91,9 +92,9 @@ export const calibracion = {
         $("#res-c").innerHTML = `<div class="kpis"><div class="kpi"><div class="v">${fg(r.poisson.c, 3)}</div><div class="l">c ajustado (1/día) · RMSE ${f(r.poisson.rmse, 3)}</div></div>
           <div class="kpi"><div class="v">${f(r.dinf.Dinf, 2)}</div><div class="l">fracción que llega a cambiar D∞ · RMSE ${f(r.dinf.rmse, 3)}</div></div>
           <div class="kpi"><div class="v">${r.rafagas.length}</div><div class="l">ráfagas (saltos ≥ 0,10 en un día)</div></div></div>
-          <div class="fila"><button class="prim peq" id="usar-c">Usar c = ${fg(r.poisson.c, 3)} en el modelo</button></div>
+          <div class="fila"><button class="btn primario" id="usar-c">Usar c = ${fg(r.poisson.c, 3)} en el modelo</button></div>
           <div class="nota">${r.rafagas.length ? `Hay ráfagas: el modelo de Poisson las promedia. Por eso conviene reindexar por umbral medido y no por calendario (ver Políticas).` : `Sin ráfagas grandes en esta serie.`}</div>`;
-        $("#usar-c").addEventListener("click", () => fijarParametro("c", r.poisson.c, "calibrado"));
+        $("#usar-c").addEventListener("click", () => { fijarParametro("c", r.poisson.c, "calibrado"); aviso(`c = ${fg(r.poisson.c, 3)} aplicado al modelo`); });
       } catch (e) { $("#res-c").innerHTML = `<div class="msg err">${esc(e.message)}</div>`; }
     } else { $("#ch-cal-c").innerHTML = ""; $("#res-c").innerHTML = `<div class="veredicto info">Carga una serie en <a href="#datos">Datos</a>.</div>`; }
 
@@ -108,8 +109,8 @@ export const calibracion = {
         $("#res-g").innerHTML = `<div class="kpis"><div class="kpi"><div class="v">${f(g.gamma, 3)}</div><div class="l">γ · IC 95 % [${f(g.ic[0], 3)}; ${f(g.ic[1], 3)}]</div></div>
           <div class="kpi"><div class="v">${f(g.Qstar, 3)}</div><div class="l">Q* (calidad con índice fresco)</div></div><div class="kpi"><div class="v">${f(g.r2, 2)}</div><div class="l">R² · ${g.n} pares</div></div></div>
           <div class="veredicto ${cumple ? "si" : "info"}">Criterio del Hito 1 (ancho del IC &lt; 0,15): ${cumple ? "cumplido" : "aún no"} (ancho = ${f(g.ancho, 3)}).${/SINTETICA/i.test(q.nombre) ? " Ojo: son datos sintéticos de ejemplo, no cuentan como evidencia." : ""}</div>
-          <div class="fila"><button class="prim peq" id="usar-g">Usar γ y Q* en el modelo</button></div>`;
-        $("#usar-g").addEventListener("click", () => { fijarParametro("gamma", g.gamma, "calibrado"); fijarParametro("Qstar", g.Qstar, "calibrado"); });
+          <div class="fila"><button class="btn primario" id="usar-g">Usar γ y Q* en el modelo</button></div>`;
+        $("#usar-g").addEventListener("click", () => { fijarParametro("gamma", g.gamma, "calibrado"); fijarParametro("Qstar", g.Qstar, "calibrado"); aviso(`γ = ${f(g.gamma, 3)} y Q* = ${f(g.Qstar, 3)} aplicados al modelo`); });
       } catch (e) { $("#res-g").innerHTML = `<div class="msg err">${esc(e.message)}</div>`; }
     } else { $("#ch-cal-g").innerHTML = ""; $("#res-g").innerHTML = `<div class="veredicto info">Carga un CSV de calidad (D, Q) en <a href="#datos">Datos</a>. Así se mide γ, el parámetro que hoy es supuesto.</div>`; }
 

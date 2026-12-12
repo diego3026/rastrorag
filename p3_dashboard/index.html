@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brújula RastroRAG · Dashboard v1</title>
-<meta name="claude:search" content="Interactive simulation and data app for deciding when to reindex a code-search RAG index before team trust collapses. Users move sliders, upload their own CSV or git history, calibrate model parameters, compare reindexing policies on real commits, and read verification tests, metrics and a TRL roadmap. Clean light layout with tabbed sections and blue, amber and violet charts.">
+<title>Brújula RastroRAG</title>
+<meta name="claude:search" content="Interactive simulation and data app for deciding when to reindex a code-search RAG index before team trust collapses. A live animated trail of dots fades as the index ages and is renewed on each reindex; users move sliders, upload CSV or git history, calibrate parameters, compare reindexing policies on real commits and read tests and a TRL roadmap. Calm mangrove-green layout with a side navigation rail and amber accents.">
 </head>
 <body>
+<div class="app">
 
-<!-- M1 · Cabecera de Identidad y Propósito -->
-<header class="m1">
-  <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RastroRAG">
+<!-- Riel de navegación (M1: identidad) -->
+<aside class="riel">
+  <a class="marca" href="#inicio" aria-label="RastroRAG, inicio">
+    <span class="marca-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RastroRAG">
   <title>RastroRAG</title>
   <!-- rastro de feromona: puntos que se desvanecen (desfase) y un punto renovado (reindexación) -->
   <circle cx="9"  cy="52" r="3.2" fill="#2A7DB8" opacity="0.14"/>
@@ -20,239 +22,231 @@
   <circle cx="37" cy="21" r="4" fill="#2A7DB8" opacity="0.75"/>
   <circle cx="48" cy="14" r="6.2" fill="#2A7DB8"/>
   <circle cx="48" cy="14" r="10" fill="none" stroke="#B5801E" stroke-width="2.2"/>
-</svg></div>
-  <div class="id">
-    <h1>RastroRAG</h1>
-    <div class="sub">Brújula RastroRAG · RASTRO: Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia · <i>Retrieval Aging Simulator for Tracking Repository Obsolescence</i></div>
+</svg></span>
+    <span><b>RastroRAG</b><small>Brújula para reindexar tu asistente</small></span>
+  </a>
+  <nav id="nav" aria-label="Secciones"></nav>
+  <div class="riel-pie">
+    <span class="sello" id="badge-ver">Verificando…</span>
+    <span class="sello suave" id="badge-trl" title="Nivel de madurez tecnológica con evidencia">TRL 4</span>
+    <span class="sello suave" title="Versión del modelo y de la app">Core 1.0 · App 1.2</span>
+    <button class="btn fantasma" id="btn-reporte">Exportar reporte</button>
   </div>
-  <div class="badges">
-    <span class="badge azul">RastroRAG-Core v1.0.0</span>
-    <span class="badge azul">Brújula RastroRAG v1.1.0</span>
-    <span class="badge azul" id="badge-trl">TRL 4</span>
-    <span class="badge gris" id="badge-ver">Verificando ×2…</span>
-    <button class="peq" id="btn-reporte" title="Exporta un reporte del escenario actual en Markdown">Exportar reporte</button>
-  </div>
-</header>
-<nav class="vistas" id="nav" aria-label="Secciones"></nav>
-
-<div class="contenedor">
-<div class="layout" id="layout">
-
-<!-- M2 · Panel de control (visible en Simulación, Atlas y Versiones) -->
-<aside class="m2" id="panel">
-  <h2><span class="mod">M2</span>Panel de control</h2>
-  <div class="nota">Rangos y unidades desde la ficha del modelo (M0). Los cambios aplican a todas las secciones.</div>
-  <h3>Escenarios</h3>
-  <div class="escenarios" id="escenarios"></div>
-  <button class="prim" id="btn-restaurar" style="width:100%">Restaurar valores nominales (Atlas v1)</button>
-  <h3>Caso</h3>
-  <div class="ctl"><label for="sel-rep">Representación del código</label>
-    <select id="sel-rep"><option value="texto">Texto plano</option><option value="ast">AST</option><option value="grafo">Grafo de código</option></select></div>
-  <div class="ctl"><label for="sel-N">Tamaño del repositorio N (fragmentos)</label>
-    <select id="sel-N"><option value="10000">10.000</option><option value="100000">100.000</option><option value="1000000">1.000.000</option></select>
-    <div class="fuente">Techo Q*: <span class="num" id="lbl-qstar"></span> <span id="lbl-qfuente"></span></div></div>
-  <h3>Parámetros</h3>
-  <div id="sliders"></div>
 </aside>
 
-<main>
-
-<!-- ============ INICIO ============ -->
-<section data-vista="inicio">
-  <div class="hero">
+<div class="escena">
+  <header class="barra">
     <div>
-      <div class="nota" style="margin:0">Declaración de propósito</div>
-      <p class="decl">RastroRAG ayuda a líderes de ingeniería a decidir cuándo reindexar su asistente RAG de código, calculando el desfase máximo que tolera la confianza del equipo antes de abandonarlo.</p>
-      <div class="kpis" id="inicio-kpis"></div>
+      <h1 id="titulo-vista">Inicio</h1>
+      <p id="desc-vista"></p>
     </div>
-    <div class="tarjeta">
-      <h3>Cómo usar esta aplicación</h3>
-      <div class="pasos">
-        <div><b>Explora el modelo</b> en <a href="#simulacion">Simulación</a> y <a href="#atlas">Atlas</a>: mueve θ, c y γ y mira cuándo colapsa la confianza.</div>
-        <div><b>Carga tus datos</b> en <a href="#datos">Datos</a>: un CSV de desfase, un CSV de calidad o el historial de <code>git log</code> de tu repositorio.</div>
-        <div><b>Calibra</b> c y γ en <a href="#calibracion">Calibración</a> y pásalos al modelo con un clic.</div>
-        <div><b>Decide la política</b> en <a href="#politicas">Políticas</a>: umbral frente a calendario sobre tus commits reales.</div>
+  </header>
+
+  <div class="layout" id="layout">
+  <!-- M2 · Consola de parámetros -->
+  <aside class="consola" id="panel">
+    <div class="consola-cab"><h2>Parámetros</h2><span class="ayuda-txt">Aplican en todas las secciones</span></div>
+    <label class="campo-lbl" for="escenarios-sel">Escenario</label>
+    <div class="chips" id="escenarios"></div>
+    <div class="fila2">
+      <div><label class="campo-lbl" for="sel-rep">Representación</label>
+        <select id="sel-rep"><option value="texto">Texto plano</option><option value="ast">AST</option><option value="grafo">Grafo de código</option></select></div>
+      <div><label class="campo-lbl" for="sel-N">Tamaño N</label>
+        <select id="sel-N"><option value="10000">10 mil</option><option value="100000">100 mil</option><option value="1000000">1 millón</option></select></div>
+    </div>
+    <p class="techo">Techo de calidad Q* = <b id="lbl-qstar"></b> <span id="lbl-qfuente"></span></p>
+    <div id="sliders"></div>
+    <button class="btn fantasma ancho" id="btn-restaurar">Restaurar valores del Atlas</button>
+  </aside>
+
+  <main id="principal">
+
+  <!-- ============ INICIO ============ -->
+  <section data-vista="inicio" class="hoja">
+    <div class="hero">
+      <div class="hero-txt">
+        <h2 class="decl">¿Cuántos días aguanta tu índice antes de que el equipo deje de confiar en el asistente?</h2>
+        <p class="lead">RastroRAG modela cómo envejece el índice de un asistente RAG sobre código y cómo responde la confianza del equipo. Te dice cuándo reindexar: ni muy seguido, ni tan tarde que lo abandonen.</p>
+      </div>
+      <figure class="rastro" id="rastro-vivo" aria-label="Animación del índice: los puntos se apagan cuando el código cambia y se renuevan al reindexar">
+        <canvas id="rastro-canvas"></canvas>
+        <figcaption class="rastro-hud">
+          <span id="hud-dia" class="hud-n"></span>
+          <span id="hud-d"></span>
+          <span id="hud-t"></span>
+        </figcaption>
+        <div class="rastro-ctl">
+          <button class="btn icono" id="rv-play" aria-label="Pausar animación">❚❚</button>
+          <label for="rv-theta">Umbral θ</label>
+          <input type="range" id="rv-theta" min="0.40" max="0.60" step="0.005">
+          <output id="rv-theta-v"></output>
+          <div class="seg" role="group" aria-label="Tasa de cambio del código">
+            <button data-c="0.05" class="activo">c supuesto</button><button data-c="0.002">c medido</button>
+          </div>
+        </div>
+      </figure>
+    </div>
+    <div class="cifras" id="inicio-kpis"></div>
+    <div class="tres">
+      <div><h3>Para quién</h3><p>Líderes de ingeniería que mantienen un asistente RAG sobre el código de su equipo.</p></div>
+      <div><h3>Qué decide</h3><p>El umbral de calidad θ que dispara la reindexación, o el desfase máximo que se tolera.</p></div>
+      <div><h3>Cómo empezar</h3><p>Explora la <a href="#simulacion">simulación</a>, carga tu <a href="#datos">historial de git</a> y compara <a href="#politicas">políticas</a> con tus commits.</p></div>
+    </div>
+    <details class="modulos"><summary>Estado de los módulos del Paquete (M0–M9)</summary><div class="estado" id="estado-modulos"></div></details>
+  </section>
+
+  <!-- ============ SIMULACIÓN · M3 ============ -->
+  <section data-vista="simulacion" id="m3" class="hoja">
+    <div class="veredicto" id="veredicto"></div>
+    <div class="cifras" id="kpis"></div>
+    <div class="rejilla2"><div class="chart" id="ch-q"></div><div class="chart" id="ch-t"></div></div>
+    <div class="rejilla2"><div class="chart" id="ch-fase"></div><div class="chart" id="ch-d"></div></div>
+    <p class="metodo" id="metodo"></p>
+  </section>
+
+  <!-- ============ ATLAS · M4 ============ -->
+  <section data-vista="atlas" id="m4" class="hoja">
+    <div class="rejilla2"><div class="chart" id="ch-bif"></div><div class="chart" id="ch-plano"></div></div>
+    <div class="chart angosto" id="ch-q0"></div>
+    <h3 class="sub">Láminas del Atlas</h3>
+    <div class="laminas" id="laminas"></div>
+  </section>
+
+  <!-- ============ VERSIONES · M5 + M0 ============ -->
+  <section data-vista="versiones" id="m5" class="hoja">
+    <div class="fila2">
+      <div><label class="campo-lbl" for="sel-va">Versión A</label><select id="sel-va"></select></div>
+      <div><label class="campo-lbl" for="sel-vb">Versión B</label><select id="sel-vb"></select></div>
+    </div>
+    <label class="check"><input type="checkbox" id="chk-igualar" checked> Igualar el calendario de la literatura al periodo medio de v1</label>
+    <div class="rejilla2"><div class="chart" id="ch-cmp-q"></div><div class="chart" id="ch-cmp-t"></div></div>
+    <div class="rejilla2 fichas" id="cmp-fichas"></div>
+    <h3 class="sub">Registro de versiones (M0)</h3>
+    <p class="nota">Agregar una versión es un bloque <code>register({…})</code> en <code>p1_modelo/rastro_core.js</code>; la app y las pruebas la leen solas.</p>
+    <div class="scroll"><table id="tbl-registro"></table></div>
+  </section>
+
+  <!-- ============ DATOS ============ -->
+  <section data-vista="datos" class="hoja">
+    <p class="aviso-priv">Todo se procesa en tu navegador. Ningún archivo sale de tu equipo.</p>
+    <div class="pasos-datos">
+      <div class="bloque">
+        <h3>Historial de git de tu repositorio</h3>
+        <p class="nota">La fuente más útil: con ella se calcula el desfase real día a día y se comparan políticas. Corre esto en la carpeta del repositorio (ajusta la fecha y la extensión):</p>
+        <pre class="cmd" id="cmd-git">git log --first-parent --reverse --name-status --format="@@%H|%ad" --date=short --since=2025-09-01 -- "*.py" > historial.txt
+git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01 HEAD) | grep "\.py$" > archivos.txt</pre>
+        <div class="fila"><button class="btn fantasma" id="btn-copiar-cmd">Copiar comandos</button></div>
+        <div class="rejilla3">
+          <div class="carga" data-tipo="gitlog"><b>historial.txt</b><span>Arrástralo aquí o</span><input type="file" accept=".txt,.log" id="f-gitlog" aria-label="Elegir historial.txt"></div>
+          <div class="carga" data-tipo="lstree"><b>archivos.txt</b><span>Arrástralo aquí o</span><input type="file" accept=".txt" id="f-lstree" aria-label="Elegir archivos.txt"></div>
+          <div><label class="campo-lbl" for="in-t0">Fecha en que se congeló el índice</label><input type="date" id="in-t0">
+            <label class="campo-lbl" for="in-N">Archivos en el índice (si no cargas archivos.txt)</label><input type="number" id="in-N" min="1" step="1"></div>
+        </div>
+        <div class="fila"><button class="btn primario" id="btn-procesar-git">Procesar historial</button><span class="o">o prueba con</span><button class="btn fantasma" id="ej-flask">flask (real)</button><button class="btn fantasma" id="ej-requests">requests (real)</button></div>
+        <div id="msg-git"></div>
+      </div>
+      <div class="rejilla2">
+        <div class="bloque">
+          <h3>Desfase medido</h3>
+          <p class="nota">CSV con columnas <code>dias,D</code> (opcional <code>serie</code>) o el JSON de la medición. Sirve para calibrar c.</p>
+          <div class="carga" data-tipo="desfase"><span>Arrastra el archivo aquí o</span><input type="file" accept=".csv,.txt,.json" id="f-desfase" aria-label="Elegir archivo de desfase"></div>
+          <div class="fila"><button class="btn fantasma" id="ej-medicion">Usar las 15 ventanas medidas</button></div>
+          <div id="msg-desfase"></div><div class="scroll"><table id="tbl-desfase"></table></div>
+        </div>
+        <div class="bloque">
+          <h3>Calidad frente a desfase</h3>
+          <p class="nota">CSV con columnas <code>D,Q</code>: la calidad de recuperación (por ejemplo recall@5) medida con el índice desfasado D. Así se mide γ.</p>
+          <div class="carga" data-tipo="calidad"><span>Arrastra el archivo aquí o</span><input type="file" accept=".csv,.txt" id="f-calidad" aria-label="Elegir archivo de calidad"></div>
+          <div class="fila"><button class="btn fantasma" id="ej-calidad">Probar con datos sintéticos</button></div>
+          <div id="msg-calidad"></div><p id="res-calidad" class="nota"></p>
+        </div>
+      </div>
+      <div class="bloque">
+        <h3>Escenarios</h3>
+        <p class="nota">Guarda o recupera un juego completo de parámetros para repetir exactamente una cifra.</p>
+        <div class="fila"><button class="btn fantasma" id="btn-exp-esc">Exportar escenario</button><label class="btn fantasma archivo">Importar escenario<input type="file" accept=".json" id="f-escenario"></label><button class="btn fantasma peligro" id="btn-borrar-datos">Borrar datos cargados</button></div>
+        <div id="msg-esc"></div>
       </div>
     </div>
-  </div>
-  <h3>Estado de los módulos M0–M9</h3>
-  <div class="estado" id="estado-modulos"></div>
-  <div class="grid3" style="margin-top:14px">
-    <div class="tarjeta"><h3>Usuario</h3>Líder de ingeniería que mantiene un asistente RAG sobre el código de su equipo.</div>
-    <div class="tarjeta"><h3>Decisión que apoya</h3>Fijar el umbral de calidad θ (o el desfase máximo Dmax) que dispara la reindexación del índice.</div>
-    <div class="tarjeta"><h3>Pregunta Faro</h3>¿Cuántos días puede pasar el índice sin actualizarse antes de que la confianza del equipo colapse?</div>
-  </div>
-</section>
+  </section>
 
-<!-- ============ SIMULACIÓN · M3 ============ -->
-<section data-vista="simulacion" id="m3">
-  <h2><span class="mod">M3</span>Simulación del punto de operación</h2>
-  <div class="veredicto" id="veredicto"></div>
-  <div class="kpis" id="kpis"></div>
-  <div class="grid2"><div class="chart" id="ch-q"></div><div class="chart" id="ch-t"></div></div>
-  <div class="grid2" style="margin-top:10px"><div class="chart" id="ch-fase"></div><div class="chart" id="ch-d"></div></div>
-  <div class="metodo" id="metodo"></div>
-</section>
-
-<!-- ============ ATLAS · M4 ============ -->
-<section data-vista="atlas" id="m4">
-  <h2><span class="mod">M4</span>Atlas embebido</h2>
-  <div class="nota">Diagramas de bifurcación con el punto de operación actual. Curvas analíticas; los puntos son simulación completa (verificación ×2 en vivo).</div>
-  <div class="grid2"><div class="chart" id="ch-bif"></div><div class="chart" id="ch-plano"></div></div>
-  <div class="chart" id="ch-q0" style="margin-top:12px;max-width:720px"></div>
-  <h3>Láminas del Atlas (p2_atlas/)</h3>
-  <div class="laminas" id="laminas"></div>
-</section>
-
-<!-- ============ VERSIONES · M5 + M0 ============ -->
-<section data-vista="versiones" id="m5">
-  <h2><span class="mod">M5</span>Selector y comparador de versiones</h2>
-  <div class="nota">Mismos parámetros y misma condición inicial para las dos versiones.</div>
-  <div class="grid2">
-    <div class="ctl"><label for="sel-va">Versión A</label><select id="sel-va"></select></div>
-    <div class="ctl"><label for="sel-vb">Versión B</label><select id="sel-vb"></select></div>
-  </div>
-  <label style="font-size:13px"><input type="checkbox" id="chk-igualar" checked> Igualar el periodo de calendario I de la literatura al periodo medio de v1</label>
-  <div class="grid2" style="margin-top:8px"><div class="chart" id="ch-cmp-q"></div><div class="chart" id="ch-cmp-t"></div></div>
-  <div class="grid2" id="cmp-fichas"></div>
-</section>
-<section data-vista="versiones" id="m0">
-  <h2><span class="mod">M0</span>Núcleo y registro de versiones</h2>
-  <div class="nota">Cada versión es una función pura rhs(t, x, p) con su ficha. Agregar una versión = un bloque register({…}) en p1_modelo/rastro_core.js; la aplicación y los tests la leen sin más cambios.</div>
-  <div class="scroll"><table id="tbl-registro"></table></div>
-</section>
-
-<!-- ============ DATOS ============ -->
-<section data-vista="datos">
-  <h2><span class="mod capa">D</span>Cargar datos</h2>
-  <div class="nota">Todo se procesa en tu navegador: ningún archivo sale de tu equipo. Lo cargado se recuerda en este navegador.</div>
-  <div class="grid2">
-    <div class="tarjeta">
-      <h3>1 · Desfase medido D(Δ)</h3>
-      <div class="nota">CSV con columnas <code>dias,D</code> (opcional <code>serie</code>), o el JSON <code>data/medicion_c.json</code>. Sirve para calibrar c.</div>
-      <div class="carga" data-tipo="desfase">Arrastra aquí el archivo o elígelo<input type="file" accept=".csv,.txt,.json" id="f-desfase"></div>
-      <div class="fila"><button class="peq" id="ej-medicion">Ejemplo: 15 ventanas medidas (5 repos)</button></div>
-      <div id="msg-desfase"></div><div class="scroll"><table id="tbl-desfase"></table></div>
+  <!-- ============ CALIBRACIÓN ============ -->
+  <section data-vista="calibracion" class="hoja">
+    <div class="rejilla2">
+      <div class="bloque">
+        <h3>Tasa de cambio del código c</h3>
+        <label class="campo-lbl" for="sel-serie">Serie de desfase</label><select id="sel-serie"></select>
+        <div class="chart" id="ch-cal-c"></div>
+        <div id="res-c"></div>
+      </div>
+      <div class="bloque">
+        <h3>Sensibilidad γ y techo Q*</h3>
+        <div class="chart" id="ch-cal-g"></div>
+        <div id="res-g"></div>
+      </div>
     </div>
-    <div class="tarjeta">
-      <h3>2 · Calidad frente a desfase (para γ)</h3>
-      <div class="nota">CSV con columnas <code>D,Q</code>: Q es la calidad de recuperación (p. ej. recall@5) medida con el índice desfasado D.</div>
-      <div class="carga" data-tipo="calidad">Arrastra aquí el archivo o elígelo<input type="file" accept=".csv,.txt" id="f-calidad"></div>
-      <div class="fila"><button class="peq" id="ej-calidad">Ejemplo sintético (no son datos reales)</button></div>
-      <div id="msg-calidad"></div><div id="res-calidad" class="nota"></div>
+    <h3 class="sub">Cómo cambia la decisión</h3>
+    <div class="scroll"><table id="tbl-efecto"></table></div>
+  </section>
+
+  <!-- ============ POLÍTICAS ============ -->
+  <section data-vista="politicas" class="hoja">
+    <div id="pol-vacio" class="vacio"><p>Para comparar políticas necesitas un historial de git.</p><div class="fila"><a class="btn primario" href="#datos">Cargar historial</a></div></div>
+    <div id="pol-cont" hidden>
+      <div class="rejilla3 ctl-pol">
+        <div class="ctl"><label for="s-dmax"><span>Desfase máximo Dmax</span><output id="v-dmax"></output></label><input type="range" id="s-dmax" min="0.02" max="0.9" step="0.005"><small id="f-dmax"></small></div>
+        <div class="ctl"><label for="s-tau2"><span>Separación mínima τ</span><output id="v-tau2"></output></label><input type="range" id="s-tau2" min="0" max="30" step="1"></div>
+        <div class="ctl"><label for="s-ical"><span>Calendario cada I días</span><output id="v-ical"></output></label><input type="range" id="s-ical" min="0" max="180" step="1"><small>0 = mismo número de reindexaciones que el umbral</small></div>
+      </div>
+      <div class="veredicto" id="pol-veredicto"></div>
+      <div class="cifras" id="pol-kpis"></div>
+      <div class="chart" id="ch-pol"></div>
+      <div class="veredicto info" id="pol-alerta"></div>
     </div>
-  </div>
-  <div class="tarjeta" style="margin-top:14px">
-    <h3>3 · Historial de git de tu repositorio (sombra digital)</h3>
-    <div class="nota">En la carpeta de tu repositorio corre estos dos comandos y carga los dos archivos que generan (cambia la fecha y la extensión):</div>
-    <pre class="cmd" id="cmd-git">git log --first-parent --reverse --name-status --format="@@%H|%ad" --date=short --since=2025-09-01 -- "*.py" > historial.txt
-git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01 HEAD) | grep "\.py$" > archivos.txt</pre>
-    <div class="fila"><button class="peq" id="btn-copiar-cmd">Copiar comandos</button></div>
-    <div class="grid3" style="margin-top:8px">
-      <div><label class="nota" for="f-gitlog">historial.txt (git log)</label><div class="carga" data-tipo="gitlog"><input type="file" accept=".txt,.log" id="f-gitlog"></div></div>
-      <div><label class="nota" for="f-lstree">archivos.txt (git ls-tree)</label><div class="carga" data-tipo="lstree"><input type="file" accept=".txt" id="f-lstree"></div></div>
-      <div><div class="ctl"><label for="in-t0">Fecha t0 (índice congelado)</label><input type="date" id="in-t0"></div>
-        <div class="ctl"><label for="in-N">N archivos (solo si no cargas archivos.txt)</label><input type="number" id="in-N" min="1" step="1"></div></div>
+  </section>
+
+  <!-- ============ LITERATURA · M6 ============ -->
+  <section data-vista="literatura" id="m6" class="hoja">
+    <div id="lit-ficha"></div>
+    <h3 class="sub">Desfase medido en 5 repositorios públicos</h3>
+    <p class="nota">Se congeló el índice en una fecha y se midió qué fracción de los archivos había cambiado Δ días después (15 ventanas de 180 días).</p>
+    <div class="rejilla2"><div class="chart" id="ch-datos"></div><div id="datos-resumen"></div></div>
+    <div class="scroll"><table id="tbl-datos"></table></div>
+  </section>
+
+  <!-- ============ MÉTRICAS · M7 ============ -->
+  <section data-vista="metricas" id="m7" class="hoja">
+    <div class="scroll"><table id="tbl-metricas"></table></div>
+    <h3 class="sub">Pruebas automáticas</h3>
+    <div class="scroll"><table id="tbl-tests"><tr><td>Corriendo…</td></tr></table></div>
+  </section>
+
+  <!-- ============ ROADMAP · M8 ============ -->
+  <section data-vista="roadmap" id="m8" class="hoja">
+    <div class="trl" id="trl"></div>
+    <div class="scroll"><table id="tbl-trl"></table></div>
+    <h3 class="sub">Versiones del modelo, de v0 a v3</h3>
+    <div class="scroll"><table id="tbl-roadmap"></table></div>
+  </section>
+
+  <!-- ============ CIENCIA ABIERTA · M9 ============ -->
+  <section data-vista="ciencia" id="m9" class="hoja"><div id="m9-cont"></div></section>
+
+  <!-- ============ ARQUITECTURA ============ -->
+  <section data-vista="arquitectura" class="hoja">
+    <div class="capas" id="capas"></div>
+    <div class="rejilla2">
+      <div class="bloque"><h3>Flujo de datos</h3><p class="nota" id="flujo"></p></div>
+      <div class="bloque"><h3>Cómo extender</h3><p class="nota" id="extender"></p></div>
     </div>
-    <div class="fila"><button class="peq" id="ej-flask">Ejemplo real: flask desde 2025-09-01</button><button class="peq" id="ej-requests">Ejemplo real: requests desde 2025-06-01</button><button class="prim peq" id="btn-procesar-git">Procesar historial</button></div>
-    <div id="msg-git"></div>
+  </section>
+
+  </main>
   </div>
-  <div class="tarjeta" style="margin-top:14px">
-    <h3>4 · Escenarios</h3>
-    <div class="nota">Guarda o recupera un juego completo de parámetros (JSON). Útil para repetir exactamente una cifra del pitch.</div>
-    <div class="fila"><button class="peq" id="btn-exp-esc">Exportar escenario actual</button><input type="file" accept=".json" id="f-escenario" style="max-width:260px"><button class="peq" id="btn-borrar-datos">Borrar datos cargados</button></div>
-    <div id="msg-esc"></div>
-  </div>
-</section>
-
-<!-- ============ CALIBRACIÓN ============ -->
-<section data-vista="calibracion">
-  <h2><span class="mod capa">C</span>Calibración de parámetros con datos</h2>
-  <div class="nota">Ajuste por mínimos cuadrados. Los parámetros calibrados se pueden pasar al modelo con un clic y quedan marcados como «calibrado».</div>
-  <div class="grid2">
-    <div class="tarjeta">
-      <h3>Tasa de cambio c</h3>
-      <div class="ctl"><label for="sel-serie">Serie de desfase</label><select id="sel-serie"></select></div>
-      <div class="chart" id="ch-cal-c"></div>
-      <div id="res-c"></div>
-    </div>
-    <div class="tarjeta">
-      <h3>Sensibilidad γ y techo Q*</h3>
-      <div class="chart" id="ch-cal-g"></div>
-      <div id="res-g"></div>
-    </div>
-  </div>
-  <h3>Efecto de la calibración sobre la decisión</h3>
-  <div class="scroll"><table id="tbl-efecto"></table></div>
-</section>
-
-<!-- ============ POLÍTICAS ============ -->
-<section data-vista="politicas">
-  <h2><span class="mod capa">P</span>Políticas de reindexación sobre commits reales</h2>
-  <div class="nota">Reproduce día a día qué archivos del índice quedaron viejos desde la última reindexación y compara la regla por umbral (RastroRAG) con el calendario (Cho y Garcia-Molina, 2003).</div>
-  <div id="pol-vacio" class="veredicto info">Primero carga un historial de git en <a href="#datos">Datos</a> (o usa uno de los ejemplos reales).</div>
-  <div id="pol-cont" hidden>
-    <div class="grid3">
-      <div class="ctl"><label for="s-dmax"><span>Desfase máximo Dmax</span><span class="num" id="v-dmax"></span></label><input type="range" id="s-dmax" min="0.02" max="0.9" step="0.005"><div class="fuente" id="f-dmax"></div></div>
-      <div class="ctl"><label for="s-tau2"><span>Separación mínima τ (días)</span><span class="num" id="v-tau2"></span></label><input type="range" id="s-tau2" min="0" max="30" step="1"></div>
-      <div class="ctl"><label for="s-ical"><span>Calendario cada I días (0 = mismo n.º de reindexaciones)</span><span class="num" id="v-ical"></span></label><input type="range" id="s-ical" min="0" max="180" step="1"></div>
-    </div>
-    <div class="veredicto" id="pol-veredicto"></div>
-    <div class="kpis" id="pol-kpis"></div>
-    <div class="chart" id="ch-pol"></div>
-    <div class="veredicto info" id="pol-alerta"></div>
-  </div>
-</section>
-
-<!-- ============ LITERATURA · M6 ============ -->
-<section data-vista="literatura" id="m6">
-  <h2><span class="mod">M6</span>Contraste con la literatura y con datos medidos</h2>
-  <div id="lit-ficha"></div>
-  <h3>Desfase medido en 5 repositorios públicos (15 ventanas de 180 días)</h3>
-  <div class="nota">Para cada repositorio se congeló el índice en una fecha t0 y se midió qué fracción de los archivos .py/.java había cambiado Δ días después (historial git, solo primer padre).</div>
-  <div class="grid2"><div class="chart" id="ch-datos"></div><div id="datos-resumen"></div></div>
-  <div class="scroll"><table id="tbl-datos"></table></div>
-</section>
-
-<!-- ============ MÉTRICAS · M7 ============ -->
-<section data-vista="metricas" id="m7">
-  <h2><span class="mod">M7</span>Métricas de desempeño</h2>
-  <div class="scroll"><table id="tbl-metricas"></table></div>
-  <h3>Pruebas automáticas (verificación ×2, contra artefactos y capa de datos)</h3>
-  <div class="scroll"><table id="tbl-tests"><tr><td>Corriendo…</td></tr></table></div>
-</section>
-
-<!-- ============ ROADMAP · M8 ============ -->
-<section data-vista="roadmap" id="m8">
-  <h2><span class="mod">M8</span>Roadmap TRL y evolución del modelo</h2>
-  <div class="trl" id="trl"></div>
-  <div class="scroll"><table id="tbl-trl"></table></div>
-  <h3>Roadmap de versiones v0 → v3</h3>
-  <div class="scroll"><table id="tbl-roadmap"></table></div>
-</section>
-
-<!-- ============ CIENCIA ABIERTA · M9 ============ -->
-<section data-vista="ciencia" id="m9">
-  <h2><span class="mod">M9</span>Ciencia abierta y créditos</h2>
-  <div id="m9-cont"></div>
-</section>
-
-<!-- ============ ARQUITECTURA ============ -->
-<section data-vista="arquitectura">
-  <h2><span class="mod capa">A</span>Arquitectura de la aplicación</h2>
-  <div class="nota">Arquitectura por capas: cada capa solo depende de la de abajo. El dominio no sabe nada de la interfaz, por eso se prueba igual en Node y en el navegador.</div>
-  <div class="capas" id="capas"></div>
-  <div class="grid2" style="margin-top:14px">
-    <div class="tarjeta"><h3>Flujo de datos</h3><div class="nota" id="flujo"></div></div>
-    <div class="tarjeta"><h3>Cómo extender</h3><div class="nota" id="extender"></div></div>
-  </div>
-</section>
-
-</main>
+  <footer class="pie">Un paquete M&amp;S 2026-II, PROTOPIA. Universidad del Magdalena. Código MIT, textos CC BY 4.0.</footer>
 </div>
 </div>
-<footer>un paquete M&amp;S 2026-II · PROTOPIA · Universidad del Magdalena · código MIT · textos CC BY 4.0</footer>
-
+<div class="avisos" id="avisos" aria-live="polite"></div>
 <script type="module" src="./src/main.js"></script>
 </body>
 </html>

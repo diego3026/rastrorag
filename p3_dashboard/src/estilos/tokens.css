@@ -1,9 +1,36 @@
-/* RASTRO · tokens de diseño */
+/* RastroRAG · tokens de diseño v1.2
+ * Paleta tomada del manglar caribeño y del rastro de la arriera:
+ * niebla (fondo), tinta de manglar (texto), laguna (marca y datos propios),
+ * resina (feromona: solo reindexaciones y acciones), coral (abandono), violeta (literatura).
+ */
 :root {
-  --azul: #2A7DB8; --ambar: #B5801E; --violeta: #7C6BB0; --rosa: #C2566B; --verde: #2E8B57;
-  --tinta: #1D2733; --tenue: #5F6B78; --linea: #E2DED5; --fondo: #FAF8F4; --panel: #FFFFFF; --rejilla: #EEEAE2;
-  --azul-10: #2A7DB81A; --ambar-15: #B5801E26; --rosa-10: #C2566B1A; --violeta-10: #7C6BB01A;
-  --texto: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
-  --radio: 10px;
+  --niebla: #F2F5F3;
+  --papel: #FFFFFF;
+  --tinta: #10302A;
+  --tinta-2: #4E6660;
+  --tinta-3: #84978F;
+  --linea: #DCE5E0;
+  --linea-2: #C6D3CC;
+  --laguna: #0E6B66;
+  --laguna-2: #15918A;
+  --laguna-10: #0E6B6614;
+  --laguna-20: #0E6B6629;
+  --resina: #E0A13A;
+  --resina-15: #E0A13A26;
+  --coral: #D24B5A;
+  --coral-10: #D24B5A17;
+  --violeta: #6A5AA6;
+  --violeta-10: #6A5AA614;
+  --hoja: #2F8A5B;
+  --rejilla: #E8EEEA;
+  --texto: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --r-grande: 18px;
+  --r-medio: 10px;
+  --r-chico: 6px;
+  --sombra: 0 1px 0 #10302A0A, 0 8px 24px -16px #10302A40;
+  /* compatibilidad con las vistas */
+  --azul: var(--laguna); --ambar: var(--resina); --rosa: var(--coral); --verde: var(--hoja); --tenue: var(--tinta-2);
+  --fondo: var(--niebla); --panel: var(--papel); --radio: var(--r-medio);
+  --azul-10: var(--laguna-10); --ambar-15: var(--resina-15); --rosa-10: var(--coral-10); --violeta-10: #6A5AA614;
 }

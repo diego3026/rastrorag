@@ -93,7 +93,7 @@ export const roadmap = {
 export const ciencia = {
   render() {
     $("#m9-cont").innerHTML = `<div class="grid2"><div>
-      <h3>Cómo citar</h3><pre class="eq">Oñate Acuña, D. D. (2026). RastroRAG: Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia para RAG (versión 1.1.0) [Software]. Maestría en Ingeniería, Universidad del Magdalena.</pre>
+      <h3>Cómo citar</h3><pre class="eq">Oñate Acuña, D. D. (2026). RastroRAG: Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia para RAG (versión 1.2.0) [Software]. Maestría en Ingeniería, Universidad del Magdalena.</pre>
       <div class="nota">Metadatos en <code>CITATION.cff</code> y <code>.zenodo.json</code>.</div>
       <h3>Licencia</h3><div class="nota">Código: MIT. Textos y figuras: CC BY 4.0.</div>
       <h3>Repositorio y DOI</h3><div class="nota">Repositorio público en GitHub: <b>por publicar</b>. DOI: se obtiene archivando la versión 1.1.0 en Zenodo con la integración GitHub → Zenodo. <b>Pendiente.</b></div>

@@ -1,6 +1,10 @@
 /* Brújula RastroRAG · punto de entrada
  * Arranca la app: monta controles, navegación y suscripciones, y corre las pruebas para la insignia «Verificado ×2».
  */
+import "@fontsource/schibsted-grotesk/latin-400.css";
+import "@fontsource/schibsted-grotesk/latin-600.css";
+import "@fontsource/schibsted-grotesk/latin-800.css";
+import "@fontsource/jetbrains-mono/latin-400.css";
 import "./estilos/tokens.css";
 import "./estilos/app.css";
 import UI from "./presentacion/graficas.js";
@@ -8,12 +12,14 @@ import almacen from "./datos/almacen.js";
 import { estado, suscribir, aplicarEscenario, exportarEscenario } from "./aplicacion/estado.js";
 import { puntoOperacion, politicas } from "./aplicacion/servicios.js";
 import { montarNav, actual } from "./presentacion/router.js";
+import { rastroVivo } from "./presentacion/rastro_vivo.js";
+import { aviso } from "./presentacion/aviso.js";
 import { panel, simulacion, atlas, versiones } from "./presentacion/vistas/modelo.js";
 import { datos, calibracion, politicasVista } from "./presentacion/vistas/datos.js";
 import { inicio, literatura, metricas, roadmap, ciencia, arquitectura } from "./presentacion/vistas/paquete.js";
 
 const VISTA_RENDER = {
-  inicio: () => inicio.render(),
+  inicio: () => { inicio.render(); rastroVivo.render(); },
   simulacion: () => simulacion.render(),
   atlas: (lento) => atlas.render(lento),
   versiones: () => versiones.render(),
@@ -31,12 +37,14 @@ let tmr = null;
 function redibujar() {
   panel.render();
   const id = actual();
+  if (id !== "inicio") rastroVivo.detener();
   try { VISTA_RENDER[id](false); } catch (e) { console.error(e); }
   clearTimeout(tmr);
   tmr = setTimeout(() => { if (id === "atlas" || id === "metricas") try { VISTA_RENDER[id](true); } catch (e) { console.error(e); } }, 300);
 }
 
 panel.montar();
+rastroVivo.montar();
 versiones.montar(redibujar);
 datos.montar();
 calibracion.montar(redibujar);
@@ -44,12 +52,15 @@ politicasVista.montar(redibujar);
 suscribir(redibujar);
 montarNav(redibujar);
 aplicarEscenario("nominal");
+// redibujar las gráficas al cambiar el ancho de la ventana (se dibujan al ancho real)
+let anchoPrev = innerWidth, tmrRes = null;
+addEventListener("resize", () => { if (Math.abs(innerWidth - anchoPrev) < 40) return; anchoPrev = innerWidth; clearTimeout(tmrRes); tmrRes = setTimeout(redibujar, 200); });
 
 // Insignia «Verificado ×2»: depende de que pasen todas las pruebas
 setTimeout(() => {
   const t = metricas.pruebas(), ok = t.modelo.concat(t.datos).every((r) => r.ok);
   const b = document.querySelector("#badge-ver");
-  b.textContent = ok ? "Verificado ×2 ✓" : "Verificación ×2 falla"; b.className = "badge " + (ok ? "verde" : "rosa");
+  b.textContent = ok ? "Verificado ×2 ✓" : "Verificación ×2 falla"; b.className = "sello " + (ok ? "ok" : "mal"); b.title = ok ? "Las 13 pruebas automáticas pasan" : "Alguna prueba falla: revisa Métricas y pruebas";
 }, 150);
 
 // Reporte del escenario en Markdown (para el pitch y la due diligence)
@@ -63,5 +74,5 @@ document.querySelector("#btn-reporte").addEventListener("click", async () => {
     ...(pol ? ["## Políticas sobre commits reales", `- ${g.nombre} desde ${pol.prep.t0}, ${pol.prep.N} archivos, Dmax = ${f(an.DmaxT, 3)}`, `- Umbral: ${pol.umbral.reindexaciones} reindexaciones, ${pol.umbral.diasEncima} días sobre Dmax`, `- Calendario cada ${f(pol.I, 0)} días: ${pol.calendario.reindexaciones} reindexaciones, ${pol.calendario.diasEncima} días sobre Dmax`, ""] : []),
     "## Escenario reproducible (JSON)", "```json", exportarEscenario(), "```"].join("\n");
   const r = await almacen.exportar("reporte_rastrorag.md", md, "text/markdown");
-  const b = document.querySelector("#btn-reporte"); b.textContent = r === "copiado" ? "Reporte copiado ✓" : "Reporte descargado ✓"; setTimeout(() => (b.textContent = "Exportar reporte"), 2500);
+  aviso(r === "copiado" ? "Reporte copiado al portapapeles" : "Reporte descargado");
 });

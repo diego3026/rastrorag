@@ -1,6 +1,15 @@
 # CHANGELOG
 Formato semver (Agregado, Cambiado, Corregido).
 
+## [1.2.0] · 2026-12-12 · Rediseño de la interfaz
+### Cambiado
+- Identidad visual propia (manglar caribeño + rastro de la arriera): paleta laguna/resina/coral, tipografía Schibsted Grotesk incrustada (funciona sin internet).
+- Riel de navegación lateral con iconos y grupos; consola de parámetros con explicaciones en lenguaje simple.
+- Gráficas dibujadas al ancho real, con cursor y valores al pasar el mouse.
+### Agregado
+- «Rastro vivo»: animación del índice que se apaga con los cambios del código y se renueva en cada reindexación, movida por la simulación real y controlable (θ y c).
+- Avisos que confirman cada acción (calibrar, cargar, escenarios).
+
 ## [1.1.0] · 2026-12-12 · Brújula RastroRAG como aplicación por capas
 ### Agregado
 - App con Vite 6 y arquitectura por capas (presentación, aplicación, dominio, datos), 12 secciones navegables.

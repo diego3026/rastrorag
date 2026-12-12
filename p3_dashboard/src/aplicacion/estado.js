@@ -5,12 +5,12 @@ import RASTRO from "../../../p1_modelo/rastro_core.js";
 import almacen from "../datos/almacen.js";
 
 export const ESCENARIOS = [
-  { id: "nominal", nombre: "Nominal del Atlas (c = 0,05 supuesto)", set: {} },
-  { id: "medido", nombre: "c medido en GitHub (mediana 0,002/día)", set: { c: 0.002 } },
-  { id: "rafaga", nombre: "Ventana con ráfaga (fastapi, c = 0,0156)", set: { c: 0.0156 } },
-  { id: "quincenal", nombre: "Presupuesto: reindexar cada 14 días como mínimo", set: { tau: 14 } },
-  { id: "texto", nombre: "Texto plano con N = 100.000", set: {}, ctx: { rep: "texto", N: 1e5 } },
-  { id: "pequeno", nombre: "Repositorio pequeño (grafo, N = 10.000)", set: {}, ctx: { rep: "grafo", N: 1e4 } },
+  { id: "nominal", nombre: "Atlas (c supuesto)", set: {} },
+  { id: "medido", nombre: "c medido", set: { c: 0.002 } },
+  { id: "rafaga", nombre: "Ráfaga", set: { c: 0.0156 } },
+  { id: "quincenal", nombre: "Cada 14 días", set: { tau: 14 } },
+  { id: "texto", nombre: "Texto plano", set: {}, ctx: { rep: "texto", N: 1e5 } },
+  { id: "pequeno", nombre: "Repo pequeño", set: {}, ctx: { rep: "grafo", N: 1e4 } },
 ];
 
 const guardado = almacen.leer("estado", null);

@@ -2,10 +2,22 @@
 import UI from "../graficas.js";
 import { estado, ESCENARIOS, aplicarEscenario, fijarParametro, fijarCaso } from "../../aplicacion/estado.js";
 import { RASTRO, puntoOperacion, bifurcacion, compararVersiones } from "../../aplicacion/servicios.js";
+import { aviso } from "../aviso.js";
 
 const { C, f, fg, esc, chart } = UI;
 const $ = (s) => document.querySelector(s);
 const ORDEN = ["c", "theta", "gamma", "tau", "q0", "a", "b", "eps", "I"];
+const AYUDA = {
+  c: "Qué tan rápido cambia el código: fracción de archivos que queda vieja por día. Medida en 5 repositorios: 0,002.",
+  theta: "Tu decisión: cuando la calidad cae hasta θ, se reindexa. Más alto = reindexar más seguido.",
+  gamma: "Cuánto empeoran las respuestas por cada punto de desfase. Hoy es un supuesto: mídelo en Calibración.",
+  tau: "Lo mínimo que debe pasar entre dos reindexaciones (presupuesto de cómputo o de tiempo).",
+  q0: "La calidad mínima que el equipo acepta. Por debajo, la confianza empieza a caer.",
+  a: "Qué tan rápido gana confianza el equipo cuando la calidad supera lo que espera.",
+  b: "Freno de la confianza: impide que crezca sin límite.",
+  eps: "Gente nueva que prueba el asistente aunque nadie se lo recomiende.",
+  I: "Solo para el modelo de la literatura: cada cuántos días se refresca por calendario.",
+};
 const P = RASTRO.PARAMS;
 const pos = (k, v) => (P[k].log ? (Math.log(v) - Math.log(P[k].min)) / (Math.log(P[k].max) - Math.log(P[k].min)) : (v - P[k].min) / (P[k].max - P[k].min));
 const val = (k, s) => (P[k].log ? Math.exp(Math.log(P[k].min) + s * (Math.log(P[k].max) - Math.log(P[k].min))) : P[k].min + s * (P[k].max - P[k].min));
@@ -14,12 +26,12 @@ export const fmtP = (k, v) => (k === "eps" ? v.toExponential(1).replace(".", ","
 // ---------- M2 · Panel de control ----------
 export const panel = {
   montar() {
-    $("#sliders").innerHTML = ORDEN.map((k) => `<div class="ctl"><label for="s-${k}"><span>${P[k].nombre}</span><span class="num" id="v-${k}"></span></label>
-      <input type="range" id="s-${k}" min="0" max="1000" step="1"><div class="rango"><span>${fmtP(k, P[k].min)} ${P[k].u}</span><span>${fmtP(k, P[k].max)} ${P[k].u}</span></div><div class="fuente" id="fu-${k}">${P[k].fuente}</div></div>`).join("");
+    $("#sliders").innerHTML = ORDEN.map((k) => `<div class="ctl"><label for="s-${k}"><span class="nombre">${P[k].nombre}<span class="ayuda-i" tabindex="0" role="note" aria-label="${AYUDA[k]}">i<span class="burbuja">${AYUDA[k]}</span></span></span><span class="val" id="v-${k}"></span></label>
+      <input type="range" id="s-${k}" min="0" max="1000" step="1"><div class="rango"><span>${fmtP(k, P[k].min)}</span><span>${fmtP(k, P[k].max)}${P[k].u === "—" ? "" : " " + P[k].u}</span></div><div class="fuente" id="fu-${k}"></div></div>`).join("");
     ORDEN.forEach((k) => $("#s-" + k).addEventListener("input", (e) => fijarParametro(k, val(k, e.target.value / 1000))));
     $("#escenarios").innerHTML = ESCENARIOS.map((e) => `<button data-e="${e.id}">${e.nombre}</button>`).join("");
-    document.querySelectorAll("#escenarios button").forEach((b) => b.addEventListener("click", () => aplicarEscenario(b.dataset.e)));
-    $("#btn-restaurar").addEventListener("click", () => aplicarEscenario("nominal"));
+    document.querySelectorAll("#escenarios button").forEach((b) => b.addEventListener("click", () => { aplicarEscenario(b.dataset.e); aviso(`Escenario: ${b.textContent}`); }));
+    $("#btn-restaurar").addEventListener("click", () => { aplicarEscenario("nominal"); aviso("Valores del Atlas restaurados"); });
     $("#sel-rep").addEventListener("change", (e) => fijarCaso(e.target.value, estado.ctx.N));
     $("#sel-N").addEventListener("change", (e) => fijarCaso(estado.ctx.rep, +e.target.value));
   },
@@ -27,12 +39,12 @@ export const panel = {
     const p = estado.p;
     ORDEN.forEach((k) => {
       $("#s-" + k).value = Math.round(pos(k, p[k]) * 1000);
-      $("#v-" + k).textContent = fmtP(k, p[k]) + " " + P[k].u;
-      $("#fu-" + k).innerHTML = estado.fuentes[k] ? `<b style="color:var(--verde)">calibrado con tus datos</b> · ${P[k].fuente}` : P[k].fuente;
+      $("#v-" + k).textContent = fmtP(k, p[k]) + (P[k].u === "—" ? "" : " " + P[k].u);
+      $("#fu-" + k).innerHTML = estado.fuentes[k] ? `<b>Calibrado con tus datos</b>` : "";
     });
     $("#sel-rep").value = estado.ctx.rep; $("#sel-N").value = String(estado.ctx.N);
     $("#lbl-qstar").textContent = f(p.Qstar, 4);
-    $("#lbl-qfuente").innerHTML = estado.fuentes.Qstar ? `<b style="color:var(--verde)">(calibrado)</b>` : "(techo v0)";
+    $("#lbl-qfuente").textContent = estado.fuentes.Qstar ? "(calibrado)" : "";
     document.querySelectorAll("#escenarios button").forEach((b) => b.classList.toggle("activo", b.dataset.e === estado.escenario));
   },
 };
@@ -73,25 +85,25 @@ export const atlas = {
     const celdas = [], nx = 70, ny = 48, l0 = Math.log10(0.0003), l1 = 0;
     for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) {
       const c0 = 10 ** (l0 + (i / nx) * (l1 - l0)), c1 = 10 ** (l0 + ((i + 1) / nx) * (l1 - l0)), t0 = 0.30 + (j / ny) * 0.32, t1 = 0.30 + ((j + 1) / ny) * 0.32;
-      celdas.push({ x0: c0, x1: c1, y0: t0, y1: t1, color: RASTRO.analitica({ ...p, c: Math.sqrt(c0 * c1), theta: (t0 + t1) / 2 }).adopta ? "#2A7DB824" : "#C2566B1C" });
+      celdas.push({ x0: c0, x1: c1, y0: t0, y1: t1, color: RASTRO.analitica({ ...p, c: Math.sqrt(c0 * c1), theta: (t0 + t1) / 2 }).adopta ? "#0E6B6622" : "#D24B5A1A" });
     }
     const cs = []; for (let k = 0; k <= 200; k++) cs.push(10 ** (l0 + (k / 200) * (l1 - l0)));
     chart($("#ch-plano"), { titulo: "A4 · Plano de dos parámetros (c, θ)", xlog: true, xlim: [0.0003, 1], ylim: [0.30, 0.62], xlabel: "tasa de cambio del código c (1/día, escala log)", ylabel: "θ",
-      celdas, bandas: [{ eje: "x", a: 0.0012, b: 0.0031, color: "#B5801E30" }],
+      celdas, bandas: [{ eje: "x", a: 0.0012, b: 0.0031, color: "#E0A13A33" }],
       series: [{ x: cs, y: cs.map((c) => RASTRO.analitica({ ...p, c }).thetaP), color: C.ambar, dash: "6 4" }, { x: cs, y: cs.map(() => an.thetaB), color: C.tenue, dash: "3 3", ancho: 1.2 }],
       vlineas: [{ x: an.cStar, color: C.rosa, label: "c*" }, { x: 0.05, color: C.tenue, label: "supuesto 0,05", fila: 2 }],
       puntos: [{ x: p.c, y: p.theta, color: C.tinta, r: 5.5, label: "operación" }],
-      leyenda: [{ color: "#2A7DB8", label: "región de adopción" }, { color: "#C2566B", label: "abandono" }, { color: C.ambar, label: "θ_P(c) y banda de c medido (P25–P75)" }, { color: C.tenue, label: "θ_B" }] });
+      leyenda: [{ color: "#0E6B66", label: "región de adopción" }, { color: "#D24B5A", label: "abandono" }, { color: C.ambar, label: "θ_P(c) y banda de c medido (P25–P75)" }, { color: C.tenue, label: "θ_B" }] });
     // A3 · plano (q0, θ) suave
     const cel3 = [], qx = 50, qy = 48;
     for (let i = 0; i < qx; i++) for (let j = 0; j < qy; j++) {
       const a0 = 0.50 + (i / qx) * 0.12, a1 = 0.50 + ((i + 1) / qx) * 0.12, t0 = 0.36 + (j / qy) * 0.26, t1 = 0.36 + ((j + 1) / qy) * 0.26;
-      cel3.push({ x0: a0, x1: a1, y0: t0, y1: t1, color: RASTRO.analitica({ ...p, q0: (a0 + a1) / 2, theta: (t0 + t1) / 2 }).adopta ? "#2A7DB824" : "#C2566B1C" });
+      cel3.push({ x0: a0, x1: a1, y0: t0, y1: t1, color: RASTRO.analitica({ ...p, q0: (a0 + a1) / 2, theta: (t0 + t1) / 2 }).adopta ? "#0E6B6622" : "#D24B5A1A" });
     }
     const qs = []; for (let q = 0.50; q <= 0.6201; q += 0.002) qs.push(q);
     chart($("#ch-q0"), { titulo: "A3 · Codim 2 suave (q0, θ): cuanto más exige el equipo, más seguido hay que reindexar", xlim: [0.50, 0.62], ylim: [0.36, 0.62], xlabel: "q0: calidad mínima que exige el equipo", ylabel: "θ",
       celdas: cel3, series: [{ x: qs, y: qs.map((q) => RASTRO.analitica({ ...p, q0: q }).thetaT), color: C.tinta }], puntos: [{ x: p.q0, y: p.theta, color: C.ambar, r: 5.5, label: "operación" }],
-      leyenda: [{ color: C.tinta, label: "θ_T(q0): Q̄ = q0" }, { color: "#2A7DB8", label: "adopción" }, { color: "#C2566B", label: "abandono" }] });
+      leyenda: [{ color: C.tinta, label: "θ_T(q0): Q̄ = q0" }, { color: "#0E6B66", label: "adopción" }, { color: "#D24B5A", label: "abandono" }] });
     $("#laminas").innerHTML = [["A1", "Codim-1 suave en q0 (transcrítica)", "MS26_E11_Atlas_A1_A2_codim1.m"], ["A2", "Codim-1 no suave en θ (frontera)", "MS26_E11_Atlas_A1_A2_codim1.m"], ["A3", "Codim-2 suave (q0, θ) · error ×2 = 1e-3", "MS26_E11_Atlas_A3_codim2_suave.m"],
       ["A4", "Plano (c, θ) codim-2", "MS26_E11_Atlas_A4_codim2.m"], ["A5", "Galería de regímenes", "MS26_E11_Atlas_A5_galeria.m"], ["A7", "Lámina Faro: días máximos", "MS26_E11_Atlas_A7_faro.m"]]
       .map(([i, n, fl]) => `<span title="${fl}"><b>${i}</b> v1 · ${n}</span>`).join("");
