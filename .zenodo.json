@@ -1,0 +1,11 @@
+{
+  "title": "RastroRAG: Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia para RAG",
+  "description": "Modelo híbrido del desfase de un índice RAG sobre repositorios de código y de la confianza del equipo, con reindexación por umbral. Incluye Atlas de bifurcaciones verificado ×2, medición de la tasa de cambio en 5 repositorios públicos y una aplicación web para simular, calibrar con datos propios y comparar políticas de reindexación sobre el historial git. Paquete técnico-científico del curso Modelado y Simulación 2026-II, Maestría en Ingeniería, Universidad del Magdalena.",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "license": "MIT",
+  "creators": [{ "name": "Oñate Acuña, Diego David", "affiliation": "Universidad del Magdalena" }],
+  "keywords": ["retrieval-augmented generation", "RAG", "reindexación", "sistemas híbridos", "bifurcaciones", "confianza en la automatización", "modelado y simulación"],
+  "language": "spa",
+  "related_identifiers": [{ "identifier": "10.1145/958942.958945", "relation": "references", "scheme": "doi" }]
+}

@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brújula RastroRAG · Dashboard v1</title>
+<meta name="claude:search" content="Interactive simulation and data app for deciding when to reindex a code-search RAG index before team trust collapses. Users move sliders, upload their own CSV or git history, calibrate model parameters, compare reindexing policies on real commits, and read verification tests, metrics and a TRL roadmap. Clean light layout with tabbed sections and blue, amber and violet charts.">
+  <script type="module" crossorigin>(function(){const t=document.createElement("link").relList;if(t&&t.supports&&t.supports("modulepreload"))return;for(const m of document.querySelectorAll('link[rel="modulepreload"]'))n(m);new MutationObserver(m=>{for(const r of m)if(r.type==="childList")for(const h of r.addedNodes)h.tagName==="LINK"&&h.rel==="modulepreload"&&n(h)}).observe(document,{childList:!0,subtree:!0});function a(m){const r={};return m.integrity&&(r.integrity=m.integrity),m.referrerPolicy&&(r.referrerPolicy=m.referrerPolicy),m.crossOrigin==="use-credentials"?r.credentials="include":m.crossOrigin==="anonymous"?r.credentials="omit":r.credentials="same-origin",r}function n(m){if(m.ep)return;m.ep=!0;const r=a(m);fetch(m.href,r)}})();const m0=(()=>{const e={azul:"#2A7DB8",ambar:"#B5801E",violeta:"#7C6BB0",rosa:"#C2566B",tinta:"#1D2733",tenue:"#5F6B78",rejilla:"#EEEAE2",verde:"#2E8B57"},t=(b,d=2)=>b===1/0?"∞":b==null||!isFinite(b)?"—":b.toFixed(d).replace(".",","),a=(b,d=3)=>b===1/0?"∞":b==null||!isFinite(b)?"—":(+b.toPrecision(d)).toString().replace(".",","),n=b=>String(b).replace(/[&<>"']/g,d=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[d]);function m(b,d,u){const c=d-b;if(c<=0)return[b];const s=c/u,p=Math.pow(10,Math.floor(Math.log10(s))),f=s/p,g=(f>=7.5?10:f>=3.5?5:f>=1.5?2:1)*p,T=[];for(let v=Math.ceil(b/g-1e-9)*g;v<=d+1e-9*c;v+=g)T.push(+v.toFixed(10));return T}let r=0;function h(b,d){if(!b)return;const u=620,c=d.h||250,s={l:50,r:14,t:10,b:38},p=d.xlog?Math.log10:l=>l,[f,g]=d.xlim,[T,v]=d.ylim,o=l=>s.l+(p(l)-p(f))/(p(g)-p(f))*(u-s.l-s.r),i=l=>c-s.b-(l-T)/(v-T)*(c-s.t-s.b),y="cl"+r++;let x=`<svg viewBox="0 0 ${u} ${c}" role="img" aria-label="${n(d.titulo||"")}"><defs><clipPath id="${y}"><rect x="${s.l}" y="${s.t}" width="${u-s.l-s.r}" height="${c-s.t-s.b}"/></clipPath></defs>`;(d.celdas||[]).forEach(l=>{x+=`<rect x="${o(l.x0)}" y="${i(l.y1)}" width="${Math.max(0,o(l.x1)-o(l.x0))+.5}" height="${Math.max(0,i(l.y0)-i(l.y1))+.5}" fill="${l.color}"/>`}),(d.bandas||[]).forEach(l=>{l.eje==="x"?x+=`<rect x="${o(l.a)}" y="${s.t}" width="${o(l.b)-o(l.a)}" height="${c-s.t-s.b}" fill="${l.color}"/>`:x+=`<rect x="${s.l}" y="${i(l.b)}" width="${u-s.l-s.r}" height="${i(l.a)-i(l.b)}" fill="${l.color}"/>`});const _=d.xlog?(()=>{const l=[];for(let D=Math.ceil(Math.log10(f));D<=Math.floor(Math.log10(g));D++)l.push(Math.pow(10,D));return l})():m(f,g,6),k=m(T,v,5);_.forEach(l=>{x+=`<line x1="${o(l)}" x2="${o(l)}" y1="${s.t}" y2="${c-s.b}" stroke="${e.rejilla}"/><text x="${o(l)}" y="${c-s.b+14}" font-size="11" text-anchor="middle" fill="${e.tenue}">${d.xlog?a(l,1):a(l,4)}</text>`}),k.forEach(l=>{x+=`<line x1="${s.l}" x2="${u-s.r}" y1="${i(l)}" y2="${i(l)}" stroke="${e.rejilla}"/><text x="${s.l-6}" y="${i(l)+4}" font-size="11" text-anchor="end" fill="${e.tenue}">${a(l,4)}</text>`}),x+=`<rect x="${s.l}" y="${s.t}" width="${u-s.l-s.r}" height="${c-s.t-s.b}" fill="none" stroke="#cfcac0"/>`,x+=`<text x="${(s.l+u-s.r)/2}" y="${c-4}" font-size="12" text-anchor="middle" fill="${e.tinta}">${n(d.xlabel||"")}</text>`,x+=`<text transform="translate(13 ${(s.t+c-s.b)/2}) rotate(-90)" font-size="12" text-anchor="middle" fill="${e.tinta}">${n(d.ylabel||"")}</text>`,x+=`<g clip-path="url(#${y})">`,(d.hlineas||[]).forEach(l=>{isFinite(l.y)&&(x+=`<line x1="${s.l}" x2="${u-s.r}" y1="${i(l.y)}" y2="${i(l.y)}" stroke="${l.color}" stroke-dasharray="5 4" stroke-width="1.3"/><text x="${u-s.r-4}" y="${i(l.y)-4}" font-size="11" text-anchor="end" fill="${l.color}">${n(l.label||"")}</text>`)}),(d.vlineas||[]).forEach(l=>{!isFinite(l.x)||l.x<f||l.x>g||(x+=`<line x1="${o(l.x)}" x2="${o(l.x)}" y1="${s.t}" y2="${c-s.b}" stroke="${l.color}" stroke-dasharray="${l.solida?"none":"5 4"}" stroke-width="${l.ancho||1.3}" opacity="${l.op||1}"/>${l.label?`<text x="${o(l.x)+4}" y="${s.t+13+(l.fila||0)*13}" font-size="11" fill="${l.color}">${n(l.label)}</text>`:""}`)}),(d.series||[]).forEach(l=>{const D=l.x.length,q=Math.max(1,Math.floor(D/1600));let S="",K=null;for(let F=0;F<D;F+=F+q<D?q:1){const J=l.x[F],Y=l.y[F];if(!(!isFinite(Y)||!isFinite(J)||d.xlog&&J<=0)&&(l.escalon&&K!==null&&(S+="L"+o(J).toFixed(1)+" "+i(K).toFixed(1)),S+=(S?"L":"M")+o(J).toFixed(1)+" "+i(Y).toFixed(1),K=Y,F===D-1))break}x+=`<path d="${S}" fill="none" stroke="${l.color}" stroke-width="${l.ancho||1.8}" ${l.dash?`stroke-dasharray="${l.dash}"`:""} opacity="${l.op||1}" stroke-linejoin="round"/>`}),(d.puntos||[]).forEach(l=>{!isFinite(l.x)||!isFinite(l.y)||(x+=`<circle cx="${o(l.x)}" cy="${i(l.y)}" r="${l.r||3.5}" fill="${l.relleno||l.color}" stroke="${l.color}" stroke-width="1.5" opacity="${l.op||1}"/>${l.label?`<text x="${o(l.x)+8}" y="${i(l.y)-7}" font-size="11.5" font-weight="700" fill="${l.color}">${n(l.label)}</text>`:""}`)}),x+="</g></svg>";const $=(d.leyenda||[]).map(l=>`<span><i style="background:${l.color}${l.dash?";opacity:.6":""}"></i>${n(l.label)}</span>`).join("");b.innerHTML=`<div class="ttl">${n(d.titulo||"")}</div>${x}${$?`<div class="leyenda">${$}</div>`:""}`}return{C:e,f:t,fg:a,esc:n,chart:h,niceTicks:m}})(),X=(()=>{const e="rastrorag.v1.";function t(h,b){try{const d=localStorage.getItem(e+h);return d?JSON.parse(d):b}catch{return b}}function a(h,b){try{return localStorage.setItem(e+h,JSON.stringify(b)),!0}catch{return!1}}function n(h){try{localStorage.removeItem(e+h)}catch{}}async function m(h,b,d){try{const u=document.createElement("a");u.href=URL.createObjectURL(new Blob([b],{type:d||"text/plain"})),u.download=h,document.body.appendChild(u),u.click(),u.remove()}catch{}try{return await navigator.clipboard.writeText(b),"copiado"}catch{return"descargado"}}function r(h){return new Promise((b,d)=>{const u=new FileReader;u.onload=()=>b(String(u.result)),u.onerror=()=>d(new Error("No pude leer el archivo.")),u.readAsText(h)})}return{leer:t,guardar:a,borrar:n,exportar:m,leerArchivo:r}})(),P=(()=>{const e={texto:{a:.827,b:.1001,kr:3.0925,lam:.0064,nombre:"Texto plano"},ast:{a:.8121,b:.063,kr:4.2121,lam:.0053,nombre:"AST"},grafo:{a:.7506,b:.03,kr:4.9186,lam:.0035,nombre:"Grafo de código"}};function t(o,i){const y=e[o],x=y.a-y.b*Math.log10(i/1e3);if(x<=0)return{Qstar:0,kopt:0};const _=y.lam*y.kr/x;if(_>=1)return{Qstar:0,kopt:0};const k=-y.kr*Math.log(_);return{Qstar:x*(1-Math.exp(-k/y.kr))-y.lam*k,kopt:k}}const a={c:{v:.05,u:"1/día",min:4e-4,max:.6,log:!0,nombre:"Tasa de cambio del código c",fuente:"supuesto v0.1 (0,05); medido en 5 repos: mediana 0,002"},theta:{v:.55,u:"—",min:.3,max:.62,nombre:"Umbral de reindexación θ",fuente:"decisión"},gamma:{v:.4,u:"—",min:.2,max:.6,nombre:"Sensibilidad al desfase γ",fuente:"supuesto (sin calibrar)"},tau:{v:1,u:"días",min:.5,max:30,nombre:"Separación mínima entre reindexaciones τ",fuente:"presupuesto"},q0:{v:.55,u:"—",min:.5,max:.62,nombre:"Calidad mínima aceptable q0",fuente:"supuesto"},a:{v:2,u:"1/día",min:.5,max:5,nombre:"Ganancia de confianza a",fuente:"supuesto"},b:{v:.2,u:"1/día",min:.05,max:1,nombre:"Saturación de confianza b",fuente:"supuesto"},eps:{v:1e-4,u:"1/día",min:0,max:.001,nombre:"Adopción espontánea ε",fuente:"supuesto"},I:{v:11.8,u:"días",min:.5,max:400,log:!0,nombre:"Periodo de calendario I (solo lit.)",fuente:"Cho y Garcia-Molina 2003"}},n={rep:"grafo",N:1e5};function m(o){const i={};for(const x in a)i[x]=a[x].v;const y=Object.assign({},n,o||{});return i.rep=y.rep,i.N=y.N,i.Qstar=t(y.rep,y.N).Qstar,i}const r={};function h(o){return r[o.id]=o,o}const b=(o,i)=>i.Qstar*(1-i.gamma*o),d=(o,i,y)=>y.eps+o*(y.a*(i-y.q0)-y.b*o),u=o=>(1-o.theta/o.Qstar)/o.gamma;h({id:"v0",semver:"0.1.0",nombre:"Techo estático",estados:["D","T"],rhs:(o,i,y)=>[0,d(i[1],y.Qstar,y)],ecuaciones:`Q = Q*(k,N) = (a − b·log₁₀(N/1000))(1 − e^{−k/k_r}) − λk  (máximo en k)
+dT/dt = ε + T[a(Q* − q0) − bT]   (D = 0 siempre)`,supuestos:["El índice nunca envejece (D = 0).","La calidad solo depende de la representación y del tamaño N.","La ecuación de T se añade solo para poder comparar con v1 en el mismo motor."],cambios:"Versión inicial (Reporte V0): ajuste estático del techo de calidad por representación.",fuente:"propio",usa:["gamma","q0","a","b","eps"]}),h({id:"v1",semver:"1.0.0",nombre:"RastroRAG-Core (desfase D + confianza T, híbrido)",estados:["D","T"],rhs:(o,i,y)=>[y.c*(1-i[0]),d(i[1],b(i[0],y),y)],evento:(o,i,y,x,_,k)=>{const $=u(_);if(!($<1))return null;let l=null;return i[0]>=$?l=Math.max(o,k+_.tau):y[0]>=$&&(l=Math.max(o+x*($-i[0])/(y[0]-i[0]),k+_.tau)),l!==null&&l<=o+x?l:null},reset:o=>[0,o[1]],ecuaciones:`dD/dt = c(1 − D)
+Q = Q*(1 − γD)
+dT/dt = ε + T[a(Q − q0) − bT]
+D⁺ = 0  si  Q ≤ θ  y  t − t_último ≥ τ`,supuestos:["El código cambia a tasa constante c (Poisson por archivo).","La calidad cae linealmente con el desfase D (γ sin calibrar).","La confianza crece si Q > q0 y satura (logística).","Reindexar es instantáneo y deja D = 0."],cambios:"Agrega la dinámica del desfase D, la confianza T y la regla de reindexación por umbral (sistema híbrido). Q* de v0 pasa a ser el techo.",fuente:"propio",usa:["c","theta","gamma","tau","q0","a","b","eps"]}),h({id:"lit-ChoGarciaMolina-2003",semver:"1.0.0",nombre:"Frescura con refresco uniforme (literatura)",externa:!0,estados:["D","T"],rhs:(o,i,y)=>[y.c*(1-i[0]),0],evento:(o,i,y,x,_,k)=>{const $=k+_.I;return $<=o+x?Math.max($,o):null},reset:o=>[0,o[1]],ecuaciones:`Cambios de cada elemento: proceso de Poisson de tasa λ (= c)
+Refresco uniforme cada I días
+Frescura esperada F(t) = e^{−λ(t − t_último)} ;  D = 1 − F
+Frescura media F̄ = (1 − e^{−λI}) / (λI)`,supuestos:["Cada elemento cambia según un proceso de Poisson independiente.","Refresco periódico por calendario, sin mirar el estado.","Sin capa humana: no modela confianza ni adopción (T fija)."],cambios:"Versión externa: misma pérdida de frescura que v1, pero refresco por calendario y sin confianza.",fuente:"Cho, J. y Garcia-Molina, H. (2003). Effective page refresh policies for Web crawlers. ACM Transactions on Database Systems, 28(4), 390–426. https://doi.org/10.1145/958942.958945",usa:["c","I"]});function c(o,i,y,x,_){const k=o(i,y,_),$=o(i+x/2,y.map((q,S)=>q+x/2*k[S]),_),l=o(i+x/2,y.map((q,S)=>q+x/2*$[S]),_),D=o(i+x,y.map((q,S)=>q+x*l[S]),_);return y.map((q,S)=>q+x/6*(k[S]+2*$[S]+2*l[S]+D[S]))}function s(o,i,y,x,_,k){const $=r[o],l=Object.assign({cada:1},k||{});let D=0,q=y.slice(),S=0,K=0;const F={t:[0],D:[q[0]],T:[q[1]],Q:[b(q[0],i)],resets:[]},J=()=>{F.t.push(D),F.D.push(q[0]),F.T.push(q[1]),F.Q.push(b(q[0],i))};for(;D<x-1e-12;){const Y=Math.min(_,x-D);let D0=c($.rhs,D,q,Y,i);const c0=$.evento?$.evento(D,q,D0,Y,i,S):null;if(c0!==null){c0>D&&(q=c($.rhs,D,q,c0-D,i)),D=c0,J(),q=$.reset(q,i),S=D,F.resets.push(D),J();continue}q=D0,D+=Y,K++,(K%l.cada===0||D>=x-1e-12)&&J()}return F}function p(o,i,y,x){let _=o(i);for(let k=0;k<(x||80);k++){const $=.5*(i+y),l=o($);l>0==_>0?(i=$,_=l):y=$}return .5*(i+y)}const f=o=>o<1e-9?o/2:1-(1-Math.exp(-o))/o;function g(o){const i={};return i.Qstar=o.Qstar,i.thetaB=o.Qstar*(1-o.gamma),i.Dmax=u(o),i.xq=(1-o.q0/o.Qstar)/o.gamma,i.adopcionPosible=o.Qstar>o.q0,i.xq>0&&i.xq<1?(i.uT=p(y=>f(y)-i.xq,1e-9,200),i.DmaxT=1-Math.exp(-i.uT),i.thetaT=o.Qstar*(1-o.gamma*i.DmaxT),i.cStar=i.uT/o.tau,i.Pmax=i.uT/o.c):(i.uT=NaN,i.thetaT=NaN,i.cStar=NaN,i.Pmax=i.xq>=1?1/0:NaN),i.thetaP=o.Qstar*(1-o.gamma*(1-Math.exp(-o.c*o.tau))),i.Dmax<1&&i.Dmax>0?(i.L=-Math.log(1-i.Dmax),i.P=Math.max(i.L/o.c,o.tau),i.Dbar=f(o.c*i.P),i.limitaPresupuesto=i.L/o.c<o.tau):i.Dmax>=1?(i.L=1/0,i.P=1/0,i.Dbar=1,i.limitaPresupuesto=!1):(i.L=0,i.P=o.tau,i.Dbar=f(o.c*o.tau),i.limitaPresupuesto=!0),i.Qbar=o.Qstar*(1-o.gamma*i.Dbar),i.mu=isFinite(i.P)?Math.exp(o.a*i.P*(i.Qbar-o.q0)):NaN,i.adopta=i.Qbar>o.q0,i.Tbar=i.adopta?o.a*(i.Qbar-o.q0)/o.b:0,i}function T(o,i,y){const x=Object.assign({},o,{eps:0}),_=g(x),$=(isFinite(_.P)?_.P:200)*(y||6),l=s("v1",x,[0,1e-8],$,i||.05),D=l.T[l.T.length-1];return Math.log(D/1e-8)/$}function v(o,i,y,x,_,k){const $=s(o,i,y,x,_);let l=0,D=0;for(let q=1;q<$.t.length;q++){if($.t[q]<x-k)continue;const S=$.t[q]-$.t[q-1];l+=.5*($.T[q]+$.T[q-1])*S,D+=S}return{media:l/D,fin:$.T[$.T.length-1],sim:$}}return{TECHO:e,techo:t,PARAMS:a,CONTEXTO:n,defaults:m,REGISTRY:r,register:h,simular:s,analitica:g,crecimiento:T,Tmedia:v,bisect:p,Dbar:f,Q:b}})(),C0=[{id:"nominal",nombre:"Nominal del Atlas (c = 0,05 supuesto)",set:{}},{id:"medido",nombre:"c medido en GitHub (mediana 0,002/día)",set:{c:.002}},{id:"rafaga",nombre:"Ventana con ráfaga (fastapi, c = 0,0156)",set:{c:.0156}},{id:"quincenal",nombre:"Presupuesto: reindexar cada 14 días como mínimo",set:{tau:14}},{id:"texto",nombre:"Texto plano con N = 100.000",set:{},ctx:{rep:"texto",N:1e5}},{id:"pequeno",nombre:"Repositorio pequeño (grafo, N = 10.000)",set:{},ctx:{rep:"grafo",N:1e4}}],_0=X.leer("estado",null),j={ctx:{rep:"grafo",N:1e5},p:P.defaults(),fuentes:{},escenario:"nominal",datos:{desfase:[],calidad:null,git:null},..._0?{datos:_0.datos||{desfase:[],calidad:null,git:null}}:{}},b0=new Set,Y0=e=>(b0.add(e),()=>b0.delete(e));let T0=null;function V(e){e(j),X.guardar("estado",{datos:j.datos}),clearTimeout(T0),T0=setTimeout(()=>b0.forEach(t=>t(j)),30)}function g0(e){const t=C0.find(a=>a.id===e);V(a=>{a.ctx=Object.assign({rep:"grafo",N:1e5},t.ctx||{}),a.p=Object.assign(P.defaults(a.ctx),t.set),a.fuentes={},a.escenario=e})}function d0(e,t,a){V(n=>{n.p[e]=t,n.escenario=null,a?n.fuentes[e]=a:delete n.fuentes[e]})}function q0(e,t){V(a=>{a.ctx={rep:e,N:t},a.p.rep=e,a.p.N=t,a.p.Qstar=P.techo(e,t).Qstar,delete a.fuentes.Qstar,a.escenario=null})}function A0(){return JSON.stringify({app:"RastroRAG",version:"1.1.0",fecha:new Date().toLocaleDateString("es-CO"),caso:j.ctx,parametros:j.p,fuentes:j.fuentes},null,2)}function W0(e){V(t=>{t.ctx=e.caso||t.ctx,t.p=Object.assign(P.defaults(t.ctx),e.parametros),t.fuentes=e.fuentes||{},t.escenario=null})}const K0=e=>{const t=[],a=(l,D,q,S)=>t.push({id:l,nombre:D,ok:!!q,detalle:S}),n=(l,D)=>Math.abs(l-D)/Math.abs(D),m=e.defaults(),r=e.analitica(m);a("T1","Techo Q*(grafo, 1e5) = 0,6098 (Atlas v0.1)",Math.abs(m.Qstar-.6098)<1e-4,`Q* = ${m.Qstar.toFixed(5)}`);const h=e.simular("v1",m,[0,.3],8*r.P,.05),b=h.resets.slice(1).map((l,D)=>l-h.resets[D]),d=b.reduce((l,D)=>l+D,0)/b.length;a("T2","Periodo numérico = analítico (error < 1e-3)",n(d,r.P)<.001,`P analítico ${r.P.toFixed(4)} d · numérico ${d.toFixed(4)} d · error ${n(d,r.P).toExponential(2)}`);const u=l=>e.crecimiento(Object.assign({},m,{theta:l}),.05,6),c=e.bisect(u,.46,.54,30);a("T3","θ_T numérico = analítico 0,501 (error < 5e-3)",n(c,r.thetaT)<.005,`θ_T analítico ${r.thetaT.toFixed(4)} · numérico ${c.toFixed(4)} · error ${n(c,r.thetaT).toExponential(2)}`);const s=l=>e.crecimiento(Object.assign({},m,{theta:l}),.025,6),p=e.bisect(s,.46,.54,30);a("T4","Paso h vs h/2: θ_T no cambia (diferencia < 1e-3)",Math.abs(c-p)<.001,`h = 0,05 → ${c.toFixed(4)} · h = 0,025 → ${p.toFixed(4)}`);const g=[[0,.01],[.3,.3],[.4,.8]].map(l=>e.Tmedia("v1",m,l,600,.05,6*r.P).media),T=(Math.max(...g)-Math.min(...g))/Math.max(...g);a("T5","Tres condiciones iniciales → mismo T medio (dispersión < 1 %)",T<.01,`T medio: ${g.map(l=>l.toFixed(4)).join(" · ")}`);const v=[];for(let l=.46;l<=.5801;l+=.01)v.push(+l.toFixed(3));let o=.01;const i={},y={};for(const l of v){const D=e.Tmedia("v1",Object.assign({},m,{theta:l}),[0,o],400,.05,100);i[l]=D.media,o=D.fin}for(const l of v.slice().reverse()){const D=e.Tmedia("v1",Object.assign({},m,{theta:l}),[0,o],400,.05,100);y[l]=D.media,o=D.fin}const x=Math.max(...v.map(l=>Math.abs(i[l]-y[l])));a("T6","Barrido de ida y vuelta en θ: sin histéresis (diferencia < 0,02)",x<.02,`máxima diferencia ${x.toExponential(2)}`);const _=Object.keys(e.REGISTRY).filter(l=>{const D=e.simular(l,m,[0,.1],100,.05);return D.T.some(q=>!isFinite(q))||D.D.some(q=>!isFinite(q))});a("T7","Registro: todas las versiones corren con sus valores por defecto",_.length===0,`${Object.keys(e.REGISTRY).length} versiones · fallan: ${_.length?_.join(", "):"ninguna"}`);const k=e.analitica(e.defaults({rep:"grafo",N:1e5})).Pmax,$=e.analitica(e.defaults({rep:"texto",N:1e5}));return a("T8","Lámina A7: grafo 1e5 = 11,8 días; texto 1e5 = nunca adopta",Math.abs(k-11.85)<.05&&!$.adopcionPosible,`grafo 1e5: ${k.toFixed(2)} d · texto 1e5: Q* = ${$.Qstar.toFixed(3)} < q0`),t},Z0=(e,t,a,n)=>{const m=[],r=(o,i,y,x)=>m.push({id:o,nombre:i,ok:!!y,detalle:x}),h=[];for(let o=0;o<=180;o+=3)h.push({t:o,D:1-Math.exp(-.01*o)});const b=e.ajustarC(h);r("D1","Ajuste de c recupera c = 0,01 en curva exacta (error < 1e-3)",Math.abs(b.c-.01)/.01<.001,`c ajustado = ${b.c.toFixed(6)}`);const d=[];for(let o=0;o<=20;o++){const i=o*.03;d.push({D:i,Q:.61*(1-.4*i)})}const u=e.ajustarGamma(d,200),c=t.calidadCSV(n.calidad),s=e.ajustarGamma(c,1e3);r("D2","Ajuste de γ: exacto en datos sin ruido y IC 95 % contiene 0,4 con ruido",Math.abs(u.gamma-.4)<1e-9&&Math.abs(u.Qstar-.61)<1e-9&&s.ic[0]<=.4&&s.ic[1]>=.4,`exacto γ = ${u.gamma.toFixed(4)} · con ruido γ = ${s.gamma.toFixed(3)} [${s.ic[0].toFixed(3)}; ${s.ic[1].toFixed(3)}]`);const p=a.preparar(t.gitLog(n.flask.gitlog),t.lsTree(n.flask.lstree),null,n.flask.t0),f=a.curva(p,180),g=e.rafagas(f,.1);r("D3","Historial real (flask): N = 83, ráfaga en el día 18 y D(180) = 24/83",p.N===83&&g.length===1&&g[0].dia===18&&Math.abs(f[180].D-24/83)<1e-12,`N = ${p.N} · ráfagas: ${g.map(o=>"día "+o.dia).join(", ")} · D(180) = ${f[180].D.toFixed(3)}`);const T=a.comparar(p,.15,1,null,180);r("D4","Mismo n.º de reindexaciones: el umbral pasa menos días sobre Dmax que el calendario",T.umbral.diasEncima<=T.calendario.diasEncima,`umbral: ${T.umbral.reindexaciones} reind., ${T.umbral.diasEncima} días · calendario: ${T.calendario.reindexaciones} reind., ${T.calendario.diasEncima} días`);let v="";try{t.desfaseCSV(`x,y
+1,2`)}catch(o){v=o.message}return r("D5","Un CSV sin las columnas esperadas se rechaza con mensaje claro",/dias/.test(v),v||"no lanzó error"),m},a0=(()=>{const e=(d,u)=>d.reduce((c,s)=>c+(s.D-u(s.t))**2,0);function t(d,u,c,s){const p=(Math.sqrt(5)-1)/2;let f=c-p*(c-u),g=u+p*(c-u),T=d(f),v=d(g);for(let o=0;o<(s||80);o++)T<v?(c=g,g=f,v=T,f=c-p*(c-u),T=d(f)):(u=f,f=g,T=v,g=u+p*(c-u),v=d(g));return(u+c)/2}function a(d,u){const c=d.reduce((p,f)=>p+f.D,0)/d.length,s=d.reduce((p,f)=>p+(f.D-c)**2,0);return s>0?1-e(d,u)/s:NaN}function n(d){const u=d.filter(f=>isFinite(f.t)&&isFinite(f.D)&&f.t>=0);if(u.length<3)throw new Error("Se necesitan al menos 3 puntos (días, D).");const c=t(f=>e(u,g=>1-Math.exp(-Math.exp(f)*g)),Math.log(1e-6),Math.log(5)),s=Math.exp(c),p=f=>1-Math.exp(-s*f);return{c:s,rmse:Math.sqrt(e(u,p)/u.length),r2:a(u,p),n:u.length,f:p}}function m(d){const u=d.filter(p=>isFinite(p.t)&&isFinite(p.D)&&p.t>=0);if(u.length<4)throw new Error("Se necesitan al menos 4 puntos.");let c=null;for(let p=.02;p<=1.0001;p+=.01){const f=t(v=>e(u,o=>p*(1-Math.exp(-Math.exp(v)*o))),Math.log(1e-6),Math.log(5),60),g=Math.exp(f),T=e(u,v=>p*(1-Math.exp(-g*v)));(!c||T<c.e)&&(c={Dinf:Math.min(1,p),k:g,e:T})}const s=p=>c.Dinf*(1-Math.exp(-c.k*p));return{Dinf:c.Dinf,k:c.k,rmse:Math.sqrt(c.e/u.length),r2:a(u,s),f:s}}function r(d){const u=d.length,c=d.reduce((v,o)=>v+o.D,0)/u,s=d.reduce((v,o)=>v+o.Q,0)/u;let p=0,f=0;d.forEach(v=>{p+=(v.D-c)**2,f+=(v.D-c)*(v.Q-s)});const g=f/p;return{b0:s-g*c,b1:g}}function h(d,u,c){const s=d.filter(k=>isFinite(k.D)&&isFinite(k.Q));if(s.length<4)throw new Error("Se necesitan al menos 4 pares (D, Q).");const{b0:p,b1:f}=r(s);if(!(p>0))throw new Error("La calidad con D = 0 sale no positiva: revisa los datos.");const g=-f/p,T=s.reduce((k,$)=>k+$.Q,0)/s.length,v=s.reduce((k,$)=>k+($.Q-T)**2,0),o=s.reduce((k,$)=>k+($.Q-p-f*$.D)**2,0);let i=c||12345;const y=()=>(i=(1103515245*i+12345)%2147483648)/2147483648,x=[];for(let k=0;k<(u||1e3);k++){const $=s.map(()=>s[Math.floor(y()*s.length)]),l=$.reduce((q,S)=>q+S.D,0)/$.length;if($.every(q=>Math.abs(q.D-l)<1e-12))continue;const D=r($);D.b0>0&&x.push(-D.b1/D.b0)}x.sort((k,$)=>k-$);const _=k=>x[Math.min(x.length-1,Math.max(0,Math.round(k*(x.length-1))))];return{Qstar:p,gamma:g,r2:v>0?1-o/v:NaN,n:s.length,ic:[_(.025),_(.975)],ancho:_(.975)-_(.025)}}function b(d,u){const c=d.slice().sort((p,f)=>p.t-f.t),s=[];for(let p=1;p<c.length;p++){const f=c[p].D-c[p-1].D;c[p].t-c[p-1].t<=1.0001&&f>=(u||.1)&&s.push({dia:c[p].t,salto:f})}return s}return{ajustarC:n,ajustarDinf:m,ajustarGamma:h,rafagas:b,dorada:t}})(),o0=(()=>{const e=r=>Math.round(Date.parse(r+"T00:00:00Z")/864e5);function t(r,h,b,d){const u=e(d||r[0].fecha);if(!isFinite(u))throw new Error("Fecha t0 inválida (usa AAAA-MM-DD).");const c=h&&h.length?new Set(h):null,s=c?c.size:b;if(!s||s<=0)throw new Error("Falta el número de archivos del índice (carga git ls-tree o escribe N).");const p=new Map;r.forEach(g=>{const T=e(g.fecha)-u;if(T<0)return;const v=p.get(T)||new Set;g.cambios.forEach(o=>{o.estado!=="A"&&(!c||c.has(o.ruta))&&v.add(o.ruta)}),p.set(T,v)});const f=Math.max(...p.keys());return{porDia:p,N:s,dias:Math.max(0,f),t0:d||r[0].fecha,universo:!!c}}function a(r,h){const b=Math.max(r.dias,h||0),d=new Set,u=[];for(let c=0;c<=b;c++)(r.porDia.get(c)||[]).forEach(s=>d.add(s)),u.push({t:c,D:d.size/r.N});return u}function n(r,h,b){const d=Math.max(r.dias,b||0);let u=new Set,c=0;const s=[],p=[];for(let f=0;f<=d;f++){(r.porDia.get(f)||[]).forEach(v=>u.add(v));let g=u.size/r.N;(h.tipo==="umbral"?g>=h.Dmax&&f-c>=h.tau:f>0&&f-c>=h.I)&&(p.push({t:f,D:g}),u=new Set,c=f,g=0),s.push({t:f,D:g})}return{serie:s,reind:p}}function m(r,h,b,d,u){const c=n(r,{tipo:"umbral",Dmax:h,tau:b},u),s=c.reind.length,p=Math.max(r.dias,u||0),f=d||(s>0?p/s:p+1),g=n(r,{tipo:"calendario",I:f},u),T=v=>{let o=0,i=0,y=0;const x=v.serie.map((_,k)=>{const $=v.reind.find(l=>l.t===_.t);return $?$.D:_.D});return x.forEach(_=>{_>h+1e-12&&o++,i=Math.max(i,_),y+=_}),{reindexaciones:v.reind.length,diasEncima:o,maxD:i,Dmedio:y/x.length,pre:x}};return{umbral:Object.assign(c,T(c)),calendario:Object.assign(g,T(g)),I:f,horizonte:p}}return{preparar:t,curva:a,simular:n,comparar:m}})(),U=(()=>{function e(d){const u=d.replace(/\r/g,"").split(`
+`).map(f=>f.trim()).filter(f=>f&&!f.startsWith("#"));if(!u.length)throw new Error("El archivo está vacío.");const c=u[0].includes(";")&&!u[0].includes(",")?";":u[0].includes("	")?"	":",",s=u[0].split(c).map(f=>f.trim().toLowerCase()),p=u.slice(1).map(f=>f.split(c).map(g=>g.trim()));return{cab:s,filas:p}}const t=d=>parseFloat(String(d).replace(",","."));function a(d,u){for(const c of u){const s=d.indexOf(c);if(s>=0)return s}return-1}function n(d){const u=d.trim();if(u.startsWith("["))return JSON.parse(u).map(i=>({nombre:`${i.repo} ${i.t0}`,puntos:i.curva.map((y,x)=>({t:x,D:y}))}));const{cab:c,filas:s}=e(d),p=a(c,["dias","días","t","delta","dia","día"]),f=a(c,["d","desfase"]),g=a(c,["serie","repo","nombre"]);if(p<0||f<0)throw new Error("Faltan columnas: se esperan «dias» y «D».");const T={};s.forEach(o=>{const i=g>=0?o[g]:"datos";(T[i]=T[i]||[]).push({t:t(o[p]),D:t(o[f])})});const v=Object.entries(T).map(([o,i])=>({nombre:o,puntos:i.filter(y=>isFinite(y.t)&&isFinite(y.D))}));return v.forEach(o=>{if(o.puntos.some(i=>i.D<0||i.D>1))throw new Error(`En «${o.nombre}» hay D fuera de [0, 1].`)}),v}function m(d){const{cab:u,filas:c}=e(d),s=a(u,["d","desfase"]),p=a(u,["q","calidad","recall","precision","precisión"]);if(s<0||p<0)throw new Error("Faltan columnas: se esperan «D» y «Q».");const f=c.map(g=>({D:t(g[s]),Q:t(g[p])})).filter(g=>isFinite(g.D)&&isFinite(g.Q));if(f.some(g=>g.Q<0||g.Q>1||g.D<0||g.D>1))throw new Error("D y Q deben estar entre 0 y 1.");return f}function r(d){const u=[];let c=null;if(d.replace(/\r/g,"").split(`
+`).forEach(s=>{if(s.startsWith("@@")){const[g,T]=s.slice(2).split("|");c={hash:g.trim(),fecha:(T||"").trim(),cambios:[]},u.push(c);return}if(!c||!s.trim())return;const p=s.split("	"),f=p[0].trim();/^[AMDTRC]\d*$/.test(f)&&c.cambios.push({estado:f[0],ruta:p[1],nueva:p[2]})}),!u.length)throw new Error('No encontré commits: usa el formato --format="@@%H|%ad" con --name-status.');if(u.some(s=>!/^\d{4}-\d{2}-\d{2}$/.test(s.fecha)))throw new Error("Las fechas deben venir como AAAA-MM-DD (usa --date=short).");return u}function h(d){return d.replace(/\r/g,"").split(`
+`).map(u=>u.trim()).filter(Boolean)}function b(d){const u=JSON.parse(d);if(!u||typeof u!="object"||!u.parametros)throw new Error("No es un escenario de RastroRAG (falta «parametros»).");return u}return{desfaseCSV:n,calidadCSV:m,gitLog:r,lsTree:h,escenario:b,filasCSV:e}})(),X0=`@@adf363679da2d9a5ddc564bb2da563c7ca083916|2025-09-19
+
+M	src/flask/app.py
+M	src/flask/cli.py
+M	src/flask/ctx.py
+M	src/flask/debughelpers.py
+M	src/flask/globals.py
+M	src/flask/helpers.py
+M	src/flask/json/__init__.py
+M	src/flask/sansio/app.py
+M	src/flask/sansio/scaffold.py
+M	src/flask/templating.py
+M	src/flask/testing.py
+M	tests/conftest.py
+M	tests/test_appctx.py
+M	tests/test_reqctx.py
+M	tests/test_session_interface.py
+M	tests/test_testing.py
+@@70d04b5a2620705011e65f79ccfd52caa86f5d6a|2025-11-17
+
+M	src/flask/app.py
+M	src/flask/ctx.py
+M	src/flask/templating.py
+M	tests/test_reqctx.py
+M	tests/test_subclassing.py
+@@96a01e420b741c59af59301f15612fde39bfb39d|2025-11-17
+
+M	src/flask/sessions.py
+@@809d5a8869d4ffe8656680b2438b10f7c8845613|2026-01-24
+
+M	src/flask/helpers.py
+M	src/flask/sansio/app.py
+@@5880befcd22490c40f3c63d6178427f7753672c1|2026-01-24
+
+M	src/flask/app.py
+M	src/flask/sansio/app.py
+M	src/flask/sessions.py
+@@4b8bde97d4fa3486e18dce21c3c5f75570d50164|2026-01-24
+
+M	src/flask/app.py
+M	src/flask/sansio/app.py
+@@5e621a2801daf95be6d208da9dcc287bb251f63c|2026-02-03
+
+M	tests/test_basic.py
+@@d3b78fd18a8d9e224cb9ef58a23cec9b1ffc9ce9|2026-02-06
+
+M	examples/tutorial/flaskr/__init__.py
+@@12e95c93b488725f80753f34b2e0d24838ca4646|2026-02-12
+
+M	src/flask/sansio/app.py
+M	tests/test_basic.py
+M	tests/test_blueprints.py
+M	tests/test_cli.py
+M	tests/test_views.py
+@@d98eb69a354158252854ed4a5c9778e03d089191|2026-02-12
+
+M	tests/test_cli.py
+@@daca74d93a0edc458e618136de7d14803f06bc28|2026-02-18
+
+M	src/flask/app.py
+M	src/flask/ctx.py
+M	src/flask/sessions.py
+M	src/flask/templating.py
+M	tests/test_basic.py
+@@a411a2434b09d9cbaa4074232b2c247d591bb655|2026-02-19
+
+M	src/flask/ctx.py
+@@7b0088693ece1bd3a9238a6fdf56ed8df7a4d43b|2026-02-19
+
+M	src/flask/app.py
+@@c34d6e81fd8e405e6d4178bf24b364918811ef17|2026-02-19
+
+M	src/flask/app.py
+M	src/flask/ctx.py
+M	src/flask/helpers.py
+M	tests/test_appctx.py
+M	tests/test_basic.py
+M	tests/test_blueprints.py
+M	tests/test_helpers.py
+M	tests/test_testing.py
+`,ee=`docs/conf.py
+examples/celery/make_celery.py
+examples/celery/src/task_app/__init__.py
+examples/celery/src/task_app/tasks.py
+examples/celery/src/task_app/views.py
+examples/javascript/js_example/__init__.py
+examples/javascript/js_example/views.py
+examples/javascript/tests/conftest.py
+examples/javascript/tests/test_js_example.py
+examples/tutorial/flaskr/__init__.py
+examples/tutorial/flaskr/auth.py
+examples/tutorial/flaskr/blog.py
+examples/tutorial/flaskr/db.py
+examples/tutorial/tests/conftest.py
+examples/tutorial/tests/test_auth.py
+examples/tutorial/tests/test_blog.py
+examples/tutorial/tests/test_db.py
+examples/tutorial/tests/test_factory.py
+src/flask/__init__.py
+src/flask/__main__.py
+src/flask/app.py
+src/flask/blueprints.py
+src/flask/cli.py
+src/flask/config.py
+src/flask/ctx.py
+src/flask/debughelpers.py
+src/flask/globals.py
+src/flask/helpers.py
+src/flask/json/__init__.py
+src/flask/json/provider.py
+src/flask/json/tag.py
+src/flask/logging.py
+src/flask/sansio/app.py
+src/flask/sansio/blueprints.py
+src/flask/sansio/scaffold.py
+src/flask/sessions.py
+src/flask/signals.py
+src/flask/templating.py
+src/flask/testing.py
+src/flask/typing.py
+src/flask/views.py
+src/flask/wrappers.py
+tests/conftest.py
+tests/test_appctx.py
+tests/test_apps/blueprintapp/__init__.py
+tests/test_apps/blueprintapp/apps/__init__.py
+tests/test_apps/blueprintapp/apps/admin/__init__.py
+tests/test_apps/blueprintapp/apps/frontend/__init__.py
+tests/test_apps/cliapp/__init__.py
+tests/test_apps/cliapp/app.py
+tests/test_apps/cliapp/factory.py
+tests/test_apps/cliapp/importerrorapp.py
+tests/test_apps/cliapp/inner1/__init__.py
+tests/test_apps/cliapp/inner1/inner2/__init__.py
+tests/test_apps/cliapp/inner1/inner2/flask.py
+tests/test_apps/cliapp/multiapp.py
+tests/test_apps/helloworld/hello.py
+tests/test_apps/helloworld/wsgi.py
+tests/test_apps/subdomaintestmodule/__init__.py
+tests/test_async.py
+tests/test_basic.py
+tests/test_blueprints.py
+tests/test_cli.py
+tests/test_config.py
+tests/test_converters.py
+tests/test_helpers.py
+tests/test_instance_config.py
+tests/test_json.py
+tests/test_json_tag.py
+tests/test_logging.py
+tests/test_regression.py
+tests/test_reqctx.py
+tests/test_request.py
+tests/test_session_interface.py
+tests/test_signals.py
+tests/test_subclassing.py
+tests/test_templating.py
+tests/test_testing.py
+tests/test_user_error_handler.py
+tests/test_views.py
+tests/type_check/typing_app_decorators.py
+tests/type_check/typing_error_handler.py
+tests/type_check/typing_route.py
+`,ae=`@@7341690e842a23cf18ded0abd9229765fa88c4e2|2025-06-01
+
+M	docs/conf.py
+@@96ba401c1296ab1dda74a2365ef36d88f7d144ef|2024-09-25
+
+M	src/requests/utils.py
+@@7bc45877a86192af77645e156eb3744f95b47dae|2025-06-05
+
+M	tests/test_requests.py
+@@5b4b64c3467fd7a3c03f91ee641aaa348b6bed3b|2025-06-05
+
+M	src/requests/utils.py
+M	tests/test_utils.py
+@@821770e822a20a21b207b3907ea83878bda1d396|2025-06-09
+
+M	src/requests/__version__.py
+@@3f07f990ac74f1e1691ba17ef8c14007f05846ab|2024-10-04
+
+M	src/requests/adapters.py
+@@90fee0876aea97c639b3bf698d83a12876d2f160|2025-06-13
+
+M	src/requests/adapters.py
+@@d58d8aa2f45c3575268d6d5250745ef69f9cf8b7|2025-07-17
+
+M	src/requests/sessions.py
+@@2edca11103c1c27dd8b572dab544b7f48cf3b446|2025-07-25
+
+M	setup.py
+@@b25c87d7cb8d6a18a37fa12442b5f883f9e41741|2025-08-18
+
+M	src/requests/__version__.py
+`,te=`docs/_themes/flask_theme_support.py
+docs/conf.py
+setup.py
+src/requests/__init__.py
+src/requests/__version__.py
+src/requests/_internal_utils.py
+src/requests/adapters.py
+src/requests/api.py
+src/requests/auth.py
+src/requests/certs.py
+src/requests/compat.py
+src/requests/cookies.py
+src/requests/exceptions.py
+src/requests/help.py
+src/requests/hooks.py
+src/requests/models.py
+src/requests/packages.py
+src/requests/sessions.py
+src/requests/status_codes.py
+src/requests/structures.py
+src/requests/utils.py
+tests/__init__.py
+tests/compat.py
+tests/conftest.py
+tests/test_adapters.py
+tests/test_help.py
+tests/test_hooks.py
+tests/test_lowlevel.py
+tests/test_packages.py
+tests/test_requests.py
+tests/test_structures.py
+tests/test_testserver.py
+tests/test_utils.py
+tests/testserver/__init__.py
+tests/testserver/server.py
+tests/utils.py
+`,se=`# DATOS SINTÉTICOS de ejemplo (no medidos): Q = 0,61 (1 - 0,4 D) + ruido. Sirven solo para probar la calibración de gamma.
+D,Q
+0.1943,0.5486
+0.3906,0.4976
+0.3215,0.5262
+0.0348,0.6018
+0.0225,0.6019
+0.0419,0.5834
+0.2547,0.5609
+0.0743,0.5808
+0.3765,0.5361
+0.3463,0.5214
+0.5858,0.4489
+0.5151,0.4759
+0.0866,0.5736
+0.1851,0.5775
+0.1084,0.5868
+0.3833,0.5114
+0.3286,0.5123
+0.0358,0.5895
+0.4082,0.5075
+0.1885,0.5674
+0.2719,0.5356
+0.4766,0.5017
+0.1465,0.5772
+0.3151,0.5481
+0.4377,0.4947
+0.5881,0.4512
+0.2509,0.5591
+0.0912,0.5873
+0.0235,0.6110
+0.4587,0.5010
+0.5253,0.4744
+0.4172,0.5120
+0.3479,0.5234
+0.5040,0.5048
+0.2845,0.5472
+0.0364,0.6092
+0.3883,0.5350
+0.4932,0.4811
+0.2315,0.5603
+0.0135,0.6052
+`,ne=JSON.parse('[{"repo":"requests","lenguaje":"Python","t0":"2025-06-01","commit":"c65c780849","archivos":36,"c":0.00198,"rmse":0.047,"Dinf":0.254,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.028,0.028,0.056,0.111,0.111,0.111,0.111,0.111,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.167,0.194,0.194,0.194,0.194,0.194,0.194,0.194,0.194,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222,0.222]},{"repo":"requests","lenguaje":"Python","t0":"2025-09-01","commit":"b25c87d7cb","archivos":36,"c":0.00057,"rmse":0.1071,"Dinf":1,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.444,0.472]},{"repo":"requests","lenguaje":"Python","t0":"2025-12-01","commit":"7029833289","archivos":36,"c":0.00288,"rmse":0.1474,"Dinf":1,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.417,0.444,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.472,0.5,0.5]},{"repo":"flask","lenguaje":"Python","t0":"2025-06-01","commit":"a5f9742398","archivos":83,"c":0.00172,"rmse":0.0333,"Dinf":1,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.072,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.084,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.157,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265,0.265]},{"repo":"flask","lenguaje":"Python","t0":"2025-09-01","commit":"330123258e","archivos":83,"c":0.00202,"rmse":0.0569,"Dinf":0.242,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.193,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.229,0.229,0.229,0.229,0.241,0.241,0.241,0.241,0.241,0.277,0.277,0.277,0.277]},{"repo":"flask","lenguaje":"Python","t0":"2025-12-01","commit":"2579ce9f18","archivos":83,"c":0.00124,"rmse":0.0373,"Dinf":1,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.048,0.048,0.048,0.048,0.048,0.048,0.048,0.048,0.048,0.048,0.06,0.06,0.06,0.072,0.072,0.072,0.072,0.072,0.072,0.108,0.108,0.108,0.108,0.108,0.108,0.133,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.169,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181]},{"repo":"fastapi","lenguaje":"Python","t0":"2025-06-01","commit":"b2d742074c","archivos":1130,"c":0.00035,"rmse":0.008,"Dinf":1,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.012,0.012,0.012,0.012,0.012,0.012,0.012,0.012,0.012,0.012,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.013,0.014,0.014,0.014,0.014,0.014,0.014,0.014,0.014,0.014,0.014,0.014,0.014,0.014,0.015,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.016,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.022,0.026,0.026,0.026,0.027,0.039,0.039,0.039,0.039,0.039,0.039,0.039,0.039,0.047,0.048,0.048,0.048,0.048,0.048,0.048,0.048,0.048,0.05,0.05,0.051,0.051,0.055,0.055,0.055,0.055,0.055,0.055,0.055,0.055,0.055,0.055,0.055,0.055,0.06,0.06,0.06,0.06,0.06,0.06,0.061,0.061,0.061,0.061,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.063,0.084,0.084]},{"repo":"fastapi","lenguaje":"Python","t0":"2025-09-01","commit":"3e2dbf9169","archivos":1133,"c":0.00464,"rmse":0.1836,"Dinf":1,"curva":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.004,0.004,0.004,0.004,0.022,0.022,0.022,0.022,0.022,0.023,0.023,0.023,0.023,0.036,0.038,0.038,0.038,0.038,0.038,0.038,0.038,0.038,0.04,0.04,0.041,0.045,0.045,0.045,0.045,0.045,0.045,0.045,0.045,0.045,0.045,0.045,0.045,0.045,0.05,0.05,0.05,0.05,0.05,0.05,0.051,0.051,0.051,0.051,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.053,0.075,0.075,0.075,0.075,0.075,0.075,0.075,0.075,0.079,0.079,0.079,0.079,0.079,0.079,0.079,0.079,0.098,0.098,0.098,0.098,0.098,0.098,0.102,0.102,0.59,0.59,0.613,0.613,0.613,0.613,0.613,0.613,0.613,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.626,0.649,0.649,0.649,0.649,0.663,0.663,0.663,0.663,0.72,0.72,0.72,0.72,0.72,0.774,0.774,0.774,0.774,0.774,0.776,0.776,0.776,0.776,0.776,0.778]},{"repo":"fastapi","lenguaje":"Python","t0":"2025-12-01","commit":"e752224bce","archivos":1193,"c":0.01564,"rmse":0.1249,"Dinf":0.783,"curva":[0,0.01,0.012,0.013,0.013,0.016,0.016,0.016,0.016,0.034,0.034,0.034,0.034,0.034,0.034,0.039,0.039,0.564,0.564,0.564,0.589,0.589,0.589,0.589,0.589,0.589,0.592,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.605,0.623,0.635,0.635,0.635,0.661,0.661,0.661,0.661,0.661,0.718,0.718,0.718,0.718,0.77,0.77,0.77,0.77,0.77,0.77,0.772,0.772,0.772,0.772,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.775,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.776,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777,0.777]},{"repo":"commons-lang","lenguaje":"Java","t0":"2025-06-01","commit":"13aebc396d","archivos":512,"c":0.01455,"rmse":0.1433,"Dinf":0.725,"curva":[0,0,0,0,0,0,0,0,0.002,0.002,0.428,0.447,0.449,0.449,0.453,0.471,0.475,0.504,0.529,0.529,0.529,0.529,0.535,0.535,0.537,0.539,0.539,0.539,0.545,0.545,0.545,0.545,0.545,0.545,0.545,0.549,0.549,0.658,0.658,0.658,0.658,0.658,0.658,0.66,0.66,0.66,0.66,0.66,0.66,0.66,0.662,0.666,0.666,0.668,0.668,0.668,0.668,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.67,0.68,0.682,0.686,0.686,0.686,0.691,0.691,0.691,0.691,0.691,0.691,0.691,0.691,0.693,0.695,0.695,0.695,0.695,0.695,0.695,0.695,0.695,0.695,0.695,0.697,0.699,0.699,0.705,0.705,0.709,0.709,0.709,0.709,0.709,0.709,0.709,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.746,0.748,0.748,0.748,0.748,0.748,0.748,0.748,0.748,0.748,0.748,0.748,0.748,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75,0.75]},{"repo":"commons-lang","lenguaje":"Java","t0":"2025-09-01","commit":"eb60952701","archivos":520,"c":0.00301,"rmse":0.0296,"Dinf":0.543,"curva":[0,0.01,0.012,0.012,0.012,0.013,0.025,0.025,0.025,0.029,0.031,0.031,0.031,0.037,0.042,0.056,0.056,0.062,0.075,0.075,0.075,0.075,0.075,0.075,0.142,0.142,0.142,0.142,0.146,0.148,0.148,0.148,0.152,0.152,0.152,0.156,0.16,0.16,0.173,0.173,0.173,0.173,0.173,0.173,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.181,0.188,0.188,0.188,0.188,0.188,0.188,0.188,0.188,0.19,0.192,0.192,0.192,0.192,0.215,0.215,0.215,0.215,0.215,0.215,0.215,0.215,0.215,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.217,0.219,0.219,0.219,0.219,0.219,0.221,0.223,0.223,0.227,0.227,0.227,0.227,0.229,0.229,0.229,0.229,0.242,0.242,0.242,0.246,0.25,0.25,0.258,0.258,0.258,0.258,0.262,0.262,0.262,0.263,0.263,0.263,0.263,0.263,0.298,0.298,0.298,0.298,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.352,0.352,0.352,0.354,0.354,0.354,0.356,0.36,0.363,0.363,0.365,0.367,0.367,0.369,0.369,0.371,0.371,0.371,0.373,0.373,0.373,0.373,0.373,0.373,0.373,0.377,0.377,0.377,0.377,0.377,0.377,0.379,0.379,0.379,0.379,0.379,0.379,0.379,0.379,0.379,0.385,0.385,0.385,0.385,0.385,0.385]},{"repo":"commons-lang","lenguaje":"Java","t0":"2025-12-01","commit":"dd176580c9","archivos":527,"c":0.00325,"rmse":0.0509,"Dinf":0.396,"curva":[0,0,0,0,0.004,0.009,0.011,0.015,0.019,0.019,0.019,0.021,0.021,0.021,0.021,0.046,0.046,0.046,0.049,0.053,0.053,0.074,0.074,0.08,0.082,0.085,0.085,0.087,0.102,0.102,0.102,0.102,0.102,0.165,0.165,0.165,0.165,0.235,0.235,0.235,0.235,0.235,0.235,0.235,0.237,0.237,0.239,0.239,0.239,0.241,0.247,0.247,0.249,0.252,0.256,0.256,0.258,0.26,0.26,0.262,0.262,0.264,0.264,0.264,0.268,0.268,0.268,0.268,0.268,0.268,0.268,0.271,0.271,0.271,0.271,0.271,0.273,0.275,0.275,0.275,0.275,0.275,0.275,0.275,0.275,0.275,0.285,0.285,0.285,0.285,0.285,0.285,0.285,0.285,0.285,0.285,0.288,0.288,0.288,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.292,0.292,0.292,0.292,0.292,0.292,0.292,0.292,0.292,0.292,0.292,0.292,0.292,0.306,0.306,0.306,0.307,0.307,0.307,0.307,0.307,0.307,0.307,0.311,0.313,0.313,0.313,0.313,0.313,0.313,0.313,0.313,0.317,0.317,0.317,0.334,0.334,0.334,0.336,0.336,0.336,0.336,0.336,0.34,0.378,0.381,0.381,0.381,0.383,0.404,0.404,0.404,0.404,0.404,0.404,0.404,0.414,0.417,0.417,0.417,0.417,0.417,0.417,0.425,0.425,0.425,0.425]},{"repo":"django","lenguaje":"Python","t0":"2025-06-01","commit":"1a74434399","archivos":2839,"c":0.00174,"rmse":0.0354,"Dinf":0.315,"curva":[0,0,0,0,0,0,0,0.004,0.006,0.008,0.008,0.008,0.008,0.01,0.01,0.012,0.014,0.014,0.014,0.014,0.016,0.023,0.023,0.024,0.024,0.024,0.025,0.025,0.025,0.026,0.026,0.031,0.031,0.031,0.032,0.033,0.033,0.033,0.033,0.033,0.033,0.033,0.033,0.033,0.034,0.034,0.034,0.034,0.034,0.035,0.035,0.037,0.037,0.038,0.038,0.043,0.044,0.173,0.174,0.174,0.174,0.174,0.174,0.175,0.175,0.175,0.175,0.175,0.176,0.177,0.178,0.178,0.179,0.179,0.179,0.179,0.179,0.179,0.179,0.18,0.18,0.181,0.181,0.181,0.182,0.182,0.184,0.184,0.184,0.184,0.184,0.184,0.185,0.185,0.186,0.186,0.186,0.186,0.186,0.187,0.188,0.192,0.192,0.192,0.192,0.192,0.192,0.193,0.193,0.194,0.194,0.195,0.198,0.2,0.2,0.2,0.2,0.201,0.201,0.202,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.203,0.207,0.207,0.207,0.209,0.209,0.211,0.212,0.212,0.212,0.212,0.213,0.213,0.213,0.213,0.215,0.215,0.215,0.215,0.216,0.216,0.216,0.216,0.216,0.216,0.216,0.217,0.217,0.217,0.217,0.217,0.217,0.219,0.219,0.219,0.219,0.219,0.219,0.219,0.221,0.221,0.221,0.221]},{"repo":"django","lenguaje":"Python","t0":"2025-09-01","commit":"6c37a2fbb2","archivos":2855,"c":0.00103,"rmse":0.008,"Dinf":0.271,"curva":[0,0,0,0,0.003,0.004,0.011,0.011,0.011,0.011,0.011,0.011,0.012,0.013,0.017,0.017,0.02,0.025,0.03,0.031,0.033,0.033,0.033,0.037,0.04,0.04,0.041,0.042,0.042,0.042,0.043,0.043,0.044,0.044,0.046,0.046,0.046,0.046,0.046,0.046,0.046,0.046,0.046,0.046,0.05,0.052,0.053,0.059,0.06,0.064,0.064,0.066,0.067,0.067,0.068,0.068,0.069,0.069,0.071,0.071,0.074,0.074,0.076,0.076,0.076,0.076,0.077,0.079,0.079,0.081,0.081,0.081,0.081,0.081,0.082,0.086,0.087,0.087,0.087,0.087,0.089,0.089,0.09,0.091,0.091,0.091,0.093,0.094,0.094,0.094,0.094,0.094,0.094,0.096,0.096,0.098,0.098,0.101,0.101,0.101,0.101,0.102,0.102,0.103,0.104,0.104,0.104,0.105,0.105,0.106,0.107,0.109,0.109,0.109,0.11,0.11,0.111,0.111,0.113,0.113,0.114,0.114,0.114,0.115,0.115,0.115,0.116,0.116,0.118,0.118,0.118,0.118,0.119,0.119,0.119,0.12,0.12,0.121,0.121,0.122,0.122,0.13,0.131,0.132,0.132,0.133,0.133,0.133,0.133,0.134,0.135,0.135,0.136,0.136,0.145,0.145,0.145,0.147,0.147,0.148,0.15,0.15,0.15,0.151,0.16,0.16,0.16,0.16,0.16,0.16,0.16,0.16,0.16,0.16,0.16,0.163,0.163,0.163,0.163,0.164,0.165]},{"repo":"django","lenguaje":"Python","t0":"2025-12-01","commit":"e94b19f6ab","archivos":2884,"c":0.0011,"rmse":0.0102,"Dinf":0.238,"curva":[0,0.005,0.005,0.008,0.009,0.012,0.012,0.012,0.012,0.014,0.015,0.016,0.018,0.02,0.02,0.022,0.023,0.025,0.026,0.03,0.03,0.03,0.032,0.032,0.034,0.034,0.036,0.037,0.037,0.038,0.038,0.04,0.04,0.04,0.041,0.041,0.043,0.043,0.043,0.044,0.044,0.044,0.044,0.046,0.047,0.048,0.048,0.05,0.05,0.061,0.062,0.064,0.064,0.066,0.066,0.066,0.066,0.067,0.068,0.069,0.069,0.069,0.079,0.079,0.084,0.084,0.084,0.085,0.087,0.087,0.087,0.089,0.1,0.1,0.1,0.101,0.101,0.101,0.101,0.101,0.101,0.101,0.102,0.104,0.104,0.105,0.105,0.107,0.108,0.109,0.109,0.109,0.111,0.111,0.112,0.113,0.114,0.115,0.115,0.115,0.116,0.117,0.12,0.12,0.12,0.12,0.122,0.122,0.122,0.124,0.124,0.124,0.124,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.126,0.126,0.126,0.128,0.128,0.128,0.128,0.129,0.131,0.131,0.131,0.131,0.131,0.131,0.132,0.132,0.132,0.132,0.132,0.133,0.133,0.134,0.134,0.139,0.139,0.14,0.14,0.14,0.14,0.14,0.141,0.141,0.142,0.142,0.143,0.146,0.148,0.15,0.15,0.15,0.15,0.15,0.153,0.153,0.157,0.158,0.158,0.158,0.158,0.159,0.16,0.161,0.161,0.162,0.162,0.165,0.165,0.165,0.165,0.165,0.165]}]'),s0={flask:{nombre:"flask",gitlog:X0,lstree:ee,t0:"2025-09-01"},requests:{nombre:"requests",gitlog:ae,lstree:te,t0:"2025-06-01"},calidad:se},W=ne,e0=new Map,x0=(e,t)=>(e0.has(e)||(e0.size>60&&e0.clear(),e0.set(e,t())),e0.get(e)),N0=e=>JSON.stringify(e);function Q0(e){const t=isFinite(e.P)?e.P:300,a=Math.min(4e3,Math.max(200,8*t)),n=Math.min(.5,Math.max(.02,Math.min(t,a)/200));return{tf:a,h:n}}function B(e){return x0("op"+N0(e),()=>{const t=P.analitica(e),{tf:a,h:n}=Q0(t),m=performance.now(),r=P.simular("v1",e,[0,.1],a,n),h=performance.now()-m;let b=NaN,d=NaN;if(r.resets.length>=3){const s=r.resets[1],p=r.resets[r.resets.length-1];let f=0;for(let g=1;g<r.t.length;g++)r.t[g-1]>=s&&r.t[g]<=p&&(f+=.5*(r.D[g]+r.D[g-1])*(r.t[g]-r.t[g-1]));b=f/(p-s),d=(p-s)/(r.resets.length-2)}let u=0,c=0;for(let s=1;s<r.t.length;s++)if(r.t[s]>a/2){const p=r.t[s]-r.t[s-1];u+=.5*(r.T[s]+r.T[s-1])*p,c+=p}return{an:t,s:r,tf:a,h:n,ms:h,Dnum:b,Pnum:d,Tm:u/c}})}function oe(e,t){const a=[];for(let r=.3;r<=.62001;r+=.0025)a.push(r);const n=a.map(r=>P.analitica({...e,theta:r}).Tbar),m=t?x0("bif"+N0({...e,theta:0}),()=>{const r=[];for(let h=.32;h<=.62001;h+=.02){const b={...e,theta:h},{tf:d,h:u}=Q0(P.analitica(b));r.push({x:h,y:P.Tmedia("v1",b,[0,.1],d,u,d/2).media})}return r}):[];return{ths:a,curva:n,pts:m}}function re(e,t,a,n){const m=B(e),r={...e};return n&&isFinite(m.an.P)&&(r.I=m.an.P),{sa:P.simular(t,r,[0,.1],m.tf,m.h),sb:P.simular(a,r,[0,.1],m.tf,m.h),tf:m.tf}}const r0={desfase:e=>U.desfaseCSV(e),calidad:e=>U.calidadCSV(e),git:(e,t,a,n)=>{const m=U.gitLog(e),r=t?U.lsTree(t):null,h=o0.preparar(m,r,n?+n:null,a||null);return{commits:m.length,N:h.N,dias:h.dias,t0:h.t0,universo:h.universo}},escenario:e=>U.escenario(e)};function ie(e){const t=(e.desfase||[]).map(n=>({...n,origen:"CSV/JSON"})),a=w0(e.git);return a&&t.unshift({nombre:`${e.git.nombre} (git, desde ${a.t0})`,puntos:o0.curva(a,180),origen:"git"}),t}function w0(e){return e?x0("git"+e.nombre+e.t0+e.N+e.gitlog.length,()=>{try{return o0.preparar(U.gitLog(e.gitlog),e.lstree?U.lsTree(e.lstree):null,e.N?+e.N:null,e.t0||null)}catch{return null}}):null}const k0={c:e=>({poisson:a0.ajustarC(e),dinf:a0.ajustarDinf(e),rafagas:a0.rafagas(e,.1)}),gamma:e=>a0.ajustarGamma(e,1e3)};function R0(e,t,a,n){const m=w0(e);if(!m)return null;const r=o0.comparar(m,t,a,n||null,180),h=r.umbral.serie[r.umbral.serie.length-1];return{...r,prep:m,hoy:h}}function ce(){return{modelo:K0(P),datos:Z0(a0,U,o0,{flask:s0.flask,calidad:s0.calidad})}}function $0(){const e=W.map(a=>a.c).sort((a,n)=>a-n),t=a=>{const n=a*(e.length-1),m=Math.floor(n),r=Math.ceil(n);return e[m]+(e[r]-e[m])*(n-m)};return{cmed:t(.5),c25:t(.25),c75:t(.75),rmse:W.map(a=>a.rmse).sort((a,n)=>a-n)[7]}}function le(e){const t=P.analitica(e).adopta;let a=0,n=0;for(let m=.2;m<=.6001;m+=.05)for(const r of[.53,.54,.55,.56,.57])for(const h of[4e-4,.0012,.002,.0031,.0156,.05])n++,P.analitica({...e,gamma:m,q0:r,c:h}).adopta===t&&a++;return{igual:a,tot:n}}function de(e){const t=B(e),a=[];for(let n=0;n<20;n++){const m=performance.now();P.simular("v1",e,[0,.1],t.tf,t.h),a.push(performance.now()-m)}return a.sort((n,m)=>n-m),(a[9]+a[10])/2}const v0=[{id:"inicio",label:"Inicio",panel:!1},{id:"simulacion",label:"Simulación",grupo:"Modelo",panel:!0},{id:"atlas",label:"Atlas",grupo:"Modelo",panel:!0},{id:"versiones",label:"Versiones",grupo:"Modelo",panel:!0},{id:"datos",label:"Datos",grupo:"Tus datos",panel:!1},{id:"calibracion",label:"Calibración",grupo:"Tus datos",panel:!1},{id:"politicas",label:"Políticas",grupo:"Tus datos",panel:!1},{id:"literatura",label:"Literatura",grupo:"Evidencia",panel:!1},{id:"metricas",label:"Métricas y pruebas",grupo:"Evidencia",panel:!1},{id:"roadmap",label:"Roadmap TRL",grupo:"Paquete",panel:!1},{id:"ciencia",label:"Ciencia abierta",grupo:"Paquete",panel:!1},{id:"arquitectura",label:"Arquitectura",grupo:"Paquete",panel:!1}],F0=()=>{const e=location.hash.slice(1);return v0.some(t=>t.id===e)?e:"inicio"};function ue(e){const t=document.querySelector("#nav");t.innerHTML=v0.map(n=>`<a href="#${n.id}" data-v="${n.id}">${n.grupo?`<span class="grupo">${n.grupo} ·</span>`:""}${n.label}</a>`).join("");const a=()=>{const n=F0(),m=v0.find(r=>r.id===n);document.querySelectorAll("section[data-vista]").forEach(r=>r.hidden=r.dataset.vista!==n),document.querySelector("#layout").classList.toggle("sin-panel",!m.panel),t.querySelectorAll("a").forEach(r=>r.classList.toggle("activa",r.dataset.v===n)),e(n)};window.addEventListener("hashchange",()=>{a(),window.scrollTo(0,0)}),a()}const{C:E,f:N,fg:u0,esc:me,chart:G}=m0,L=e=>document.querySelector(e),p0=["c","theta","gamma","tau","q0","a","b","eps","I"],A=P.PARAMS,pe=(e,t)=>A[e].log?(Math.log(t)-Math.log(A[e].min))/(Math.log(A[e].max)-Math.log(A[e].min)):(t-A[e].min)/(A[e].max-A[e].min),fe=(e,t)=>A[e].log?Math.exp(Math.log(A[e].min)+t*(Math.log(A[e].max)-Math.log(A[e].min))):A[e].min+t*(A[e].max-A[e].min),f0=(e,t)=>e==="eps"?t.toExponential(1).replace(".",","):u0(t,3),I0={montar(){L("#sliders").innerHTML=p0.map(e=>`<div class="ctl"><label for="s-${e}"><span>${A[e].nombre}</span><span class="num" id="v-${e}"></span></label>
+      <input type="range" id="s-${e}" min="0" max="1000" step="1"><div class="rango"><span>${f0(e,A[e].min)} ${A[e].u}</span><span>${f0(e,A[e].max)} ${A[e].u}</span></div><div class="fuente" id="fu-${e}">${A[e].fuente}</div></div>`).join(""),p0.forEach(e=>L("#s-"+e).addEventListener("input",t=>d0(e,fe(e,t.target.value/1e3)))),L("#escenarios").innerHTML=C0.map(e=>`<button data-e="${e.id}">${e.nombre}</button>`).join(""),document.querySelectorAll("#escenarios button").forEach(e=>e.addEventListener("click",()=>g0(e.dataset.e))),L("#btn-restaurar").addEventListener("click",()=>g0("nominal")),L("#sel-rep").addEventListener("change",e=>q0(e.target.value,j.ctx.N)),L("#sel-N").addEventListener("change",e=>q0(j.ctx.rep,+e.target.value))},render(){const e=j.p;p0.forEach(t=>{L("#s-"+t).value=Math.round(pe(t,e[t])*1e3),L("#v-"+t).textContent=f0(t,e[t])+" "+A[t].u,L("#fu-"+t).innerHTML=j.fuentes[t]?`<b style="color:var(--verde)">calibrado con tus datos</b> · ${A[t].fuente}`:A[t].fuente}),L("#sel-rep").value=j.ctx.rep,L("#sel-N").value=String(j.ctx.N),L("#lbl-qstar").textContent=N(e.Qstar,4),L("#lbl-qfuente").innerHTML=j.fuentes.Qstar?'<b style="color:var(--verde)">(calibrado)</b>':"(techo v0)",document.querySelectorAll("#escenarios button").forEach(t=>t.classList.toggle("activo",t.dataset.e===j.escenario))}},he={render(){const e=j.p,t=B(e),{an:a,s:n,tf:m,h:r,ms:h,Tm:b}=t,d=L("#veredicto");a.adopcionPosible?a.adopta?(d.className="veredicto si",d.innerHTML=`El equipo sigue usando el asistente. Se reindexa cada ${N(a.P,1)} días (${N(365/a.P,1)} veces al año)${a.limitaPresupuesto?", limitado por el presupuesto τ":""}. Margen: se puede espaciar hasta <b>${N(a.Pmax,1)} días</b> (θ hasta ${N(a.thetaT,3)}).`):(d.className="veredicto no",d.innerHTML=`La confianza colapsa: la calidad media Q̄ = ${N(a.Qbar,3)} queda por debajo de q0 = ${N(e.q0,2)}. ${a.limitaPresupuesto?`El presupuesto obliga a esperar ${N(e.tau,1)} días y con c = ${u0(e.c)} eso ya es demasiado (c* = ${u0(a.cStar)}).`:`Hay que subir el umbral θ por encima de ${N(a.thetaT,3)} (reindexar cada ${N(a.Pmax,1)} días o menos).`}`):(d.className="veredicto no",d.innerHTML=`Con ${P.TECHO[e.rep].nombre} y N = ${e.N.toLocaleString("es-CO")} el techo Q* = ${N(e.Qstar,3)} ya está por debajo de q0 = ${N(e.q0,2)}: <u>ninguna política de reindexación salva la adopción</u>. Hay que cambiar de representación.`);const u=[[N(a.P,1)+" d","Días entre reindexaciones P"],[N(a.Pmax,1)+" d","Máximo de días que tolera la adopción"],[N(a.Dbar,3),"Desfase medio D̄"],[N(a.Qbar,3),"Calidad media Q̄ (q0 = "+N(e.q0,2)+")"],[N(a.mu,3),"Multiplicador de Floquet μ (>1 adopta)"],[N(b,3),"Confianza media T (simulada)"]];L("#kpis").innerHTML=u.map(([s,p])=>`<div class="kpi"><div class="v">${s}</div><div class="l">${p}</div></div>`).join("");const c=[Math.min(.3,e.Qstar*(1-e.gamma))-.01,Math.max(.66,e.Qstar+.02)];G(L("#ch-q"),{titulo:"Calidad de recuperación Q(t)",xlim:[0,m],ylim:c,xlabel:"días",ylabel:"Q",series:[{x:n.t,y:n.Q,color:E.azul}],hlineas:[{y:e.theta,color:E.ambar,label:"θ (reindexar)"},{y:e.q0,color:E.rosa,label:"q0"}],leyenda:[{color:E.azul,label:"Q(t) v1"},{color:E.ambar,label:"umbral θ"},{color:E.rosa,label:"calidad mínima q0"}]}),G(L("#ch-t"),{titulo:"Confianza del equipo T(t)",xlim:[0,m],ylim:[0,Math.max(.1,...n.T)*1.1],xlabel:"días",ylabel:"T",series:[{x:n.t,y:n.T,color:E.violeta}]}),G(L("#ch-fase"),{titulo:"Plano de fase (D, T)",xlim:[0,Math.max(.05,Math.min(1,Math.max(...n.D)*1.1))],ylim:[0,Math.max(.1,...n.T)*1.1],xlabel:"desfase D",ylabel:"T",series:[{x:n.D,y:n.T,color:E.azul,ancho:1.3}],vlineas:[{x:a.Dmax,color:E.ambar,label:"Dmax"}],puntos:[{x:n.D[n.D.length-1],y:n.T[n.T.length-1],color:E.tinta,label:"final"}]}),G(L("#ch-d"),{titulo:"Desfase del índice D(t)",xlim:[0,m],ylim:[0,1],xlabel:"días",ylabel:"D",series:[{x:n.t,y:n.D,color:E.ambar}],hlineas:[{y:a.Dmax,color:E.ambar,label:"Dmax = "+N(a.Dmax,3)}]}),L("#metodo").innerHTML=`Método: Runge-Kutta 4 de paso fijo h = <span class="num">${u0(r)}</span> días con detección de eventos (cruce de D = Dmax por interpolación lineal; error de periodo &lt; 1e-5). Horizonte ${N(m,0)} días · condición inicial (D, T) = (0; 0,1) · ${n.t.length.toLocaleString("es-CO")} puntos · ${n.resets.length} reindexaciones · cómputo ${N(h,1)} ms.`}},be={render(e){const t=j.p,a=B(t),n=a.an,m=oe(t,e),r=Math.max(.1,...m.curva,a.Tm,...m.pts.map(v=>v.y))*1.15;G(L("#ch-bif"),{titulo:"A2 · Bifurcación no suave en θ: confianza media frente al umbral",xlim:[.3,.62],ylim:[0,r],xlabel:"umbral de reindexación θ",ylabel:"T medio",series:[{x:m.ths,y:m.curva,color:E.azul}],vlineas:[{x:n.thetaB,color:E.tenue,label:"θ_B (frontera)"},{x:n.thetaT,color:E.rosa,label:"θ_T (transcrítica)",fila:1},{x:n.thetaP,color:E.ambar,label:"θ_P (presupuesto)",fila:2}],puntos:m.pts.map(v=>({x:v.x,y:v.y,color:E.azul,relleno:"#fff",r:3.2})).concat([{x:t.theta,y:a.Tm,color:E.ambar,r:6,label:"operación"}]),leyenda:[{color:E.azul,label:"analítica (aproximación promediada)"},{color:E.azul,label:"○ simulación completa",dash:1},{color:E.ambar,label:"punto de operación"}]});const h=[],b=70,d=48,u=Math.log10(3e-4),c=0;for(let v=0;v<b;v++)for(let o=0;o<d;o++){const i=10**(u+v/b*(c-u)),y=10**(u+(v+1)/b*(c-u)),x=.3+o/d*.32,_=.3+(o+1)/d*.32;h.push({x0:i,x1:y,y0:x,y1:_,color:P.analitica({...t,c:Math.sqrt(i*y),theta:(x+_)/2}).adopta?"#2A7DB824":"#C2566B1C"})}const s=[];for(let v=0;v<=200;v++)s.push(10**(u+v/200*(c-u)));G(L("#ch-plano"),{titulo:"A4 · Plano de dos parámetros (c, θ)",xlog:!0,xlim:[3e-4,1],ylim:[.3,.62],xlabel:"tasa de cambio del código c (1/día, escala log)",ylabel:"θ",celdas:h,bandas:[{eje:"x",a:.0012,b:.0031,color:"#B5801E30"}],series:[{x:s,y:s.map(v=>P.analitica({...t,c:v}).thetaP),color:E.ambar,dash:"6 4"},{x:s,y:s.map(()=>n.thetaB),color:E.tenue,dash:"3 3",ancho:1.2}],vlineas:[{x:n.cStar,color:E.rosa,label:"c*"},{x:.05,color:E.tenue,label:"supuesto 0,05",fila:2}],puntos:[{x:t.c,y:t.theta,color:E.tinta,r:5.5,label:"operación"}],leyenda:[{color:"#2A7DB8",label:"región de adopción"},{color:"#C2566B",label:"abandono"},{color:E.ambar,label:"θ_P(c) y banda de c medido (P25–P75)"},{color:E.tenue,label:"θ_B"}]});const p=[],f=50,g=48;for(let v=0;v<f;v++)for(let o=0;o<g;o++){const i=.5+v/f*.12,y=.5+(v+1)/f*.12,x=.36+o/g*.26,_=.36+(o+1)/g*.26;p.push({x0:i,x1:y,y0:x,y1:_,color:P.analitica({...t,q0:(i+y)/2,theta:(x+_)/2}).adopta?"#2A7DB824":"#C2566B1C"})}const T=[];for(let v=.5;v<=.6201;v+=.002)T.push(v);G(L("#ch-q0"),{titulo:"A3 · Codim 2 suave (q0, θ): cuanto más exige el equipo, más seguido hay que reindexar",xlim:[.5,.62],ylim:[.36,.62],xlabel:"q0: calidad mínima que exige el equipo",ylabel:"θ",celdas:p,series:[{x:T,y:T.map(v=>P.analitica({...t,q0:v}).thetaT),color:E.tinta}],puntos:[{x:t.q0,y:t.theta,color:E.ambar,r:5.5,label:"operación"}],leyenda:[{color:E.tinta,label:"θ_T(q0): Q̄ = q0"},{color:"#2A7DB8",label:"adopción"},{color:"#C2566B",label:"abandono"}]}),L("#laminas").innerHTML=[["A1","Codim-1 suave en q0 (transcrítica)","MS26_E11_Atlas_A1_A2_codim1.m"],["A2","Codim-1 no suave en θ (frontera)","MS26_E11_Atlas_A1_A2_codim1.m"],["A3","Codim-2 suave (q0, θ) · error ×2 = 1e-3","MS26_E11_Atlas_A3_codim2_suave.m"],["A4","Plano (c, θ) codim-2","MS26_E11_Atlas_A4_codim2.m"],["A5","Galería de regímenes","MS26_E11_Atlas_A5_galeria.m"],["A7","Lámina Faro: días máximos","MS26_E11_Atlas_A7_faro.m"]].map(([v,o,i])=>`<span title="${i}"><b>${v}</b> v1 · ${o}</span>`).join("")}},H0={montar(e){const t=Object.keys(P.REGISTRY);L("#sel-va").innerHTML=t.map(a=>`<option ${a==="v1"?"selected":""}>${a}</option>`).join(""),L("#sel-vb").innerHTML=t.map(a=>`<option ${a==="lit-ChoGarciaMolina-2003"?"selected":""}>${a}</option>`).join(""),["#sel-va","#sel-vb","#chk-igualar"].forEach(a=>L(a).addEventListener("change",e)),L("#tbl-registro").innerHTML="<tr><th>id</th><th>semver</th><th>nombre</th><th>parámetros que usa</th><th>fuente</th></tr>"+Object.values(P.REGISTRY).map(a=>`<tr><td class="mono">${a.id}</td><td class="mono">${a.semver}</td><td>${a.nombre}</td><td class="mono" style="font-size:12px">${a.usa.join(", ")}</td><td style="font-size:12px">${a.fuente}</td></tr>`).join("")},render(){const e=j.p,t=L("#sel-va").value,a=L("#sel-vb").value,{sa:n,sb:m,tf:r}=re(e,t,a,L("#chk-igualar").checked);G(L("#ch-cmp-q"),{titulo:"Calidad Q(t): A frente a B",xlim:[0,r],ylim:[Math.min(.3,e.Qstar*(1-e.gamma))-.01,Math.max(.66,e.Qstar+.02)],xlabel:"días",ylabel:"Q",series:[{x:n.t,y:n.Q,color:E.azul},{x:m.t,y:m.Q,color:E.violeta,dash:"6 3"}],hlineas:[{y:e.q0,color:E.rosa,label:"q0"}],leyenda:[{color:E.azul,label:"A · "+t},{color:E.violeta,label:"B · "+a}]}),G(L("#ch-cmp-t"),{titulo:"Confianza T(t): A frente a B",xlim:[0,r],ylim:[0,Math.max(.1,...n.T,...m.T)*1.1],xlabel:"días",ylabel:"T",series:[{x:n.t,y:n.T,color:E.azul},{x:m.t,y:m.T,color:E.violeta,dash:"6 3"}],leyenda:[{color:E.azul,label:"A · "+t},{color:E.violeta,label:"B · "+a}]});const h=b=>{const d=P.REGISTRY[b];return`<div><h3>${b} · ${d.nombre} <span class="badge ${d.externa?"gris":"azul"}">${d.semver}</span></h3><pre class="eq">${me(d.ecuaciones)}</pre><div class="nota"><b>Cambios:</b> ${d.cambios}</div><div class="nota"><b>Supuestos:</b> ${d.supuestos.join(" ")}</div><div class="nota"><b>Fuente:</b> ${d.fuente}</div></div>`};L("#cmp-fichas").innerHTML=h(t)+h(a)}},{C:Q,f:C,fg:l0,esc:Z,chart:y0}=m0,M=e=>document.querySelector(e),w=(e,t,a)=>{M(e).innerHTML=`<div class="msg ${t?"ok":"err"}">${Z(a)}</div>`},O0={montar(){document.querySelectorAll(".carga").forEach(e=>{const t=e.querySelector("input[type=file]");e.addEventListener("dragover",a=>{a.preventDefault(),e.classList.add("sobre")}),e.addEventListener("dragleave",()=>e.classList.remove("sobre")),e.addEventListener("drop",a=>{a.preventDefault(),e.classList.remove("sobre"),a.dataTransfer.files[0]&&E0(e.dataset.tipo,a.dataTransfer.files[0])}),t.addEventListener("change",()=>t.files[0]&&E0(e.dataset.tipo,t.files[0]))}),M("#ej-medicion").addEventListener("click",()=>z0(JSON.stringify(W),"medicion_c.json")),M("#ej-calidad").addEventListener("click",()=>G0(s0.calidad,"calidad_SINTETICA.csv")),M("#ej-flask").addEventListener("click",()=>j0(s0.flask)),M("#ej-requests").addEventListener("click",()=>j0(s0.requests)),M("#btn-procesar-git").addEventListener("click",V0),M("#btn-copiar-cmd").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(M("#cmd-git").textContent),w("#msg-git",!0,"Comandos copiados.")}catch{w("#msg-git",!1,"No pude copiar: selecciónalos a mano.")}}),M("#btn-exp-esc").addEventListener("click",async()=>{const e=await X.exportar("escenario_rastrorag.json",A0(),"application/json");w("#msg-esc",!0,e==="copiado"?"Escenario descargado y copiado al portapapeles.":"Escenario descargado.")}),M("#f-escenario").addEventListener("change",async e=>{try{W0(r0.escenario(await X.leerArchivo(e.target.files[0]))),w("#msg-esc",!0,"Escenario cargado: los parámetros ya cambiaron en todas las secciones.")}catch(t){w("#msg-esc",!1,t.message)}}),M("#btn-borrar-datos").addEventListener("click",()=>{V(e=>{e.datos={desfase:[],calidad:null,git:null}}),w("#msg-esc",!0,"Datos cargados borrados de este navegador.")})},render(){const e=j.datos.desfase;M("#tbl-desfase").innerHTML=e.length?'<tr><th>serie</th><th class="num">puntos</th><th class="num">D final</th><th></th></tr>'+e.map((n,m)=>`<tr><td>${Z(n.nombre)}</td><td class="num">${n.puntos.length}</td><td class="num">${C(n.puntos[n.puntos.length-1].D,3)}</td><td><button class="peq" data-quitar="${m}">Quitar</button></td></tr>`).join(""):"",document.querySelectorAll("[data-quitar]").forEach(n=>n.addEventListener("click",()=>V(m=>m.datos.desfase.splice(+n.dataset.quitar,1))));const t=j.datos.calidad;M("#res-calidad").textContent=t?`Cargados ${t.puntos.length} pares (D, Q) de «${t.nombre}». Ve a Calibración para estimar γ.`:"";const a=j.datos.git;a&&!M("#msg-git").innerHTML&&w("#msg-git",!0,`Historial en memoria: ${a.nombre} desde ${a.t0}. Ve a Políticas o Calibración.`)}};let z={gitlog:null,lstree:null,nombre:"mi repositorio"};async function E0(e,t){try{const a=await X.leerArchivo(t);if(e==="desfase")z0(a,t.name);else if(e==="calidad")G0(a,t.name);else if(e==="gitlog"){z.gitlog=a,z.nombre=t.name.replace(/\.[^.]+$/,"");const n=r0.git(a,null,null,1);M("#in-t0").value||(M("#in-t0").value=n.t0),w("#msg-git",!0,`Historial leído: ${n.commits} commits. Ahora carga archivos.txt y pulsa «Procesar historial».`)}else e==="lstree"&&(z.lstree=a,w("#msg-git",!0,`Lista de archivos leída: ${a.split(`
+`).filter(Boolean).length} archivos.`))}catch(a){w(e==="desfase"?"#msg-desfase":e==="calidad"?"#msg-calidad":"#msg-git",!1,a.message)}}function z0(e,t){try{const a=r0.desfase(e);V(n=>{n.datos.desfase=n.datos.desfase.concat(a)}),w("#msg-desfase",!0,`«${t}»: ${a.length} serie(s) cargada(s).`)}catch(a){w("#msg-desfase",!1,a.message)}}function G0(e,t){try{const a=r0.calidad(e);V(n=>{n.datos.calidad={nombre:t,puntos:a}}),w("#msg-calidad",!0,`«${t}»: ${a.length} pares (D, Q).`)}catch(a){w("#msg-calidad",!1,a.message)}}function j0(e){z={gitlog:e.gitlog,lstree:e.lstree,nombre:e.nombre},M("#in-t0").value=e.t0,M("#in-N").value="",V0()}function V0(){try{if(!z.gitlog)throw new Error("Primero carga historial.txt (o usa un ejemplo).");const e=r0.git(z.gitlog,z.lstree,M("#in-t0").value,M("#in-N").value);V(t=>{t.datos.git={nombre:z.nombre,gitlog:z.gitlog,lstree:z.lstree,t0:e.t0,N:M("#in-N").value||null}}),w("#msg-git",!0,`${z.nombre}: ${e.commits} commits, ${e.N} archivos en el índice, ${e.dias} días desde ${e.t0}. Listo para Políticas y Calibración.`)}catch(e){w("#msg-git",!1,e.message)}}const B0={montar(e){M("#sel-serie").addEventListener("change",e)},render(){const e=ie(j.datos),t=M("#sel-serie"),a=t.value;t.innerHTML=e.length?e.map((c,s)=>`<option value="${s}">${Z(c.nombre)}</option>`).join(""):"<option>— carga datos de desfase o un historial git —</option>",a&&+a<e.length&&(t.value=a);const n=e[+t.value||0];let m=null;if(n)try{const c=k0.c(n.puntos);m=c.poisson.c;const s=Math.max(...n.puntos.map(f=>f.t)),p=[];for(let f=0;f<=s;f+=s/200)p.push(f);y0(M("#ch-cal-c"),{titulo:"Desfase medido y ajustes",xlim:[0,s],ylim:[0,1],xlabel:"días desde t0",ylabel:"D",series:[{x:n.puntos.map(f=>f.t),y:n.puntos.map(f=>f.D),color:Q.ambar,escalon:!0},{x:p,y:p.map(c.poisson.f),color:Q.tinta,ancho:2},{x:p,y:p.map(c.dinf.f),color:Q.violeta,dash:"6 3"}],vlineas:c.rafagas.map(f=>({x:f.dia,color:Q.rosa,label:"ráfaga"})),leyenda:[{color:Q.ambar,label:"medido"},{color:Q.tinta,label:"Poisson 1 − e^{−cΔ}"},{color:Q.violeta,label:"D∞ (1 − e^{−kΔ})"}]}),M("#res-c").innerHTML=`<div class="kpis"><div class="kpi"><div class="v">${l0(c.poisson.c,3)}</div><div class="l">c ajustado (1/día) · RMSE ${C(c.poisson.rmse,3)}</div></div>
+          <div class="kpi"><div class="v">${C(c.dinf.Dinf,2)}</div><div class="l">fracción que llega a cambiar D∞ · RMSE ${C(c.dinf.rmse,3)}</div></div>
+          <div class="kpi"><div class="v">${c.rafagas.length}</div><div class="l">ráfagas (saltos ≥ 0,10 en un día)</div></div></div>
+          <div class="fila"><button class="prim peq" id="usar-c">Usar c = ${l0(c.poisson.c,3)} en el modelo</button></div>
+          <div class="nota">${c.rafagas.length?"Hay ráfagas: el modelo de Poisson las promedia. Por eso conviene reindexar por umbral medido y no por calendario (ver Políticas).":"Sin ráfagas grandes en esta serie."}</div>`,M("#usar-c").addEventListener("click",()=>d0("c",c.poisson.c,"calibrado"))}catch(c){M("#res-c").innerHTML=`<div class="msg err">${Z(c.message)}</div>`}else M("#ch-cal-c").innerHTML="",M("#res-c").innerHTML='<div class="veredicto info">Carga una serie en <a href="#datos">Datos</a>.</div>';const r=j.datos.calidad;let h=null;if(r)try{h=k0.gamma(r.puntos),y0(M("#ch-cal-g"),{titulo:`Calidad frente a desfase · ${r.nombre}`,xlim:[0,Math.max(.1,...r.puntos.map(s=>s.D))*1.05],ylim:[Math.min(...r.puntos.map(s=>s.Q))-.02,Math.max(...r.puntos.map(s=>s.Q))+.02],xlabel:"desfase D",ylabel:"Q",series:[{x:[0,1],y:[h.Qstar,h.Qstar*(1-h.gamma)],color:Q.tinta,ancho:2}],puntos:r.puntos.map(s=>({x:s.D,y:s.Q,color:Q.azul,r:3,op:.8})),leyenda:[{color:Q.azul,label:"medido"},{color:Q.tinta,label:"Q = Q*(1 − γD)"}]});const c=h.ancho<.15;M("#res-g").innerHTML=`<div class="kpis"><div class="kpi"><div class="v">${C(h.gamma,3)}</div><div class="l">γ · IC 95 % [${C(h.ic[0],3)}; ${C(h.ic[1],3)}]</div></div>
+          <div class="kpi"><div class="v">${C(h.Qstar,3)}</div><div class="l">Q* (calidad con índice fresco)</div></div><div class="kpi"><div class="v">${C(h.r2,2)}</div><div class="l">R² · ${h.n} pares</div></div></div>
+          <div class="veredicto ${c?"si":"info"}">Criterio del Hito 1 (ancho del IC &lt; 0,15): ${c?"cumplido":"aún no"} (ancho = ${C(h.ancho,3)}).${/SINTETICA/i.test(r.nombre)?" Ojo: son datos sintéticos de ejemplo, no cuentan como evidencia.":""}</div>
+          <div class="fila"><button class="prim peq" id="usar-g">Usar γ y Q* en el modelo</button></div>`,M("#usar-g").addEventListener("click",()=>{d0("gamma",h.gamma,"calibrado"),d0("Qstar",h.Qstar,"calibrado")})}catch(c){M("#res-g").innerHTML=`<div class="msg err">${Z(c.message)}</div>`}else M("#ch-cal-g").innerHTML="",M("#res-g").innerHTML='<div class="veredicto info">Carga un CSV de calidad (D, Q) en <a href="#datos">Datos</a>. Así se mide γ, el parámetro que hoy es supuesto.</div>';const b=j.p,d=P.analitica(P.defaults(j.ctx)),u=P.analitica({...b,...m?{c:m}:{},...h?{gamma:h.gamma,Qstar:h.Qstar}:{}});M("#tbl-efecto").innerHTML='<tr><th>Resultado</th><th class="num">Nominal (supuestos)</th><th class="num">Con lo calibrado</th></tr>'+[["c (1/día)",l0(.05),l0(m??b.c)],["γ",C(.4,3),C(h?h.gamma:b.gamma,3)],["θ_T (umbral crítico)",C(d.thetaT,3),C(u.thetaT,3)],["Dmax crítico",C(d.DmaxT,3),C(u.DmaxT,3)],["Días máximos entre reindexaciones",C(d.Pmax,1),C(u.Pmax,1)]].map(c=>`<tr><td>${c[0]}</td><td class="num">${c[1]}</td><td class="num">${c[2]}</td></tr>`).join("")}},H={Dmax:null,tau:1,I:0},J0={montar(e){M("#s-dmax").addEventListener("input",t=>{H.Dmax=+t.target.value,e()}),M("#s-tau2").addEventListener("input",t=>{H.tau=+t.target.value,e()}),M("#s-ical").addEventListener("input",t=>{H.I=+t.target.value,e()})},render(){const e=j.datos.git;if(M("#pol-vacio").hidden=!!e,M("#pol-cont").hidden=!e,!e)return;const t=B(j.p).an,a=H.Dmax??Math.min(.9,Math.max(.02,t.Dmax>0&&t.Dmax<1?t.Dmax:isFinite(t.DmaxT)?t.DmaxT:.45));M("#s-dmax").value=a,M("#v-dmax").textContent=C(a,3),M("#f-dmax").textContent=`Por defecto: el Dmax de tu umbral θ actual (${C(t.Dmax,3)}). El crítico, que deja Q̄ = q0, es ${C(t.DmaxT,3)}.`,M("#s-tau2").value=H.tau,M("#v-tau2").textContent=H.tau+" d",M("#s-ical").value=H.I,M("#v-ical").textContent=H.I?H.I+" d":"auto";const n=R0(e,a,H.tau,H.I);if(!n){M("#pol-veredicto").className="veredicto no",M("#pol-veredicto").textContent="No pude procesar el historial cargado.";return}const m=n.umbral,r=n.calendario,h=m.diasEncima<r.diasEncima;M("#pol-veredicto").className="veredicto "+(h?"si":"info"),M("#pol-veredicto").innerHTML=`${Z(e.nombre)} (${n.prep.N} archivos, desde ${n.prep.t0}): con ${m.reindexaciones} reindexación(es), la regla por umbral deja el índice <b>${m.diasEncima} día(s)</b> por encima de Dmax; el calendario cada ${C(n.I,0)} días, con ${r.reindexaciones}, lo deja <b>${r.diasEncima} día(s)</b>.`;const b=[[m.reindexaciones,"reindexaciones · umbral"],[r.reindexaciones,"reindexaciones · calendario"],[m.diasEncima,"días sobre Dmax · umbral"],[r.diasEncima,"días sobre Dmax · calendario"],[C(m.maxD,3),"D máximo · umbral"],[C(r.maxD,3),"D máximo · calendario"]];M("#pol-kpis").innerHTML=b.map(([c,s])=>`<div class="kpi"><div class="v">${c}</div><div class="l">${s}</div></div>`).join("");const d=m.serie.map(c=>c.t);y0(M("#ch-pol"),{titulo:"Desfase del índice día a día con cada política (commits reales)",h:280,xlim:[0,n.horizonte],ylim:[0,Math.max(a*1.3,m.maxD,r.maxD)*1.08],xlabel:`días desde ${n.prep.t0}`,ylabel:"D",series:[{x:d,y:r.pre,color:Q.violeta,escalon:!0,ancho:1.6},{x:d,y:m.pre,color:Q.azul,escalon:!0,ancho:2}],hlineas:[{y:a,color:Q.ambar,label:"Dmax"}],vlineas:m.reind.map(c=>({x:c.t,color:Q.azul,op:.5})).concat(r.reind.map(c=>({x:c.t,color:Q.violeta,op:.35}))),leyenda:[{color:Q.azul,label:"umbral (RastroRAG)"},{color:Q.violeta,label:"calendario (Cho y Garcia-Molina)"},{color:Q.ambar,label:"Dmax"}]});const u=n.hoy.D>=a;M("#pol-alerta").innerHTML=`<b>Sombra digital · al final del historial:</b> desde la última reindexación ha cambiado el ${C(n.hoy.D*100,1)} % del índice. ${u?"<b>Recomendación: reindexar ahora.</b>":"No hace falta reindexar todavía."} Con tu repositorio, repite los comandos de git en Datos y esta alerta se calcula con tus commits.`}},{C:O,f:I,fg:t0,esc:U0,chart:ge}=m0,R=e=>document.querySelector(e),ve=[["M0","ok","Registro con 3 versiones"],["M1","ok","Identidad e insignias"],["M2","ok","Controles y escenarios"],["M3","ok","Simulación con método visible"],["M4","ok","A2, A3 y A4 en vivo; A1–A7 con script"],["M5","ok","Comparador de versiones"],["M6","ok","Literatura + datos medidos"],["M7","ok","Métricas + 13 pruebas"],["M8","ok","TRL y Roadmap v0→v3"],["M9","ambar","Repositorio y DOI por publicar"],["D","ok","Carga de datos, calibración y políticas"]],ye={render(){const e=B(j.p).an,t=$0(),a=[[I(e.thetaT,3),"umbral crítico θ_T: por debajo la confianza colapsa"],[I(e.Pmax,1)+" d","días máximos entre reindexaciones (escenario actual)"],[t0(t.cmed,2),"c medida en 5 repos (1/día), 25 veces menor que lo supuesto"],["7/15","ventanas reales donde el calendario llegó tarde"]];R("#inicio-kpis").innerHTML=a.map(([n,m])=>`<div class="kpi grande"><div class="v">${n}</div><div class="l">${m}</div></div>`).join(""),R("#estado-modulos").innerHTML=ve.map(([n,m,r])=>`<span class="${m}">${n} ${m==="ok"?"●":"◐"} ${r}</span>`).join("")}},n0={render(){const e=P.REGISTRY["lit-ChoGarciaMolina-2003"],t=B(j.p).an,a=$0();R("#lit-ficha").innerHTML=`<div class="nota">Versión externa del registro: <b>lit-ChoGarciaMolina-2003</b>. ${e.fuente}</div>
+      <div class="grid2"><div><pre class="eq">${U0(e.ecuaciones)}</pre></div><div class="nota" style="margin-top:6px"><b>Qué comparte con RastroRAG:</b> la frescura media con refresco cada P días es la misma, 1 − D̄ = (1 − e^{−cP})/(cP): la parte de desfase de v1 reproduce un modelo publicado. <b>Qué agrega RastroRAG:</b> la capa humana (confianza T y abandono) y la regla por umbral; Cho y Garcia-Molina refrescan por calendario y miden solo frescura.</div></div>`;const n=W[0].curva.map((s,p)=>p),m={requests:O.azul,flask:O.verde,fastapi:O.rosa,"commons-lang":O.violeta,django:O.ambar},r=s=>n.map(p=>1-Math.exp(-s*p)),h=W.map(s=>({x:n,y:s.curva,color:m[s.repo]||O.tenue,ancho:1.2,op:.75})).concat([{x:n,y:r(a.c25),color:O.tinta,dash:"2 3",ancho:1.2},{x:n,y:r(a.c75),color:O.tinta,dash:"2 3",ancho:1.2},{x:n,y:r(a.cmed),color:O.tinta,ancho:2.4}]);ge(R("#ch-datos"),{titulo:"Desfase medido D(Δ) frente al modelo de Poisson",xlim:[0,180],ylim:[0,1],xlabel:"días desde que se congeló el índice",ylabel:"D",series:h,hlineas:t.Dmax<1?[{y:t.Dmax,color:O.ambar,label:"Dmax actual = "+I(t.Dmax,3)}]:[],leyenda:Object.entries(m).map(([s,p])=>({color:p,label:s})).concat([{color:O.tinta,label:"1 − e^{−cΔ}, c mediana (P25–P75 punteadas)"}])});const b=t.Dmax,d=b<1&&b>0?-Math.log(1-b)/a.cmed:1/0;let u=0;const c=[];W.forEach(s=>{const p=s.curva.findIndex(f=>f>=b);p>=0&&p<Math.min(d,181)&&(u++,c.push(p))}),R("#datos-resumen").innerHTML=`<div class="kpis"><div class="kpi"><div class="v">${t0(a.cmed,2)}</div><div class="l">c mediana (1/día) · P25 ${t0(a.c25,2)} · P75 ${t0(a.c75,2)}</div></div>
+      <div class="kpi"><div class="v">${I(a.cmed/.05*100,0)} %</div><div class="l">del valor supuesto en v0 (0,05)</div></div><div class="kpi"><div class="v">${I(a.rmse,3)}</div><div class="l">RMSE mediano del ajuste de Poisson</div></div>
+      <div class="kpi"><div class="v">${u}/15</div><div class="l">ventanas que cruzan Dmax antes del refresco por calendario</div></div></div>
+      <div class="nota">Con c mediana, el calendario equivalente reindexaría cada <b>${I(d,0)} días</b>. En ${u} de 15 ventanas el desfase real pasó de Dmax antes (primer cruce en el día ${c.length?Math.min(...c):"—"}) por <b>ráfagas</b> de cambios que el modelo de Poisson no captura. <b>Límite:</b> librerías maduras de código abierto; la unidad es el archivo.</div>`,n0.cruzan=u,R("#tbl-datos").innerHTML='<tr><th>Repositorio</th><th>Lenguaje</th><th>t0</th><th>commit</th><th class="num">archivos</th><th class="num">D a 30 d</th><th class="num">D a 180 d</th><th class="num">c (1/día)</th><th class="num">RMSE</th></tr>'+W.map(s=>`<tr><td>${s.repo}</td><td>${s.lenguaje}</td><td>${s.t0}</td><td class="mono">${s.commit}</td><td class="num">${s.archivos.toLocaleString("es-CO")}</td><td class="num">${I(s.curva[30],3)}</td><td class="num">${I(s.curva[180],3)}</td><td class="num">${t0(s.c,2)}</td><td class="num">${I(s.rmse,3)}</td></tr>`).join("")}};let L0=null,h0=null;const M0={pruebas:()=>L0||(L0=ce()),render(e){const t=j.p,a=B(t),n=a.an,m=M0.pruebas(),r=le(t),h=$0();e&&(h0=de(t));const b=m.modelo.find(p=>p.id==="T3"),d=isFinite(a.Pnum)?Math.abs(a.Pnum-n.P)/n.P:NaN,u=isFinite(a.Dnum)?Math.abs(a.Dnum-n.Dbar)/n.Dbar:NaN,c=[["Error","Periodo P: simulación con eventos frente a fórmula analítica (punto actual)",isFinite(d)?d.toExponential(2):"— (menos de 3 reindexaciones)"],["Error","Desfase medio D̄: simulación frente a analítica (punto actual)",isFinite(u)?u.toExponential(2):"—"],["Error","Umbral θ_T: bisección sobre simulación completa frente a analítica",b.detalle.split("· error ")[1]],["Error","Modelo de Poisson frente a datos medidos (RMSE mediano, 15 ventanas)",I(h.rmse,3)],["Tiempo de cómputo","Mediana de 20 corridas de la simulación del punto actual",h0===null?"midiendo…":I(h0,1)+" ms"],["Robustez",`Barrido γ ∈ [0,2; 0,6] × q0 ∈ [0,53; 0,57] × c medido (${r.tot} casos): el veredicto no cambia`,I(r.igual/r.tot*100,0)+" %"],["Utilidad","¿Cambia la decisión entre v1 y Cho y Garcia-Molina (2003) con el mismo periodo medio?","No en promedio: misma frescura media"],["Utilidad","¿Cambia con datos reales? Ventanas donde el calendario llega tarde y el umbral no",`${n0.cruzan??7} de 15 → reindexar por umbral (git diff)`]];R("#tbl-metricas").innerHTML='<tr><th>Métrica</th><th>Definición</th><th class="num">Valor</th></tr>'+c.map(p=>`<tr><td><b>${p[0]}</b></td><td>${p[1]}</td><td class="num">${p[2]}</td></tr>`).join("");const s=m.modelo.concat(m.datos);R("#tbl-tests").innerHTML="<tr><th>ID</th><th>Prueba</th><th>Resultado</th><th>Detalle</th></tr>"+s.map(p=>`<tr><td class="mono">${p.id}</td><td>${p.nombre}</td><td class="${p.ok?"ok-t":"no-t"}">${p.ok?"pasa":"falla"}</td><td class="mono" style="font-size:12px">${U0(p.detalle)}</td></tr>`).join("")+'<tr><td colspan="4" class="nota">Las mismas pruebas corren fuera del navegador con <code>npm test</code> (Vitest). La insignia «Verificado ×2» solo se enciende si todas pasan.</td></tr>'}},xe={render(){const e=[["1","Principios"],["2","Concepto"],["3","Prueba de concepto"],["4","Laboratorio"],["5","Entorno relevante"],["6","Sombra digital"]],t=["hecho","hecho","hecho","hecho","parcial","parcial"];R("#trl").innerHTML=e.map(([n,m],r)=>`<div class="${t[r]}"><b>TRL ${n}</b>${m}</div>`).join("");const a=j.fuentes.gamma==="calibrado";R("#tbl-trl").innerHTML=`<tr><th>Nivel</th><th>Evidencia o hito</th><th>Fecha</th><th>Criterio de cumplimiento</th></tr>
+      <tr><td>TRL 3 ✓</td><td>Atlas v1 verificado ×2 (analítico y numérico), láminas A1–A7: <a href="#atlas">Atlas</a>, pruebas T2–T6 en <a href="#metricas">Métricas</a></td><td>12-dic-2026</td><td>Errores &lt; 1e-3 y sin histéresis</td></tr>
+      <tr><td>TRL 4 ✓</td><td>Versión externa de la literatura (Cho y Garcia-Molina, 2003) y panel de métricas: <a href="#literatura">Literatura</a>, <a href="#metricas">Métricas</a></td><td>17-dic-2026</td><td>Modelo publicado en el registro y 4 métricas</td></tr>
+      <tr><td>TRL 5 · parcial</td><td>c medido en 5 repositorios reales (15 ventanas). γ ${a?"<b>calibrado con datos cargados</b>":"pendiente"}: la app ya acepta el CSV de calidad (<a href="#calibracion">Calibración</a>)</td><td>en curso</td><td>c ✓ · γ con IC 95 % de ancho &lt; 0,15</td></tr>
+      <tr><td>TRL 6 · prototipo</td><td>Sombra digital: la app lee el historial git de un repositorio, calcula D(t) y emite la alerta «reindexar» (<a href="#politicas">Políticas</a>)</td><td>prototipo 12-dic-2026</td><td>Falta conectarlo en vivo a un repositorio de un equipo real</td></tr>
+      <tr><td><b>Hito 1 → TRL 5</b></td><td>Calibrar γ con un índice congelado y 50 preguntas con respuesta conocida en 2 repositorios</td><td>15-mar-2027</td><td>IC 95 % de γ con ancho &lt; 0,15 y θ_T recalculado</td></tr>
+      <tr><td><b>Hito 2 → TRL 6</b></td><td>Sombra digital en vivo con el repositorio de un equipo real</td><td>30-jun-2027</td><td>La alerta se dispara en al menos una ráfaga real y ningún día con D &gt; Dmax queda sin alerta</td></tr>`,R("#tbl-roadmap").innerHTML=`<tr><th>Versión</th><th>Fecha</th><th>Qué entra</th><th>Por qué</th><th>Estado</th></tr>
+      <tr><td><b>v0 · 0.1.0</b></td><td>10-dic-2026</td><td>Techo estático Q*(k, N) por representación</td><td>Saber cuánta calidad es posible con índice fresco</td><td>✓</td></tr>
+      <tr><td><b>v1 · 1.0.0</b></td><td>17-dic-2026</td><td>Híbrido D–T con reindexación por umbral; Atlas ×2; c medido; versión externa de la literatura; app con carga de datos</td><td>Responder la Pregunta Faro</td><td>✓</td></tr>
+      <tr><td><b>v2 · 2.0.0</b></td><td>mar-2027</td><td>Ráfagas (saltos en D), fracción estable D∞ &lt; 1, costo de reindexación, confianza asimétrica</td><td>Lo piden los datos: 7/15 ventanas con ráfagas y D∞ ≈ 0,2–0,3; sin costo la decisión es trivial</td><td>planeado</td></tr>
+      <tr><td><b>v3 · 3.0.0</b></td><td>jun-2027</td><td>γ calibrado y sombra digital conectada a un repositorio real</td><td>Pasar a TRL 5–6</td><td>planeado</td></tr>`}},$e={render(){R("#m9-cont").innerHTML=`<div class="grid2"><div>
+      <h3>Cómo citar</h3><pre class="eq">Oñate Acuña, D. D. (2026). RastroRAG: Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia para RAG (versión 1.1.0) [Software]. Maestría en Ingeniería, Universidad del Magdalena.</pre>
+      <div class="nota">Metadatos en <code>CITATION.cff</code> y <code>.zenodo.json</code>.</div>
+      <h3>Licencia</h3><div class="nota">Código: MIT. Textos y figuras: CC BY 4.0.</div>
+      <h3>Repositorio y DOI</h3><div class="nota">Repositorio público en GitHub: <b>por publicar</b>. DOI: se obtiene archivando la versión 1.1.0 en Zenodo con la integración GitHub → Zenodo. <b>Pendiente.</b></div>
+      <h3>Reproducibilidad</h3><div class="nota"><code>npm install</code> · <code>npm test</code> (13 pruebas) · <code>npm run build</code> genera <code>p3_dashboard/dist/index.html</code>. Datos y scripts de la medición: <code>data/</code>.</div>
+      </div><div>
+      <h3>Declaración de uso de IA</h3><div class="nota">Se usó un asistente de IA generativa (Claude, de Anthropic) para escribir y revisar código (núcleo, aplicación, pruebas y scripts de medición) y para redactar borradores de textos. Las ecuaciones, los supuestos, la elección de parámetros y la interpretación de resultados fueron revisados y decididos por el autor. Los resultados numéricos se verifican con pruebas automáticas independientes.</div>
+      <h3>Créditos</h3><div class="nota">Autor: Diego David Oñate Acuña (E11). Curso Modelado y Simulación 2026-II, profesor John Alexander Taborda Giraldo.</div>
+      <div class="badge azul" style="display:inline-block;margin-top:8px">un paquete M&amp;S 2026-II · PROTOPIA</div></div></div>`}},Me={render(){const e=[["p","Presentación","Vistas, navegación y gráficas SVG. Solo lee el estado y llama casos de uso.",["src/presentacion/router.js","src/presentacion/graficas.js","src/presentacion/vistas/modelo.js · datos.js · paquete.js","index.html · src/estilos/"]],["a","Aplicación","Estado único con suscriptores y casos de uso (simular, calibrar, comparar políticas, probar, exportar).",["src/aplicacion/estado.js","src/aplicacion/servicios.js"]],["d","Dominio","Modelo y matemáticas puras: sin DOM, sin red. Se prueba igual en Node (Vitest) y en el navegador.",["p1_modelo/rastro_core.js (registro de versiones, RK4 + eventos, analítica)","src/dominio/estadistica.js (ajuste de c, D∞, γ con bootstrap)","src/dominio/politicas.js (umbral frente a calendario sobre commits)"]],["i","Datos e infraestructura","Lectura de archivos del usuario, ejemplos incrustados y almacenamiento local. Nada sale del navegador.",["src/datos/parsers.js (CSV, JSON, git log, git ls-tree)","src/datos/almacen.js (localStorage, exportar)","src/datos/ejemplos.js (historiales reales de flask y requests)"]]],t=([a,n,m,r])=>`<div class="capa ${a}"><h3>${n}</h3><div class="nota" style="margin:0 0 4px">${m}</div>${r.map(h=>`<code>${h}</code>`).join("<br>")}</div>`;R("#capas").innerHTML=t(e[0])+'<div class="flecha">▼ usa</div>'+t(e[1])+`<div class="flecha">▼ usa ▼ (el dominio no depende de nada: ni de la interfaz ni de los datos)</div><div class="capas-base">${t(e[2])}${t(e[3])}</div>`,R("#flujo").innerHTML="Archivo del usuario → <code>parsers</code> valida → <code>estado.cambiar()</code> guarda → <code>servicios</code> calibra o simula con el <code>dominio</code> → las vistas suscritas se redibujan. Herramientas: Vite 6 (desarrollo y compilación a un solo HTML con <code>vite-plugin-singlefile</code>), Vitest 3 (pruebas). Sin dependencias en tiempo de ejecución.",R("#extender").innerHTML='<b>Nueva versión del modelo:</b> un bloque <code>register({ id: "v2", rhs, evento, … })</code> en <code>p1_modelo/rastro_core.js</code>; aparece sola en Versiones y en las pruebas de registro.<br><b>Nuevo formato de datos:</b> una función en <code>parsers.js</code> y un caso de uso en <code>servicios.js</code>.<br><b>Nueva sección:</b> un objeto con <code>render()</code> en <code>vistas/</code> y una línea en <code>router.js</code>.<br><b>Backend:</b> no hace falta hoy. Si se quisiera compartir calibraciones entre equipos, la capa de datos admite un adaptador remoto (p. ej. Supabase) sin tocar dominio ni vistas.'}},P0={inicio:()=>ye.render(),simulacion:()=>he.render(),atlas:e=>be.render(e),versiones:()=>H0.render(),datos:()=>O0.render(),calibracion:()=>B0.render(),politicas:()=>J0.render(),literatura:()=>n0.render(),metricas:e=>{n0.cruzan??n0.render(),M0.render(e)},roadmap:()=>xe.render(),ciencia:()=>$e.render(),arquitectura:()=>Me.render()};let S0=null;function i0(){I0.render();const e=F0();try{P0[e](!1)}catch(t){console.error(t)}clearTimeout(S0),S0=setTimeout(()=>{if(e==="atlas"||e==="metricas")try{P0[e](!0)}catch(t){console.error(t)}},300)}I0.montar();H0.montar(i0);O0.montar();B0.montar(i0);J0.montar(i0);Y0(i0);ue(i0);g0("nominal");setTimeout(()=>{const e=M0.pruebas(),t=e.modelo.concat(e.datos).every(n=>n.ok),a=document.querySelector("#badge-ver");a.textContent=t?"Verificado ×2 ✓":"Verificación ×2 falla",a.className="badge "+(t?"verde":"rosa")},150);document.querySelector("#btn-reporte").addEventListener("click",async()=>{const e=j.p,t=B(e).an,{f:a,fg:n}=m0,m=j.datos.git,r=m?R0(m,t.DmaxT,1,0):null,h=[`# Reporte RastroRAG · ${new Date().toLocaleDateString("es-CO")}`,"",`Caso: ${e.rep}, N = ${e.N}. Escenario: ${j.escenario||"personalizado"}.`,"","## Parámetros",...["c","theta","gamma","tau","q0","a","b","eps"].map(u=>`- ${u} = ${n(e[u],4)}${j.fuentes[u]?" (calibrado)":""}`),`- Q* = ${a(e.Qstar,4)}${j.fuentes.Qstar?" (calibrado)":""}`,"","## Resultados analíticos",`- Días entre reindexaciones P = ${a(t.P,2)}`,`- Días máximos que tolera la adopción = ${a(t.Pmax,2)}`,`- θ_T = ${a(t.thetaT,4)} · θ_B = ${a(t.thetaB,4)} · θ_P = ${a(t.thetaP,4)}`,`- Q̄ = ${a(t.Qbar,4)} · μ (Floquet) = ${a(t.mu,4)} · ${t.adopta?"el equipo adopta":"la confianza colapsa"}`,"",...r?["## Políticas sobre commits reales",`- ${m.nombre} desde ${r.prep.t0}, ${r.prep.N} archivos, Dmax = ${a(t.DmaxT,3)}`,`- Umbral: ${r.umbral.reindexaciones} reindexaciones, ${r.umbral.diasEncima} días sobre Dmax`,`- Calendario cada ${a(r.I,0)} días: ${r.calendario.reindexaciones} reindexaciones, ${r.calendario.diasEncima} días sobre Dmax`,""]:[],"## Escenario reproducible (JSON)","```json",A0(),"```"].join(`
+`),b=await X.exportar("reporte_rastrorag.md",h,"text/markdown"),d=document.querySelector("#btn-reporte");d.textContent=b==="copiado"?"Reporte copiado ✓":"Reporte descargado ✓",setTimeout(()=>d.textContent="Exportar reporte",2500)});</script>
+  <style rel="stylesheet" crossorigin>:root{--azul: #2A7DB8;--ambar: #B5801E;--violeta: #7C6BB0;--rosa: #C2566B;--verde: #2E8B57;--tinta: #1D2733;--tenue: #5F6B78;--linea: #E2DED5;--fondo: #FAF8F4;--panel: #FFFFFF;--rejilla: #EEEAE2;--azul-10: #2A7DB81A;--ambar-15: #B5801E26;--rosa-10: #C2566B1A;--violeta-10: #7C6BB01A;--texto: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;--mono: ui-monospace, "Cascadia Mono", Consolas, monospace;--radio: 10px}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--fondo);color:var(--tinta);font:15px/1.5 var(--texto);overflow-x:clip}a{color:var(--azul)}.num,code,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}code{overflow-wrap:anywhere}header.m1{background:var(--panel);border-bottom:1px solid var(--linea);padding:14px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}header.m1 .logo{width:48px;height:48px;flex:none}header.m1 .logo svg{width:100%;height:100%}header.m1 h1{margin:0;font-size:26px;letter-spacing:.02em;font-weight:800;line-height:1.1}header.m1 .sub{color:var(--tenue);font-size:13px;max-width:620px}header.m1 .id{flex:1 1 360px}.badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.badge{border:1px solid var(--linea);border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:600;white-space:nowrap;background:var(--panel)}.badge.azul{border-color:var(--azul);color:var(--azul)}.badge.verde{border-color:var(--verde);color:#fff;background:var(--verde)}.badge.rosa{border-color:var(--rosa);color:#fff;background:var(--rosa)}.badge.ambar{border-color:var(--ambar);color:#8a5f12;background:var(--ambar-15)}.badge.gris{color:var(--tenue)}nav.vistas{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--linea);display:flex;gap:2px;overflow-x:auto;padding:0 16px;scrollbar-width:thin}nav.vistas a{flex:none;padding:11px 12px;font-size:13.5px;font-weight:600;color:var(--tenue);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}nav.vistas a:hover{color:var(--tinta)}nav.vistas a.activa{color:var(--azul);border-bottom-color:var(--azul)}nav.vistas a .grupo{font-weight:500;font-size:11px;color:var(--tenue);margin-right:4px}.contenedor{max-width:1400px;margin:0 auto;padding:16px 24px 40px}@media(max-width:900px){.contenedor{padding:12px 12px 40px}header.m1{padding:12px}}.layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:18px;align-items:start}.layout.sin-panel{grid-template-columns:minmax(0,1fr)}.layout.sin-panel aside.m2{display:none}@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}}aside.m2{position:sticky;top:56px;background:var(--panel);border:1px solid var(--linea);border-radius:var(--radio);padding:14px 16px;max-height:calc(100vh - 70px);overflow:auto}@media(max-width:900px){aside.m2{position:static;max-height:none}}section{background:var(--panel);border:1px solid var(--linea);border-radius:var(--radio);padding:16px 18px;margin-bottom:18px}section[hidden]{display:none}h2{margin:0 0 4px;font-size:17px}h2 .mod{display:inline-block;font-family:var(--mono);font-size:12px;color:#fff;background:var(--tinta);border-radius:5px;padding:1px 6px;margin-right:8px;vertical-align:2px}h2 .mod.capa{background:var(--violeta)}h3{font-size:14px;margin:14px 0 6px}.nota{color:var(--tenue);font-size:13px;margin:2px 0 10px}.ctl{margin:10px 0 12px}.ctl label{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:600}.ctl label .num{font-weight:500;color:var(--azul)}.ctl input[type=range]{width:100%;accent-color:var(--azul);height:28px}.ctl .rango{display:flex;justify-content:space-between;font-size:11px;color:var(--tenue)}.ctl .fuente{font-size:11.5px;color:var(--tenue)}select,button,input[type=date],input[type=number],input[type=text]{font:inherit;font-size:14px}select,input[type=date],input[type=number],input[type=text]{width:100%;padding:7px 8px;border:1px solid var(--linea);border-radius:7px;background:#fff;color:var(--tinta)}button{border:1px solid var(--linea);background:#fff;color:var(--tinta);border-radius:7px;padding:8px 12px;cursor:pointer;min-height:38px}button:hover{border-color:var(--azul);color:var(--azul)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--azul);outline-offset:2px}button.prim{background:var(--azul);color:#fff;border-color:var(--azul)}button.prim:hover{color:#fff;filter:brightness(1.08)}button.peq{min-height:30px;padding:4px 9px;font-size:12.5px}.fila{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.escenarios{display:grid;grid-template-columns:1fr;gap:5px;margin:6px 0 10px}.escenarios button{text-align:left}.escenarios button.activo{border-color:var(--azul);background:var(--azul-10)}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0 12px}.kpi{border:1px solid var(--linea);border-radius:8px;padding:8px 10px}.kpi .v{font-family:var(--mono);font-size:20px;font-weight:700}.kpi .l{font-size:12px;color:var(--tenue)}.kpi.grande .v{font-size:28px;color:var(--azul)}.veredicto{border-radius:8px;padding:10px 12px;font-weight:600;margin:6px 0 10px}.veredicto.si{background:var(--azul-10);border-left:4px solid var(--azul)}.veredicto.no{background:var(--rosa-10);border-left:4px solid var(--rosa)}.veredicto.info{background:var(--ambar-15);border-left:4px solid var(--ambar);font-weight:500}.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}@media(max-width:1100px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}.tarjeta{border:1px solid var(--linea);border-radius:9px;padding:12px 14px;background:#fff}.tarjeta h3{margin-top:0}.chart svg{width:100%;height:auto;display:block}.chart .ttl{font-size:13px;font-weight:600;margin-bottom:2px}.leyenda{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--tenue);margin-top:2px}.leyenda i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:4px;border-radius:2px}.metodo{font-size:12px;color:var(--tenue);background:var(--fondo);border-radius:6px;padding:6px 8px;margin-top:8px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--linea);vertical-align:top}th{font-size:12px;color:var(--tenue);font-weight:700}td.num,th.num{text-align:right}pre.eq,pre.cmd{font-family:var(--mono);font-size:12.5px;background:var(--fondo);padding:8px 10px;border-radius:6px;white-space:pre-wrap;margin:6px 0;overflow-x:auto}.ok-t{color:var(--verde);font-weight:700}.no-t{color:var(--rosa);font-weight:700}.trl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:10px 0}.trl div{border-radius:6px;padding:8px 6px;font-size:12px;text-align:center;background:var(--fondo);border:1px solid var(--linea)}.trl div.hecho{background:var(--azul);color:#fff;border-color:var(--azul)}.trl div.parcial{background:var(--ambar-15);border-color:var(--ambar)}.trl b{display:block;font-size:16px}@media(max-width:600px){.trl{grid-template-columns:repeat(3,minmax(0,1fr))}}.laminas{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.laminas span{font-size:12px;border:1px solid var(--linea);border-radius:6px;padding:3px 8px}.estado{display:flex;gap:6px;flex-wrap:wrap;font-size:12px}.estado span{padding:2px 8px;border-radius:6px;font-weight:600}.estado .ok{background:#2e8b5722;color:#1f6b41}.estado .ambar{background:var(--ambar-15);color:#8a5f12}.carga{border:2px dashed var(--linea);border-radius:9px;padding:12px;text-align:center;color:var(--tenue);font-size:13px;margin:8px 0}.carga.sobre{border-color:var(--azul);background:var(--azul-10)}.carga input{display:block;margin:6px auto 0;max-width:100%}.msg{font-size:13px;padding:6px 10px;border-radius:6px;margin:6px 0}.msg.ok{background:#2e8b5718;color:#1f6b41}.msg.err{background:var(--rosa-10);color:#9b2d43}.capas{display:grid;gap:10px}.capa{border-radius:9px;padding:12px 14px;border:1px solid var(--linea)}.capa h3{margin:0 0 4px}.capa.p{background:#2a7db80f;border-color:#2a7db855}.capa.a{background:#7c6bb00f;border-color:#7c6bb055}.capa.d{background:#2e8b570f;border-color:#2e8b5755}.capa.i{background:#b5801e12;border-color:#b5801e55}.capa code{font-size:12px}.flecha{text-align:center;color:var(--tenue);font-size:13px;margin:-4px 0}.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:center}@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}.hero .decl{font-size:21px;line-height:1.35;font-weight:600;margin:4px 0 10px}.pasos{counter-reset:p;display:grid;gap:8px}.pasos div{counter-increment:p;padding-left:34px;position:relative;font-size:14px}.pasos div:before{content:counter(p);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--azul);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}.scroll{overflow-x:auto}footer{text-align:center;color:var(--tenue);font-size:12.5px;padding:0 0 30px}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}#ch-pol,#ch-q0{max-width:920px}.capas-base{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}@media(max-width:900px){.capas-base{grid-template-columns:minmax(0,1fr)}}</style>
+</head>
+<body>
+
+<!-- M1 · Cabecera de Identidad y Propósito -->
+<header class="m1">
+  <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RastroRAG">
+  <title>RastroRAG</title>
+  <!-- rastro de feromona: puntos que se desvanecen (desfase) y un punto renovado (reindexación) -->
+  <circle cx="9"  cy="52" r="3.2" fill="#2A7DB8" opacity="0.14"/>
+  <circle cx="17" cy="45" r="3.4" fill="#2A7DB8" opacity="0.24"/>
+  <circle cx="24" cy="37" r="3.6" fill="#2A7DB8" opacity="0.38"/>
+  <circle cx="30" cy="28.5" r="3.8" fill="#2A7DB8" opacity="0.55"/>
+  <circle cx="37" cy="21" r="4" fill="#2A7DB8" opacity="0.75"/>
+  <circle cx="48" cy="14" r="6.2" fill="#2A7DB8"/>
+  <circle cx="48" cy="14" r="10" fill="none" stroke="#B5801E" stroke-width="2.2"/>
+</svg></div>
+  <div class="id">
+    <h1>RastroRAG</h1>
+    <div class="sub">Brújula RastroRAG · RASTRO: Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia · <i>Retrieval Aging Simulator for Tracking Repository Obsolescence</i></div>
+  </div>
+  <div class="badges">
+    <span class="badge azul">RastroRAG-Core v1.0.0</span>
+    <span class="badge azul">Brújula RastroRAG v1.1.0</span>
+    <span class="badge azul" id="badge-trl">TRL 4</span>
+    <span class="badge gris" id="badge-ver">Verificando ×2…</span>
+    <button class="peq" id="btn-reporte" title="Exporta un reporte del escenario actual en Markdown">Exportar reporte</button>
+  </div>
+</header>
+<nav class="vistas" id="nav" aria-label="Secciones"></nav>
+
+<div class="contenedor">
+<div class="layout" id="layout">
+
+<!-- M2 · Panel de control (visible en Simulación, Atlas y Versiones) -->
+<aside class="m2" id="panel">
+  <h2><span class="mod">M2</span>Panel de control</h2>
+  <div class="nota">Rangos y unidades desde la ficha del modelo (M0). Los cambios aplican a todas las secciones.</div>
+  <h3>Escenarios</h3>
+  <div class="escenarios" id="escenarios"></div>
+  <button class="prim" id="btn-restaurar" style="width:100%">Restaurar valores nominales (Atlas v1)</button>
+  <h3>Caso</h3>
+  <div class="ctl"><label for="sel-rep">Representación del código</label>
+    <select id="sel-rep"><option value="texto">Texto plano</option><option value="ast">AST</option><option value="grafo">Grafo de código</option></select></div>
+  <div class="ctl"><label for="sel-N">Tamaño del repositorio N (fragmentos)</label>
+    <select id="sel-N"><option value="10000">10.000</option><option value="100000">100.000</option><option value="1000000">1.000.000</option></select>
+    <div class="fuente">Techo Q*: <span class="num" id="lbl-qstar"></span> <span id="lbl-qfuente"></span></div></div>
+  <h3>Parámetros</h3>
+  <div id="sliders"></div>
+</aside>
+
+<main>
+
+<!-- ============ INICIO ============ -->
+<section data-vista="inicio">
+  <div class="hero">
+    <div>
+      <div class="nota" style="margin:0">Declaración de propósito</div>
+      <p class="decl">RastroRAG ayuda a líderes de ingeniería a decidir cuándo reindexar su asistente RAG de código, calculando el desfase máximo que tolera la confianza del equipo antes de abandonarlo.</p>
+      <div class="kpis" id="inicio-kpis"></div>
+    </div>
+    <div class="tarjeta">
+      <h3>Cómo usar esta aplicación</h3>
+      <div class="pasos">
+        <div><b>Explora el modelo</b> en <a href="#simulacion">Simulación</a> y <a href="#atlas">Atlas</a>: mueve θ, c y γ y mira cuándo colapsa la confianza.</div>
+        <div><b>Carga tus datos</b> en <a href="#datos">Datos</a>: un CSV de desfase, un CSV de calidad o el historial de <code>git log</code> de tu repositorio.</div>
+        <div><b>Calibra</b> c y γ en <a href="#calibracion">Calibración</a> y pásalos al modelo con un clic.</div>
+        <div><b>Decide la política</b> en <a href="#politicas">Políticas</a>: umbral frente a calendario sobre tus commits reales.</div>
+      </div>
+    </div>
+  </div>
+  <h3>Estado de los módulos M0–M9</h3>
+  <div class="estado" id="estado-modulos"></div>
+  <div class="grid3" style="margin-top:14px">
+    <div class="tarjeta"><h3>Usuario</h3>Líder de ingeniería que mantiene un asistente RAG sobre el código de su equipo.</div>
+    <div class="tarjeta"><h3>Decisión que apoya</h3>Fijar el umbral de calidad θ (o el desfase máximo Dmax) que dispara la reindexación del índice.</div>
+    <div class="tarjeta"><h3>Pregunta Faro</h3>¿Cuántos días puede pasar el índice sin actualizarse antes de que la confianza del equipo colapse?</div>
+  </div>
+</section>
+
+<!-- ============ SIMULACIÓN · M3 ============ -->
+<section data-vista="simulacion" id="m3">
+  <h2><span class="mod">M3</span>Simulación del punto de operación</h2>
+  <div class="veredicto" id="veredicto"></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid2"><div class="chart" id="ch-q"></div><div class="chart" id="ch-t"></div></div>
+  <div class="grid2" style="margin-top:10px"><div class="chart" id="ch-fase"></div><div class="chart" id="ch-d"></div></div>
+  <div class="metodo" id="metodo"></div>
+</section>
+
+<!-- ============ ATLAS · M4 ============ -->
+<section data-vista="atlas" id="m4">
+  <h2><span class="mod">M4</span>Atlas embebido</h2>
+  <div class="nota">Diagramas de bifurcación con el punto de operación actual. Curvas analíticas; los puntos son simulación completa (verificación ×2 en vivo).</div>
+  <div class="grid2"><div class="chart" id="ch-bif"></div><div class="chart" id="ch-plano"></div></div>
+  <div class="chart" id="ch-q0" style="margin-top:12px;max-width:720px"></div>
+  <h3>Láminas del Atlas (p2_atlas/)</h3>
+  <div class="laminas" id="laminas"></div>
+</section>
+
+<!-- ============ VERSIONES · M5 + M0 ============ -->
+<section data-vista="versiones" id="m5">
+  <h2><span class="mod">M5</span>Selector y comparador de versiones</h2>
+  <div class="nota">Mismos parámetros y misma condición inicial para las dos versiones.</div>
+  <div class="grid2">
+    <div class="ctl"><label for="sel-va">Versión A</label><select id="sel-va"></select></div>
+    <div class="ctl"><label for="sel-vb">Versión B</label><select id="sel-vb"></select></div>
+  </div>
+  <label style="font-size:13px"><input type="checkbox" id="chk-igualar" checked> Igualar el periodo de calendario I de la literatura al periodo medio de v1</label>
+  <div class="grid2" style="margin-top:8px"><div class="chart" id="ch-cmp-q"></div><div class="chart" id="ch-cmp-t"></div></div>
+  <div class="grid2" id="cmp-fichas"></div>
+</section>
+<section data-vista="versiones" id="m0">
+  <h2><span class="mod">M0</span>Núcleo y registro de versiones</h2>
+  <div class="nota">Cada versión es una función pura rhs(t, x, p) con su ficha. Agregar una versión = un bloque register({…}) en p1_modelo/rastro_core.js; la aplicación y los tests la leen sin más cambios.</div>
+  <div class="scroll"><table id="tbl-registro"></table></div>
+</section>
+
+<!-- ============ DATOS ============ -->
+<section data-vista="datos">
+  <h2><span class="mod capa">D</span>Cargar datos</h2>
+  <div class="nota">Todo se procesa en tu navegador: ningún archivo sale de tu equipo. Lo cargado se recuerda en este navegador.</div>
+  <div class="grid2">
+    <div class="tarjeta">
+      <h3>1 · Desfase medido D(Δ)</h3>
+      <div class="nota">CSV con columnas <code>dias,D</code> (opcional <code>serie</code>), o el JSON <code>data/medicion_c.json</code>. Sirve para calibrar c.</div>
+      <div class="carga" data-tipo="desfase">Arrastra aquí el archivo o elígelo<input type="file" accept=".csv,.txt,.json" id="f-desfase"></div>
+      <div class="fila"><button class="peq" id="ej-medicion">Ejemplo: 15 ventanas medidas (5 repos)</button></div>
+      <div id="msg-desfase"></div><div class="scroll"><table id="tbl-desfase"></table></div>
+    </div>
+    <div class="tarjeta">
+      <h3>2 · Calidad frente a desfase (para γ)</h3>
+      <div class="nota">CSV con columnas <code>D,Q</code>: Q es la calidad de recuperación (p. ej. recall@5) medida con el índice desfasado D.</div>
+      <div class="carga" data-tipo="calidad">Arrastra aquí el archivo o elígelo<input type="file" accept=".csv,.txt" id="f-calidad"></div>
+      <div class="fila"><button class="peq" id="ej-calidad">Ejemplo sintético (no son datos reales)</button></div>
+      <div id="msg-calidad"></div><div id="res-calidad" class="nota"></div>
+    </div>
+  </div>
+  <div class="tarjeta" style="margin-top:14px">
+    <h3>3 · Historial de git de tu repositorio (sombra digital)</h3>
+    <div class="nota">En la carpeta de tu repositorio corre estos dos comandos y carga los dos archivos que generan (cambia la fecha y la extensión):</div>
+    <pre class="cmd" id="cmd-git">git log --first-parent --reverse --name-status --format="@@%H|%ad" --date=short --since=2025-09-01 -- "*.py" > historial.txt
+git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01 HEAD) | grep "\.py$" > archivos.txt</pre>
+    <div class="fila"><button class="peq" id="btn-copiar-cmd">Copiar comandos</button></div>
+    <div class="grid3" style="margin-top:8px">
+      <div><label class="nota" for="f-gitlog">historial.txt (git log)</label><div class="carga" data-tipo="gitlog"><input type="file" accept=".txt,.log" id="f-gitlog"></div></div>
+      <div><label class="nota" for="f-lstree">archivos.txt (git ls-tree)</label><div class="carga" data-tipo="lstree"><input type="file" accept=".txt" id="f-lstree"></div></div>
+      <div><div class="ctl"><label for="in-t0">Fecha t0 (índice congelado)</label><input type="date" id="in-t0"></div>
+        <div class="ctl"><label for="in-N">N archivos (solo si no cargas archivos.txt)</label><input type="number" id="in-N" min="1" step="1"></div></div>
+    </div>
+    <div class="fila"><button class="peq" id="ej-flask">Ejemplo real: flask desde 2025-09-01</button><button class="peq" id="ej-requests">Ejemplo real: requests desde 2025-06-01</button><button class="prim peq" id="btn-procesar-git">Procesar historial</button></div>
+    <div id="msg-git"></div>
+  </div>
+  <div class="tarjeta" style="margin-top:14px">
+    <h3>4 · Escenarios</h3>
+    <div class="nota">Guarda o recupera un juego completo de parámetros (JSON). Útil para repetir exactamente una cifra del pitch.</div>
+    <div class="fila"><button class="peq" id="btn-exp-esc">Exportar escenario actual</button><input type="file" accept=".json" id="f-escenario" style="max-width:260px"><button class="peq" id="btn-borrar-datos">Borrar datos cargados</button></div>
+    <div id="msg-esc"></div>
+  </div>
+</section>
+
+<!-- ============ CALIBRACIÓN ============ -->
+<section data-vista="calibracion">
+  <h2><span class="mod capa">C</span>Calibración de parámetros con datos</h2>
+  <div class="nota">Ajuste por mínimos cuadrados. Los parámetros calibrados se pueden pasar al modelo con un clic y quedan marcados como «calibrado».</div>
+  <div class="grid2">
+    <div class="tarjeta">
+      <h3>Tasa de cambio c</h3>
+      <div class="ctl"><label for="sel-serie">Serie de desfase</label><select id="sel-serie"></select></div>
+      <div class="chart" id="ch-cal-c"></div>
+      <div id="res-c"></div>
+    </div>
+    <div class="tarjeta">
+      <h3>Sensibilidad γ y techo Q*</h3>
+      <div class="chart" id="ch-cal-g"></div>
+      <div id="res-g"></div>
+    </div>
+  </div>
+  <h3>Efecto de la calibración sobre la decisión</h3>
+  <div class="scroll"><table id="tbl-efecto"></table></div>
+</section>
+
+<!-- ============ POLÍTICAS ============ -->
+<section data-vista="politicas">
+  <h2><span class="mod capa">P</span>Políticas de reindexación sobre commits reales</h2>
+  <div class="nota">Reproduce día a día qué archivos del índice quedaron viejos desde la última reindexación y compara la regla por umbral (RastroRAG) con el calendario (Cho y Garcia-Molina, 2003).</div>
+  <div id="pol-vacio" class="veredicto info">Primero carga un historial de git en <a href="#datos">Datos</a> (o usa uno de los ejemplos reales).</div>
+  <div id="pol-cont" hidden>
+    <div class="grid3">
+      <div class="ctl"><label for="s-dmax"><span>Desfase máximo Dmax</span><span class="num" id="v-dmax"></span></label><input type="range" id="s-dmax" min="0.02" max="0.9" step="0.005"><div class="fuente" id="f-dmax"></div></div>
+      <div class="ctl"><label for="s-tau2"><span>Separación mínima τ (días)</span><span class="num" id="v-tau2"></span></label><input type="range" id="s-tau2" min="0" max="30" step="1"></div>
+      <div class="ctl"><label for="s-ical"><span>Calendario cada I días (0 = mismo n.º de reindexaciones)</span><span class="num" id="v-ical"></span></label><input type="range" id="s-ical" min="0" max="180" step="1"></div>
+    </div>
+    <div class="veredicto" id="pol-veredicto"></div>
+    <div class="kpis" id="pol-kpis"></div>
+    <div class="chart" id="ch-pol"></div>
+    <div class="veredicto info" id="pol-alerta"></div>
+  </div>
+</section>
+
+<!-- ============ LITERATURA · M6 ============ -->
+<section data-vista="literatura" id="m6">
+  <h2><span class="mod">M6</span>Contraste con la literatura y con datos medidos</h2>
+  <div id="lit-ficha"></div>
+  <h3>Desfase medido en 5 repositorios públicos (15 ventanas de 180 días)</h3>
+  <div class="nota">Para cada repositorio se congeló el índice en una fecha t0 y se midió qué fracción de los archivos .py/.java había cambiado Δ días después (historial git, solo primer padre).</div>
+  <div class="grid2"><div class="chart" id="ch-datos"></div><div id="datos-resumen"></div></div>
+  <div class="scroll"><table id="tbl-datos"></table></div>
+</section>
+
+<!-- ============ MÉTRICAS · M7 ============ -->
+<section data-vista="metricas" id="m7">
+  <h2><span class="mod">M7</span>Métricas de desempeño</h2>
+  <div class="scroll"><table id="tbl-metricas"></table></div>
+  <h3>Pruebas automáticas (verificación ×2, contra artefactos y capa de datos)</h3>
+  <div class="scroll"><table id="tbl-tests"><tr><td>Corriendo…</td></tr></table></div>
+</section>
+
+<!-- ============ ROADMAP · M8 ============ -->
+<section data-vista="roadmap" id="m8">
+  <h2><span class="mod">M8</span>Roadmap TRL y evolución del modelo</h2>
+  <div class="trl" id="trl"></div>
+  <div class="scroll"><table id="tbl-trl"></table></div>
+  <h3>Roadmap de versiones v0 → v3</h3>
+  <div class="scroll"><table id="tbl-roadmap"></table></div>
+</section>
+
+<!-- ============ CIENCIA ABIERTA · M9 ============ -->
+<section data-vista="ciencia" id="m9">
+  <h2><span class="mod">M9</span>Ciencia abierta y créditos</h2>
+  <div id="m9-cont"></div>
+</section>
+
+<!-- ============ ARQUITECTURA ============ -->
+<section data-vista="arquitectura">
+  <h2><span class="mod capa">A</span>Arquitectura de la aplicación</h2>
+  <div class="nota">Arquitectura por capas: cada capa solo depende de la de abajo. El dominio no sabe nada de la interfaz, por eso se prueba igual en Node y en el navegador.</div>
+  <div class="capas" id="capas"></div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="tarjeta"><h3>Flujo de datos</h3><div class="nota" id="flujo"></div></div>
+    <div class="tarjeta"><h3>Cómo extender</h3><div class="nota" id="extender"></div></div>
+  </div>
+</section>
+
+</main>
+</div>
+</div>
+<footer>un paquete M&amp;S 2026-II · PROTOPIA · Universidad del Magdalena · código MIT · textos CC BY 4.0</footer>
+
+</body>
+</html>

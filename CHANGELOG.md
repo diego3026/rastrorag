@@ -1,0 +1,28 @@
+# CHANGELOG
+Formato semver (Agregado, Cambiado, Corregido).
+
+## [1.1.0] · 2026-12-12 · Brújula RastroRAG como aplicación por capas
+### Agregado
+- App con Vite 6 y arquitectura por capas (presentación, aplicación, dominio, datos), 12 secciones navegables.
+- Carga de datos propios: CSV de desfase, CSV de calidad (D, Q), historial de `git log` + `git ls-tree`, escenarios JSON.
+- Calibración en el navegador: c (Poisson), D∞ y γ con IC 95 % por bootstrap; aplicación al modelo con un clic.
+- Políticas sobre commits reales: umbral frente a calendario y alerta de sombra digital.
+- Lámina A3 (codim 2 suave en (q0, θ)), verificada ×2.
+- Pruebas con Vitest (13), CI y despliegue a GitHub Pages, metadatos de Zenodo.
+### Cambiado
+- El núcleo pasa a módulo ES; las pruebas corren con `npm test`.
+
+## [1.0.0] · 2026-12-12 · RastroRAG-Core v1 y Brújula RastroRAG v1
+### Agregado
+- Registro de versiones (M0) con v0, v1 y la versión externa lit-ChoGarciaMolina-2003.
+- Dashboard M0–M9 en HTML + JS con la insignia «Verificado ×2» atada a las pruebas.
+- Medición de la tasa de cambio c en 5 repositorios públicos (15 ventanas de 180 días): mediana 0,002/día.
+- Pruebas automáticas T1–T8 (periodo, θ_T, h vs h/2, condiciones iniciales, ida y vuelta, registro, lámina A7).
+### Cambiado
+- Nombre del paquete: RastroRAG (RASTRO + RAG), para distinguirlo de la palabra común «rastro».
+- c deja de ser solo un supuesto (0,05): queda como escenario nominal del Atlas y se agrega el escenario medido.
+
+## [0.1.0] · 2026-12-10 · Reporte V0 y Atlas v0.1
+### Agregado
+- v0: techo estático Q*(k, N) por representación.
+- Modelo híbrido D–T y Atlas v0.1 (A1, A2, A4, A5, A7).

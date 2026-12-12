@@ -1,0 +1,19 @@
+{
+  "name": "rastrorag",
+  "version": "1.1.0",
+  "description": "RastroRAG: modelo híbrido de desfase del índice RAG y confianza del equipo, con app de simulación, calibración y políticas",
+  "type": "module",
+  "license": "MIT",
+  "author": "Diego David Oñate Acuña",
+  "scripts": {
+    "dev": "vite --config p3_dashboard/vite.config.js",
+    "build": "vite build --config p3_dashboard/vite.config.js",
+    "preview": "vite preview --config p3_dashboard/vite.config.js",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^3.2.7"
+  }
+}

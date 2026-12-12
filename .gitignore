@@ -1,0 +1,4 @@
+node_modules/
+p3_dashboard/dist/
+.DS_Store
+*.log

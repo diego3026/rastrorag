@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RastroRAG">
+  <title>RastroRAG</title>
+  <!-- rastro de feromona: puntos que se desvanecen (desfase) y un punto renovado (reindexación) -->
+  <circle cx="9"  cy="52" r="3.2" fill="#2A7DB8" opacity="0.14"/>
+  <circle cx="17" cy="45" r="3.4" fill="#2A7DB8" opacity="0.24"/>
+  <circle cx="24" cy="37" r="3.6" fill="#2A7DB8" opacity="0.38"/>
+  <circle cx="30" cy="28.5" r="3.8" fill="#2A7DB8" opacity="0.55"/>
+  <circle cx="37" cy="21" r="4" fill="#2A7DB8" opacity="0.75"/>
+  <circle cx="48" cy="14" r="6.2" fill="#2A7DB8"/>
+  <circle cx="48" cy="14" r="10" fill="none" stroke="#B5801E" stroke-width="2.2"/>
+</svg>

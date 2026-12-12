@@ -1,0 +1,31 @@
+@@7341690e842a23cf18ded0abd9229765fa88c4e2|2025-06-01
+
+M	docs/conf.py
+@@96ba401c1296ab1dda74a2365ef36d88f7d144ef|2024-09-25
+
+M	src/requests/utils.py
+@@7bc45877a86192af77645e156eb3744f95b47dae|2025-06-05
+
+M	tests/test_requests.py
+@@5b4b64c3467fd7a3c03f91ee641aaa348b6bed3b|2025-06-05
+
+M	src/requests/utils.py
+M	tests/test_utils.py
+@@821770e822a20a21b207b3907ea83878bda1d396|2025-06-09
+
+M	src/requests/__version__.py
+@@3f07f990ac74f1e1691ba17ef8c14007f05846ab|2024-10-04
+
+M	src/requests/adapters.py
+@@90fee0876aea97c639b3bf698d83a12876d2f160|2025-06-13
+
+M	src/requests/adapters.py
+@@d58d8aa2f45c3575268d6d5250745ef69f9cf8b7|2025-07-17
+
+M	src/requests/sessions.py
+@@2edca11103c1c27dd8b572dab544b7f48cf3b446|2025-07-25
+
+M	setup.py
+@@b25c87d7cb8d6a18a37fa12442b5f883f9e41741|2025-08-18
+
+M	src/requests/__version__.py

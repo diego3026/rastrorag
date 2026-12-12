@@ -1,0 +1,9 @@
+/* RASTRO · tokens de diseño */
+:root {
+  --azul: #2A7DB8; --ambar: #B5801E; --violeta: #7C6BB0; --rosa: #C2566B; --verde: #2E8B57;
+  --tinta: #1D2733; --tenue: #5F6B78; --linea: #E2DED5; --fondo: #FAF8F4; --panel: #FFFFFF; --rejilla: #EEEAE2;
+  --azul-10: #2A7DB81A; --ambar-15: #B5801E26; --rosa-10: #C2566B1A; --violeta-10: #7C6BB01A;
+  --texto: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radio: 10px;
+}
