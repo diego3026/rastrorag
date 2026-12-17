@@ -1,6 +1,16 @@
 # CHANGELOG
 Formato semver (Agregado, Cambiado, Corregido).
 
+## [1.4.0] · 2026-12-17 · cierre de la semana 2
+### Añadido
+- Cabecera con «Para», «Decide» e insignia TRL leídos de `identidad.json` y `trl.json`.
+- `p3_dashboard/DEMO_CRUZADA.md` (guion y registro para la bina E07) y `scripts/demo_cruzada_auto.py` (prueba previa automática, 5 de 5).
+- `pitch/shark_capital_ensayo.md` (pitch de 90 s, tres preguntas, ángel, demonio y tres cambios priorizados) y `BITACORA.md`.
+### Corregido
+- Umbral de error en Métricas con coma decimal.
+### Razón
+- Lista de salida de la guía W2-3 (10.5): guion de demo cruzada, tarjetas de ángel y demonio, tres cambios priorizados y declaración de IA en BITACORA.md.
+
 ## Paquete v1.0.0 · 2026-12-17 · entrega a la Feria
 ### Añadido
 - P4 portafolio (`p4_portafolio/`): resumen de ponencia de 246 palabras (MSR o CIbSE), plan de artículo IMRyD (Empirical Software Engineering), entrada de divulgación, plan de DOI y declaración de uso de IA.

@@ -231,3 +231,8 @@ pre.cmd { background: var(--tinta); color: #D6EAE3; border: 0; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .sem { font-size: 12.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
 .sem.ok { background: #2F8A5B1F; color: #1F6643; } .sem.mal { background: var(--coral-10); color: #A23040; } .sem.amb { background: var(--resina-15); color: #8A5D12; }
+.barra { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.id-cab { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 13px; }
+.id-cab > span { background: var(--papel, #fff); border: 1px solid var(--linea, #DCE5E0); border-radius: 999px; padding: 4px 12px; color: var(--tinta, #10302A); }
+.id-cab b { color: var(--laguna, #0E6B66); font-weight: 600; margin-right: 4px; }
+.id-cab .ins-trl { background: var(--tinta, #10302A); color: var(--resina, #E0A13A); font-family: "JetBrains Mono", monospace; border-color: var(--tinta, #10302A); }

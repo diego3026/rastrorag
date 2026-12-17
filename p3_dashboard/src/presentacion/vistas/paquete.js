@@ -23,6 +23,9 @@ export const inicio = {
     t[0].textContent = I.usuario + "."; t[1].textContent = I.decision + ".";
     document.querySelector(".marca b").textContent = I.paquete;
     document.querySelector(".marca small").textContent = I.dashboard;
+    document.getElementById("cab-usuario").textContent = I.usuario_corto || I.usuario;
+    document.getElementById("cab-decision").textContent = I.decision_corta || I.decision;
+    document.getElementById("cab-trl").textContent = `TRL ${TRL.actual}`;
   },
   render() {
     const an = puntoOperacion(estado.p).an, m = resumenMedicion();
@@ -69,7 +72,7 @@ export const metricas = {
     const U = METRICAS.umbrales;
     const sem = (ok) => (ok === null ? '<span class="sem amb">por calcular</span>' : ok ? '<span class="sem ok">cumple</span>' : '<span class="sem mal">no cumple</span>');
     const filaV = (id, m) => [
-      [id, "Error", `${m.error.def}`, m.error.valor === null ? "—" : m.error.valor.toExponential(1).replace(".", ","), `&lt; ${U.error}`, sem(m.error.valor === null ? null : m.error.valor < U.error)],
+      [id, "Error", `${m.error.def}`, m.error.valor === null ? "—" : m.error.valor.toExponential(1).replace(".", ","), `&lt; ${String(U.error).replace(".", ",")}`, sem(m.error.valor === null ? null : m.error.valor < U.error)],
       [id, "Tiempo", `Simulación de 200 días, ${m.tiempo.n} corridas`, `t50 ${f(m.tiempo.t50_ms, 2)} ms · t95 ${f(m.tiempo.t95_ms, 2)} ms`, `t95 &lt; ${U.t95_ms} ms`, sem(m.tiempo.t95_ms < U.t95_ms)],
       [id, "Robustez", m.robustez.casos, m.robustez.R === null ? "—" : `R = ${f(m.robustez.R, 3)} (N = ${m.robustez.N})`, `R ≥ ${f(U.robustez, 1)}`, sem(m.robustez.R === null ? null : m.robustez.R >= U.robustez)],
       [id, "Utilidad", m.utilidad.unidad, m.utilidad.arrepentimiento === null ? "—" : `${m.utilidad.arrepentimiento}${m.utilidad.ventanas_tarde ? " · " + m.utilidad.ventanas_tarde + " ventanas" : ""}`, "cambia la decisión", /línea base/.test(m.utilidad.unidad) ? '<span class="sem amb">línea base</span>' : sem(m.utilidad.cambia_decision === null ? null : m.utilidad.cambia_decision)],
