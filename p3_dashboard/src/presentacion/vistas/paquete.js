@@ -72,7 +72,7 @@ export const metricas = {
       [id, "Error", `${m.error.def}`, m.error.valor === null ? "—" : m.error.valor.toExponential(1).replace(".", ","), `&lt; ${U.error}`, sem(m.error.valor === null ? null : m.error.valor < U.error)],
       [id, "Tiempo", `Simulación de 200 días, ${m.tiempo.n} corridas`, `t50 ${f(m.tiempo.t50_ms, 2)} ms · t95 ${f(m.tiempo.t95_ms, 2)} ms`, `t95 &lt; ${U.t95_ms} ms`, sem(m.tiempo.t95_ms < U.t95_ms)],
       [id, "Robustez", m.robustez.casos, m.robustez.R === null ? "—" : `R = ${f(m.robustez.R, 3)} (N = ${m.robustez.N})`, `R ≥ ${f(U.robustez, 1)}`, sem(m.robustez.R === null ? null : m.robustez.R >= U.robustez)],
-      [id, "Utilidad", m.utilidad.unidad, m.utilidad.arrepentimiento === null ? "—" : `${m.utilidad.arrepentimiento}${m.utilidad.ventanas_tarde ? " · " + m.utilidad.ventanas_tarde + " ventanas" : ""}`, "cambia la decisión", sem(m.utilidad.cambia_decision === null ? null : m.utilidad.cambia_decision)],
+      [id, "Utilidad", m.utilidad.unidad, m.utilidad.arrepentimiento === null ? "—" : `${m.utilidad.arrepentimiento}${m.utilidad.ventanas_tarde ? " · " + m.utilidad.ventanas_tarde + " ventanas" : ""}`, "cambia la decisión", /línea base/.test(m.utilidad.unidad) ? '<span class="sem amb">línea base</span>' : sem(m.utilidad.cambia_decision === null ? null : m.utilidad.cambia_decision)],
     ];
     const filas = Object.entries(METRICAS.versiones).flatMap(([id, m]) => filaV(id, m));
     $("#tbl-metricas").innerHTML = `<tr><th>Versión</th><th>Métrica</th><th>Definición</th><th class="num">Valor</th><th>Umbral</th><th>Estado</th></tr>` +
