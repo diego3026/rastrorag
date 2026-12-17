@@ -12,7 +12,7 @@ const $ = (s) => document.querySelector(s);
 
 export const MODULOS = [["M0", "ok", "Registro con 3 versiones"], ["M1", "ok", "Identidad e insignias"], ["M2", "ok", "Controles y escenarios"], ["M3", "ok", "Simulación con método visible"],
   ["M4", "ok", "A2, A3 y A4 en vivo; A1–A7 con script"], ["M5", "ok", "Comparador de versiones"], ["M6", "ok", "Literatura + datos medidos"], ["M7", "ok", "metricas.json + 16 pruebas"],
-  ["M8", "ok", "TRL y Roadmap v0→v3"], ["M9", "ambar", "Repositorio y DOI por publicar"], ["D", "ok", "Carga de datos, calibración y políticas"]];
+  ["M8", "ok", "TRL y Roadmap v0→v3"], ["M9", "ok", "Repositorio público; DOI en trámite"], ["D", "ok", "Carga de datos, calibración y políticas"]];
 
 export const inicio = {
   montar() {
@@ -107,7 +107,7 @@ export const ciencia = {
       <h3>Cómo citar</h3><pre class="eq">Oñate Acuña, D. D. (2026). RastroRAG: Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia para RAG (versión 1.3.0) [Software]. Maestría en Ingeniería, Universidad del Magdalena.</pre>
       <div class="nota">Metadatos en <code>CITATION.cff</code> y <code>.zenodo.json</code>.</div>
       <h3>Licencia</h3><div class="nota">Código: MIT. Textos y figuras: CC BY 4.0.</div>
-      <h3>Repositorio y DOI</h3><div class="nota">Repositorio público en GitHub: <b>por publicar</b>. DOI: se obtiene archivando la versión 1.1.0 en Zenodo con la integración GitHub → Zenodo. <b>Pendiente.</b></div>
+      <h3>Repositorio y DOI</h3><div class="nota">Repositorio público: <a href="https://github.com/diego3026/rastrorag" target="_blank" rel="noopener">github.com/diego3026/rastrorag</a> · tablero en línea: <a href="https://diego3026.github.io/rastrorag/" target="_blank" rel="noopener">diego3026.github.io/rastrorag</a>. DOI: se obtiene archivando la release v1.0.0 del Paquete en Zenodo (integración GitHub → Zenodo), antes del 22 de diciembre.</div>
       <h3>Reproducibilidad</h3><div class="nota"><code>npm install</code> · <code>npm test</code> (16 pruebas) · <code>npm run build</code> genera <code>p3_dashboard/dist/index.html</code>. Datos y scripts de la medición: <code>data/</code>.</div>
       </div><div>
       <h3>Declaración de uso de IA</h3><div class="nota">Se usó un asistente de IA generativa (Claude, de Anthropic) para escribir y revisar código (núcleo, aplicación, pruebas y scripts de medición) y para redactar borradores de textos. Las ecuaciones, los supuestos, la elección de parámetros y la interpretación de resultados fueron revisados y decididos por el autor. Los resultados numéricos se verifican con pruebas automáticas independientes.</div>

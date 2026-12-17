@@ -1,6 +1,15 @@
 # CHANGELOG
 Formato semver (Agregado, Cambiado, Corregido).
 
+## Paquete v1.0.0 · 2026-12-17 · entrega a la Feria
+### Añadido
+- P4 portafolio (`p4_portafolio/`): resumen de ponencia de 246 palabras (MSR o CIbSE), plan de artículo IMRyD (Empirical Software Engineering), entrada de divulgación, plan de DOI y declaración de uso de IA.
+- Pitch 20×20 (`pitch/`): guion, 20 láminas en PDF y Council de ensayo con lo que acepté, corregí y descarté.
+- Identidad (`identidad/`) y Design System v1.0.0 con guía, contraste WCAG y plantillas.
+### Cambiado
+- Roadmap: la calibración de γ pasa a v2 (Hito 1, marzo de 2027) para coincidir con `trl.json`.
+- Utilidad repetida en fastapi (3 frente a 93 días sobre el límite) y requests (0 frente a 0).
+
 ## [1.3.0] · 2026-12-17 · P3 parcial
 ### Añadido
 - `p3_dashboard/data/identidad.json`: la cabecera e Inicio se leen de aquí (prueba de cinco segundos).

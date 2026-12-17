@@ -1,0 +1,9 @@
+# Resumen de ponencia (250 palabras)
+
+**¿Cuándo reindexar? Desfase del índice y confianza del equipo en asistentes RAG sobre repositorios de código**
+
+Evento objetivo: MSR (Mining Software Repositories), en su próxima edición, como artículo corto o de datos. Alternativa: CIbSE (Congreso Iberoamericano en Ingeniería de Software).
+
+Los asistentes de generación aumentada por recuperación (RAG) sobre un repositorio dependen de un índice que se desactualiza con cada commit. En la práctica, los equipos reindexan por calendario, sin medir cuánto se ha desfasado el índice ni cómo afecta eso la confianza de quienes lo usan. Proponemos RastroRAG, un modelo híbrido de dos estados: el desfase del índice, que crece con la tasa de cambio del código, y la confianza del equipo, que sube o baja según la calidad de las respuestas frente a lo que el equipo exige. La reindexación ocurre cuando la calidad cae a un umbral θ, con un intervalo mínimo entre reindexaciones. El análisis con multiplicadores de Floquet muestra una transcrítica de adopción: por debajo de θ_T = 0,501 la confianza se apaga en vez de decaer gradualmente, y el índice tolera como máximo 11,8 días sin reindexarse. Verificamos la vía analítica contra la simulación con un error de 4·10⁻⁹ y reproducimos la política de refresco uniforme de Cho y Garcia-Molina (2003). Medimos la tasa de cambio en 15 ventanas de cinco repositorios públicos (mediana 0,002 archivos por día, con ráfagas): en 7 de 15 ventanas el índice superó su desfase máximo antes de la siguiente reindexación por calendario. Con commits reales y el mismo número de reindexaciones, la política por umbral redujo los días con el índice desactualizado de 17 a 1 en flask y de 93 a 3 en fastapi. El modelo, los datos y el tablero son abiertos.
+
+Palabras: 246 (cuerpo del resumen).

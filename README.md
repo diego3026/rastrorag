@@ -1,6 +1,8 @@
 # RastroRAG
 
-**RASTRO + RAG** · Modelo: **RastroRAG-Core v1.0.0** · App: **Brújula RastroRAG v1.1.0**
+**Paquete v1.0.0** · Modelo: **RastroRAG-Core v1.0.0** · App: **Brújula RastroRAG v1.3.0** · TRL 4
+
+Tablero en línea: https://diego3026.github.io/rastrorag/
 
 **RASTRO:** Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia · *Retrieval Aging Simulator for Tracking Repository Obsolescence*
 
@@ -53,9 +55,15 @@ El dominio no depende de la interfaz ni de la red: se prueba igual en Node y en 
 - `p1_modelo/` núcleo, registro de versiones, `supuestos.md`, `roadmap.md`
 - `p2_atlas/` láminas A1–A7 (MATLAB/Octave) y figuras
 - `p3_dashboard/` la app (Vite)
-- `p4_ciencia_abierta/` ponencia, plan de artículo, divulgación
+- `p4_portafolio/` resumen de ponencia (250 palabras), plan de artículo, pieza de divulgación, repositorio y DOI, declaración de uso de IA
+- `pitch/` guion y láminas del Pecha-Kucha 20×20 y Council de ensayo
+- `identidad/` Tarjeta IP, matriz de naming, logo, mapa de empatía y Design System
 - `data/` medición de c en 5 repositorios públicos y ejemplos para la app
-- `design-system/` logo y tokens
-- `tests/` pruebas automáticas
+- `design-system/` guía, logo, tokens, fuentes y plantillas
+- `scripts/` cálculo de métricas (`npm run metricas`)
+- `tests/` 16 pruebas automáticas (`npm test`)
+
+## Uso de IA
+Ver `p4_portafolio/declaracion_IA.md`: qué decidí yo, qué delegué en Claude (Anthropic) y cómo lo verifiqué.
 
 un paquete M&S 2026-II · PROTOPIA
