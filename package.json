@@ -1,6 +1,6 @@
 {
   "name": "rastrorag",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "RastroRAG: modelo híbrido de desfase del índice RAG y confianza del equipo, con app de simulación, calibración y políticas",
   "type": "module",
   "license": "MIT",
@@ -9,7 +9,8 @@
     "dev": "vite --config p3_dashboard/vite.config.js",
     "build": "vite build --config p3_dashboard/vite.config.js",
     "preview": "vite preview --config p3_dashboard/vite.config.js",
-    "test": "vitest run"
+    "test": "vitest run",
+    "metricas": "node scripts/calcular_metricas.mjs"
   },
   "devDependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",

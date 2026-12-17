@@ -62,6 +62,37 @@ export const RASTRO_TESTS = (R) => {
   add("T8", "Lámina A7: grafo 1e5 = 11,8 días; texto 1e5 = nunca adopta", Math.abs(pg - 11.85) < 0.05 && !pt.adopcionPosible,
       `grafo 1e5: ${pg.toFixed(2)} d · texto 1e5: Q* = ${pt.Qstar.toFixed(3)} < q0`);
 
+  // T9 · Registro sano: v0, v1 y la versión externa, cada una con su ficha completa
+  const req = ["id", "semver", "nombre", "rhs", "ecuaciones", "supuestos", "cambios", "fuente", "usa"];
+  const ids = Object.keys(R.REGISTRY);
+  const incompletas = ids.filter((id) => req.some((k) => R.REGISTRY[id][k] === undefined));
+  add("T9", "Registro sano: v0, v1 y versión externa con ficha completa", ["v0", "v1", "lit-ChoGarciaMolina-2003"].every((i) => ids.includes(i)) && incompletas.length === 0,
+      `${ids.length} versiones · incompletas: ${incompletas.length ? incompletas.join(", ") : "ninguna"}`);
+
+  // T10 · Selector: A = B da diferencia cero y una versión fantasma aparece sola en el registro
+  const a1 = R.simular("v1", p0, [0, 0.1], 60, 0.05), a2 = R.simular("v1", p0, [0, 0.1], 60, 0.05);
+  const dAB = Math.max(...a1.T.map((v, i) => Math.abs(v - a2.T[i])));
+  R.register(Object.assign({}, R.REGISTRY.v1, { id: "v-test", semver: "0.0.0" }));
+  const aparece = Object.keys(R.REGISTRY).includes("v-test");
+  const sf = R.simular("v-test", p0, [0, 0.1], 60, 0.05);
+  const dF = Math.max(...sf.T.map((v, i) => Math.abs(v - a1.T[i])));
+  delete R.REGISTRY["v-test"];
+  add("T10", "Selector: A = B da diferencia cero y la versión fantasma aparece sola", dAB < 1e-12 && aparece && dF < 1e-12,
+      `A = B: ${dAB.toExponential(1)} · fantasma registrada: ${aparece ? "sí" : "no"}, igual a v1: ${dF.toExponential(1)}`);
+
+  // T11 · Reproducción de la literatura: frescura media con refresco uniforme (Cho y Garcia-Molina, 2003)
+  // F̄ = (1 − e^{−λI}) / (λI). La versión externa simulada debe reproducirla.
+  const casos = [[0.05, 10], [0.002, 120], [0.0156, 30]];
+  const errs = casos.map(([c, I]) => {
+    const q = Object.assign({}, p0, { c, I });
+    const s = R.simular("lit-ChoGarciaMolina-2003", q, [0, 0.1], 6 * I, Math.min(0.05, I / 400));
+    let acc = 0; for (let i = 1; i < s.t.length; i++) if (s.t[i] <= 6 * I && s.t[i - 1] >= I) acc += 0.5 * ((1 - s.D[i]) + (1 - s.D[i - 1])) * (s.t[i] - s.t[i - 1]);
+    const Fnum = acc / (5 * I), Fpub = (1 - Math.exp(-c * I)) / (c * I);
+    return Math.abs(Fnum - Fpub) / Fpub;
+  });
+  add("T11", "Reproducción de Cho y Garcia-Molina (2003): frescura media simulada = publicada (error < 1e-3)", Math.max(...errs) < 1e-3,
+      `errores relativos: ${errs.map((e) => e.toExponential(1)).join(" · ")}`);
+
   return res;
 };
 export default RASTRO_TESTS;

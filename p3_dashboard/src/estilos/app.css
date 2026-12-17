@@ -229,3 +229,5 @@ pre.cmd { background: var(--tinta); color: #D6EAE3; border: 0; }
 @keyframes aparecer { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.sem { font-size: 12.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+.sem.ok { background: #2F8A5B1F; color: #1F6643; } .sem.mal { background: var(--coral-10); color: #A23040; } .sem.amb { background: var(--resina-15); color: #8A5D12; }

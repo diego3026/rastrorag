@@ -44,6 +44,7 @@ function redibujar() {
 }
 
 panel.montar();
+inicio.montar();
 rastroVivo.montar();
 versiones.montar(redibujar);
 datos.montar();
@@ -60,7 +61,7 @@ addEventListener("resize", () => { if (Math.abs(innerWidth - anchoPrev) < 40) re
 setTimeout(() => {
   const t = metricas.pruebas(), ok = t.modelo.concat(t.datos).every((r) => r.ok);
   const b = document.querySelector("#badge-ver");
-  b.textContent = ok ? "Verificado ×2 ✓" : "Verificación ×2 falla"; b.className = "sello " + (ok ? "ok" : "mal"); b.title = ok ? "Las 13 pruebas automáticas pasan" : "Alguna prueba falla: revisa Métricas y pruebas";
+  b.textContent = ok ? "Verificado ×2 ✓" : "Verificación ×2 falla"; b.className = "sello " + (ok ? "ok" : "mal"); b.title = ok ? "Las 16 pruebas automáticas pasan" : "Alguna prueba falla: revisa Métricas y pruebas";
 }, 150);
 
 // Reporte del escenario en Markdown (para el pitch y la due diligence)

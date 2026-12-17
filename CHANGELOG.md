@@ -1,6 +1,17 @@
 # CHANGELOG
 Formato semver (Agregado, Cambiado, Corregido).
 
+## [1.3.0] · 2026-12-17 · P3 parcial
+### Añadido
+- `p3_dashboard/data/identidad.json`: la cabecera e Inicio se leen de aquí (prueba de cinco segundos).
+- `p3_dashboard/data/metricas.json`, escrito por `npm run metricas` (`scripts/calcular_metricas.mjs`): error, tiempo, robustez y utilidad para v0, v1 y la versión externa.
+- `p3_dashboard/data/trl.json`: escalera TRL, evidencia por nivel y dos hitos con fecha, criterio, riesgo y recurso.
+- Pruebas T9 «registro sano», T10 «A = B y versión fantasma» y T11 «reproducción de Cho y Garcia-Molina (2003)». Total: 16 pruebas en verde.
+### Razón
+- La guía W2-3 pide que cabecera, métricas y TRL salgan de archivos, no del código.
+### Hallazgo honesto
+- Robustez de v1 R = 0,525 (< 0,9): con ±20 % en q0 o θ el punto nominal cruza θ_T = 0,501. Se deja en rojo.
+
 ## [1.2.0] · 2026-12-12 · Rediseño de la interfaz
 ### Cambiado
 - Identidad visual propia (manglar caribeño + rastro de la arriera): paleta laguna/resina/coral, tipografía Schibsted Grotesk incrustada (funciona sin internet).

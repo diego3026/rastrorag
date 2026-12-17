@@ -1,0 +1,18 @@
+{
+  "actual": 4,
+  "evidencia": {
+    "1": "README.md (Pregunta Faro e identidad)",
+    "2": "p1_modelo/rastro_core.js (v0 y v1 en el registro) · p1_modelo/supuestos.md",
+    "3": "tests/verificacion.test.js (T2–T6, verificación ×2) · p2_atlas/figs/A1–A7",
+    "4": "Versión externa lit-ChoGarciaMolina-2003 con test de reproducción (R1) · p3_dashboard/data/metricas.json"
+  },
+  "parcial": {"5": "c medido en 5 repositorios reales (data/medicion_c.json); γ aún sin calibrar"},
+  "hitos": [
+    {"trl": 5, "entregable": "γ calibrado con un índice congelado y 50 preguntas con respuesta conocida en 2 repositorios",
+     "criterio": "IC 95 % de γ con ancho < 0,15 y θ_T recalculado", "fecha": "2027-03-15",
+     "riesgo": "armar el conjunto de preguntas con respuesta conocida toma tiempo", "recurso": "2 repositorios públicos + cómputo de embeddings"},
+    {"trl": 6, "entregable": "Sombra digital en vivo: el Dashboard lee git diff del repositorio de un equipo real y emite la alerta «reindexar»",
+     "criterio": "la alerta se dispara en al menos una ráfaga real y ningún día con D > Dmax queda sin alerta", "fecha": "2027-06-30",
+     "riesgo": "acceso a un equipo que use un asistente RAG", "recurso": "un equipo piloto"}
+  ]
+}

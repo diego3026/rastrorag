@@ -22,7 +22,7 @@ export const VISTAS = [
   { id: "calibracion", grupo: "Tus datos", label: "Calibración", titulo: "Calibración", desc: "Ajusta los parámetros del modelo a tus datos y mira cómo cambia la decisión.", panel: false },
   { id: "politicas", grupo: "Tus datos", label: "Políticas", titulo: "Umbral o calendario", desc: "Compara las dos formas de reindexar sobre los commits reales de un repositorio.", panel: false },
   { id: "literatura", grupo: "Evidencia", label: "Literatura y datos", titulo: "Contraste con la literatura", desc: "Cho y Garcia-Molina (2003) frente a RastroRAG, y la medición en 5 repositorios públicos.", panel: false },
-  { id: "metricas", grupo: "Evidencia", label: "Métricas y pruebas", titulo: "Métricas y pruebas", desc: "Error, tiempo de cómputo, robustez, utilidad y las 13 pruebas automáticas.", panel: false },
+  { id: "metricas", grupo: "Evidencia", label: "Métricas y pruebas", titulo: "Métricas y pruebas", desc: "Error, tiempo de cómputo, robustez, utilidad y las 16 pruebas automáticas.", panel: false },
   { id: "roadmap", grupo: "Paquete", label: "Roadmap", titulo: "Roadmap", desc: "Madurez tecnológica con evidencia y lo que entra en cada versión del modelo.", panel: false },
   { id: "ciencia", grupo: "Paquete", label: "Ciencia abierta", titulo: "Ciencia abierta", desc: "Cómo citar, licencia, repositorio, DOI y uso declarado de IA.", panel: false },
   { id: "arquitectura", grupo: "Paquete", label: "Arquitectura", titulo: "Arquitectura", desc: "Cómo está construida la app y cómo extenderla.", panel: false },

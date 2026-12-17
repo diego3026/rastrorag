@@ -1,0 +1,15 @@
+{
+  "paquete": "RastroRAG",
+  "significado_es": "Reindexación Adaptativa Simulando Tasas de Rezago y Obsolescencia para RAG",
+  "significado_en": "Retrieval Aging Simulator for Tracking Repository Obsolescence in RAG",
+  "modelo": "RastroRAG-Core v1.0.0",
+  "dashboard": "Brújula RastroRAG",
+  "version_dashboard": "1.3.0",
+  "usuario": "Líder de ingeniería que mantiene un asistente RAG sobre el código de su equipo",
+  "decision": "Fijar el umbral de calidad θ (o el desfase máximo Dmax) que dispara la reindexación del índice",
+  "decision_frase": "El líder de ingeniería decide cuándo reindexar el índice, cada vez que cambia el código, moviendo el umbral θ y mirando los días que tolera la confianza del equipo; si se equivoca, el equipo abandona el asistente o se gastan reindexaciones inútiles.",
+  "pregunta_faro": "¿Cuántos días puede pasar el índice sin actualizarse antes de que la confianza del equipo colapse?",
+  "proposito": "RastroRAG ayuda a líderes de ingeniería a decidir cuándo reindexar su asistente RAG de código, calculando el desfase máximo que tolera la confianza del equipo antes de abandonarlo.",
+  "inspiracion": "La hormiga arriera: deja un rastro de feromona que se evapora y lo refuerza cuando el camino sigue siendo útil.",
+  "respaldo": "un paquete M&S 2026-II · PROTOPIA"
+}

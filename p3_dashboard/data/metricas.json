@@ -1,0 +1,87 @@
+{
+  "fecha": "2026-12-17",
+  "version_modelo": "1.0.0",
+  "version_app": "1.3.0",
+  "equipo": "Intel(R) Xeon(R) Processor @ 2.10GHz · Node v22.23.5",
+  "umbrales": {
+    "error": 0.001,
+    "t95_ms": 200,
+    "robustez": 0.9,
+    "utilidad": "cambia_decision = true"
+  },
+  "versiones": {
+    "v0": {
+      "error": {
+        "valor": 1.538e-14,
+        "umbral": 0.001,
+        "script": "scripts/calcular_metricas.mjs",
+        "def": "e_rel del equilibrio T* simulado frente al analítico (índice siempre fresco)"
+      },
+      "tiempo": {
+        "t50_ms": 1.04,
+        "t95_ms": 2.22,
+        "n": 20
+      },
+      "robustez": {
+        "R": null,
+        "N": 0,
+        "casos": "no aplica: v0 no tiene umbral de reindexación"
+      },
+      "utilidad": {
+        "cambia_decision": null,
+        "arrepentimiento": null,
+        "unidad": "v0 no decide reindexación"
+      }
+    },
+    "v1": {
+      "error": {
+        "valor": 4.017e-9,
+        "umbral": 0.001,
+        "script": "scripts/calcular_metricas.mjs",
+        "def": "e_rel de θ_T por bisección sobre la simulación completa frente al analítico"
+      },
+      "tiempo": {
+        "t50_ms": 1.28,
+        "t95_ms": 1.47,
+        "n": 20
+      },
+      "robustez": {
+        "R": 0.525,
+        "N": 200,
+        "numericos_ok": true,
+        "casos": "±20 % en c, γ, q0, a, b, θ (200 sorteos con semilla) + h, h/2 y 3 condiciones iniciales",
+        "umbral": 0.9
+      },
+      "utilidad": {
+        "cambia_decision": true,
+        "arrepentimiento": 16,
+        "unidad": "días con el índice sobre Dmax evitados en 180 días (flask, commits reales, mismo n.º de reindexaciones)",
+        "ventanas_tarde": "7/15"
+      }
+    },
+    "lit-ChoGarciaMolina-2003": {
+      "error": {
+        "valor": 1.302e-7,
+        "umbral": 0.001,
+        "script": "scripts/calcular_metricas.mjs",
+        "def": "e_rel de la frescura media simulada frente a la fórmula publicada (1 − e^{−λI})/(λI)"
+      },
+      "tiempo": {
+        "t50_ms": 1.1,
+        "t95_ms": 1.36,
+        "n": 20
+      },
+      "robustez": {
+        "R": 1,
+        "N": 200,
+        "casos": "200 pares (c, I) con c de 0,0004 a 0,05 y I de 2 a 180 días: reproducción con error < 1e-3",
+        "umbral": 0.9
+      },
+      "utilidad": {
+        "cambia_decision": false,
+        "arrepentimiento": 17,
+        "unidad": "días sobre Dmax con calendario (es la línea base)"
+      }
+    }
+  }
+}
