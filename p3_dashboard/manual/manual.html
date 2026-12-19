@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Manual de usuario · Brújula RastroRAG v1.4.0</title>
+<style>
+@font-face{font-family:S;src:url(../../design-system/fuentes/schibsted-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:S;font-weight:600;src:url(../../design-system/fuentes/schibsted-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:S;font-weight:800;src:url(../../design-system/fuentes/schibsted-grotesk-latin-800-normal.woff2)}
+@font-face{font-family:M;src:url(../../design-system/fuentes/jetbrains-mono-latin-400-normal.woff2)}
+@page{size:A4;margin:14mm 16mm 14mm}
+body{font-family:S,Arial,sans-serif;color:#10302A;font-size:10.2pt;line-height:1.45;margin:0}
+h1{font-size:25pt;font-weight:800;margin:0 0 2mm;line-height:1.1}
+h2{font-size:14pt;font-weight:800;margin:6mm 0 2mm;color:#0E6B66;break-after:avoid}
+h3{font-size:11pt;font-weight:800;margin:3mm 0 1mm;break-after:avoid}
+p{margin:0 0 2.4mm} ul,ol{margin:0 0 2.4mm;padding-left:5mm} li{margin:0 0 1.2mm}
+.cab{display:flex;gap:6mm;align-items:center;border-bottom:2px solid #0E6B66;padding-bottom:4mm;margin-bottom:4mm}
+.cab svg{width:20mm;height:20mm;flex:none}
+.meta{color:#4E6660;font-size:9.4pt}
+.caja{background:#EAF1EE;border-left:4px solid #E0A13A;padding:3mm 4mm;margin:3mm 0;border-radius:0 6px 6px 0}
+code,.cmd{font-family:M,monospace;font-size:8.4pt}
+.cmd{display:block;background:#10302A;color:#F2F5F3;padding:2.5mm 3mm;border-radius:6px;white-space:pre-wrap;word-break:break-all;margin:1.5mm 0 2.4mm}
+.paso{display:grid;grid-template-columns:1fr 72mm;gap:5mm;align-items:start;margin:2mm 0 3mm;break-inside:avoid}
+.paso img{width:100%;border:1px solid #DCE5E0;border-radius:6px}
+.num{display:inline-block;background:#0E6B66;color:#fff;font-weight:800;border-radius:50%;width:6mm;height:6mm;text-align:center;line-height:6mm;font-size:9pt;margin-right:2mm}
+table{border-collapse:collapse;width:100%;font-size:9.4pt;margin:1mm 0 3mm}
+th{text-align:left;background:#10302A;color:#fff;padding:1.6mm 2.2mm;font-weight:600}
+td{padding:1.5mm 2.2mm;border-bottom:1px solid #DCE5E0;vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+.pie{margin-top:5mm;border-top:1px solid #DCE5E0;padding-top:2mm;color:#84978F;font-size:8.6pt}
+.salto{break-before:page}
+</style></head><body>
+
+<div class="cab">
+<svg viewBox="0 0 64 64" role="img" aria-label="RastroRAG"><rect width="64" height="64" rx="14" fill="#10302A"/>
+<circle cx="9" cy="52" r="3.2" fill="#F2F5F3" opacity=".16"/><circle cx="17" cy="45" r="3.4" fill="#F2F5F3" opacity=".28"/><circle cx="24" cy="37" r="3.6" fill="#F2F5F3" opacity=".42"/><circle cx="30" cy="28.5" r="3.8" fill="#F2F5F3" opacity=".6"/><circle cx="37" cy="21" r="4" fill="#F2F5F3" opacity=".8"/><circle cx="48" cy="14" r="6.2" fill="#F2F5F3"/><circle cx="48" cy="14" r="10" fill="none" stroke="#E0A13A" stroke-width="2.4"/></svg>
+<div><h1>Manual de usuario · Brújula RastroRAG</h1>
+<div class="meta">App 1.4.0 · Modelo RastroRAG-Core 1.0.0 · TRL 4 · MS26_E11_W3_ManualUsuario_v1.0_2026-12-19 · Licencia MIT</div></div>
+</div>
+
+<h2>1. Para qué sirve</h2>
+<p>Un asistente de IA que responde preguntas sobre el código de tu equipo (un asistente <i>RAG</i>) trabaja con una copia del código llamada <b>índice</b>. El código cambia todos los días y el índice no: con el tiempo el asistente empieza a recomendar funciones que ya no existen y el equipo deja de preguntarle. Actualizar el índice (<b>reindexar</b>) cuesta tiempo de cómputo y dinero.</p>
+<p>La Brújula responde una sola pregunta: <b>¿cuándo conviene reindexar?</b> Ni tan seguido que se desperdicien recursos, ni tan tarde que el equipo abandone el asistente.</p>
+<div class="caja"><b>Para quién:</b> el líder de ingeniería que mantiene un asistente RAG sobre el código de su equipo.<br>
+<b>Qué decide:</b> el <b>nivel de alerta</b> (umbral θ): la calidad mínima del asistente por debajo de la cual se reindexa. La app le muestra cuántos días aguanta el índice y cuánto costaría cada opción.</div>
+
+<h2>2. Cómo abrirla</h2>
+<ul>
+<li><b>En línea:</b> <code>https://diego3026.github.io/rastrorag/</code> (computador o celular, sin instalar nada).</li>
+<li><b>Sin internet:</b> abre el archivo <code>RastroRAG_app.html</code> del paquete con doble clic. Es la misma app en un solo archivo.</li>
+<li><b>Privacidad:</b> todo se calcula en tu navegador. Los archivos que cargas no salen de tu equipo.</li>
+<li>Al abrir, la barra superior dice <i>«Verificando…»</i> y luego <i>«TRL 4 · Core 1.0 · App 1.4»</i>: eso indica que las pruebas internas pasaron.</li>
+</ul>
+
+<h2>3. Recorrido en cinco pasos</h2>
+
+<div class="paso"><div><h3><span class="num">1</span>Inicio: entiende la pregunta</h3>
+<p>La primera pantalla dice para quién es la herramienta, qué decide y por dónde empezar. A la izquierda está el menú con las secciones agrupadas en <i>Modelo</i>, <i>Tus datos</i>, <i>Evidencia</i> y <i>Paquete</i>.</p>
+<p>El panel <b>Parámetros</b> (derecha) aplica a todas las secciones: tipo de representación del código, tamaño del repositorio y calidad máxima del asistente. Si te pierdes, pulsa <b>Restaurar valores del Atlas</b>.</p></div>
+<img src="../../pitch/img/inicio.png" alt="Pantalla de inicio"></div>
+
+<div class="paso"><div><h3><span class="num">2</span>Simulación: mueve el nivel de alerta</h3>
+<p>Verás una fila de puntos que se apagan a medida que el índice envejece y se encienden cuando se reindexa. Debajo, dos curvas: la <b>calidad</b> del asistente y la <b>confianza</b> del equipo, día a día.</p>
+<p>Mueve el control <b>Umbral θ</b>:</p>
+<ul><li>Más alto → se reindexa más seguido; la confianza se mantiene pero sube el costo.</li>
+<li>Más bajo → menos reindexaciones; si cae demasiado, la curva de confianza se derrumba.</li></ul>
+<p>Lee el número de <b>días que aguanta el índice</b> y el costo antes de decidir.</p></div>
+<img src="../../pitch/img/simulacion.png" alt="Simulación"></div>
+
+<div class="paso"><div><h3><span class="num">3</span>Cargar datos: usa tu propio repositorio</h3>
+<p>En <b>Cargar datos</b> corre en la carpeta de tu repositorio los dos comandos que muestra la app (botón <b>Copiar comandos</b>). Ajusta la fecha y la extensión de los archivos:</p>
+<span class="cmd">git log --first-parent --reverse --name-status --format="@@%H|%ad" --date=short --since=2025-09-01 -- "*.py" &gt; historial.txt
+git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01 HEAD) | grep "\.py$" &gt; archivos.txt</span>
+<p>Arrastra <code>historial.txt</code> y <code>archivos.txt</code> a sus casillas y pulsa <b>Procesar historial</b>. Para probar sin tus datos usa los botones <b>flask</b> o <b>requests</b> (datos reales de proyectos públicos).</p>
+<p>Opcional: si mediste la calidad de tu asistente, carga un CSV con columnas <code>D,Q</code>; con eso la sección <b>Calibración</b> ajusta el modelo a tu caso.</p></div>
+<img src="../../pitch/img/datos.png" alt="Cargar datos"></div>
+
+<div class="paso"><div><h3><span class="num">4</span>Políticas: umbral o calendario</h3>
+<p>Compara las dos formas de reindexar sobre los commits reales, <b>con el mismo número de reindexaciones</b>: cada cierto número de días (calendario) o cuando lo pide el código (umbral). La app cuenta los <b>días con respuestas desactualizadas</b> en cada caso.</p>
+<p>En los proyectos de prueba, a 180 días: <b>fastapi 93 → 3</b> días y <b>flask 17 → 1</b> día. En <b>requests</b>, que casi no cambia, las dos dan 0: allí el calendario basta.</p></div>
+<img src="../../pitch/img/politicas.png" alt="Políticas"></div>
+
+<div class="paso"><div><h3><span class="num">5</span>Decide y guarda la evidencia</h3>
+<p>En <b>Métricas y pruebas</b> revisa qué tan confiable es el resultado (error frente a la solución exacta, robustez y las 16 pruebas automáticas). Luego pulsa <b>Exportar reporte</b> (barra superior) para guardar un resumen con los parámetros y la decisión, y compartirlo con tu equipo.</p></div>
+<img src="../../pitch/img/metricas.png" alt="Métricas"></div>
+
+<h2>4. Reglas prácticas para decidir</h2>
+<ul>
+<li><b>Regla del 25 %:</b> reindexa antes de que cambie 1 de cada 4 archivos del índice (desfase máximo ≈ 0,25). Más allá, la confianza del equipo se pierde y cuesta mucho recuperarla.</li>
+<li><b>Nivel de alerta recomendado: 0,57.</b> Es el valor que mejor equilibra confianza y costo aunque no conozcas con precisión cuánto le afecta el desfase a tu asistente. Es 21 % mejor que el valor de partida (0,55).</li>
+<li><b>Si tu código cambia poco</b> (como <i>requests</i>), un calendario semanal o mensual es suficiente; la Brújula te lo mostrará con 0 días de diferencia.</li>
+<li><b>Si tu código cambia por ráfagas</b> (lanzamientos, refactors), usa el umbral: es donde el calendario falla.</li>
+</ul>
+
+<h2>5. Mapa de secciones</h2>
+<table>
+<tr><th>Sección</th><th>Para qué la usas</th></tr>
+<tr><td>Inicio</td><td>Qué decide la herramienta y por dónde empezar.</td></tr>
+<tr><td>Simulación</td><td>Mover el nivel de alerta y ver calidad, confianza y días que aguanta el índice.</td></tr>
+<tr><td>Atlas</td><td>Mapa de zonas: dónde el equipo adopta el asistente y dónde lo abandona, y en qué zona estás tú.</td></tr>
+<tr><td>Versiones</td><td>Comparar la versión simple del modelo, la actual y el modelo clásico de la literatura.</td></tr>
+<tr><td>Cargar datos</td><td>Traer el historial de git de tu repositorio o tus mediciones de calidad.</td></tr>
+<tr><td>Calibración</td><td>Ajustar el modelo a tus datos y ver si cambia la decisión.</td></tr>
+<tr><td>Políticas</td><td>Umbral frente a calendario sobre commits reales.</td></tr>
+<tr><td>Literatura y datos</td><td>Contraste con Cho y Garcia-Molina (2003) y la medición en 5 repositorios públicos.</td></tr>
+<tr><td>Métricas y pruebas</td><td>Error, tiempo de cálculo, robustez, utilidad y pruebas automáticas.</td></tr>
+<tr><td>Roadmap</td><td>Madurez de la herramienta (TRL) y qué viene en cada versión.</td></tr>
+<tr><td>Ciencia abierta</td><td>Cómo citar, licencia, repositorio y declaración de uso de IA.</td></tr>
+<tr><td>Arquitectura</td><td>Cómo está construida la app y cómo agregar una versión del modelo.</td></tr>
+</table>
+
+<h2>6. Qué no hace (límites honestos)</h2>
+<ul>
+<li><b>No reemplaza tu medición.</b> Dos datos clave se tomaron de supuestos razonables y no de un equipo real: la calidad mínima que tolera tu equipo y cuánto cae la calidad cuando el índice se desactualiza. Con ellos inciertos, la robustez de la recomendación es media (0,53 de 1). Si mides la calidad de tu asistente y la cargas, el resultado mejora.</li>
+<li><b>La confianza es un modelo,</b> no una encuesta: aún no se ha validado con un equipo real. Esa prueba está prevista para marzo de 2027.</li>
+<li><b>Está pensada para código en repositorios git</b> con cambios de archivo medibles. No sirve para documentos o bases de conocimiento que cambian sin historial.</li>
+<li><b>No reindexa por ti:</b> te dice cuándo hacerlo. La acción sigue en tu herramienta de RAG.</li>
+</ul>
+
+<h2>7. Problemas frecuentes</h2>
+<table>
+<tr><th>Si pasa esto…</th><th>Haz esto</th></tr>
+<tr><td>«Procesar historial» no hace nada</td><td>Revisa que <code>historial.txt</code> empiece con líneas <code>@@</code>. Si lo generaste en Windows con PowerShell, guárdalo en UTF-8 o usa Git Bash.</td></tr>
+<tr><td>Las curvas se ven planas</td><td>Tu repositorio cambia poco en esas fechas: amplía el periodo con <code>--since</code> o cambia la extensión de archivos.</td></tr>
+<tr><td>Moví todo y no entiendo nada</td><td>Pulsa <b>Restaurar valores del Atlas</b> en el panel Parámetros.</td></tr>
+<tr><td>La barra dice algo distinto a «TRL 4»</td><td>Una prueba interna falló: recarga la página o usa la versión en línea.</td></tr>
+<tr><td>En el celular el panel tapa la gráfica</td><td>Gira el teléfono a horizontal; en pantallas pequeñas el panel queda debajo de la gráfica.</td></tr>
+</table>
+
+<h2>8. Cómo citar y dónde reportar</h2>
+<p>Oñate Acuña, D. D. (2026). <i>RastroRAG: Brújula para decidir cuándo reindexar un asistente RAG de código</i> (v1.4.0) [Software]. Universidad del Magdalena. https://github.com/diego3026/rastrorag</p>
+<p>Errores y sugerencias: pestaña <i>Issues</i> del repositorio. El código, las pruebas y los datos están en el mismo repositorio bajo licencia MIT.</p>
+<div class="caja"><b>Uso de IA:</b> este manual se redactó con apoyo de un asistente de IA (Claude) a partir de la app y del reporte del autor; el autor revisó y es responsable del contenido.</div>
+
+<div class="pie">MS26_E11 · Modelado y Simulación 2026-II · Maestría en Ingeniería · Universidad del Magdalena</div>
+</body></html>
