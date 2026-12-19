@@ -24,7 +24,7 @@ E11 · Feria Shark Tank PROTOPIA · Tanque A, turno 10 (09:38–09:48) · 20 lá
 | 16 | Ciencia abierta | Figura publicable A4 | «Mi figura publicable es el plano (c, θ) con sus regiones. Objetivo: ponencia en un congreso de ingeniería de software empírica y artículo en revista.» |
 | 17 | Repositorio | github.com/diego3026/rastrorag | «Todo es abierto: código MIT, textos CC BY 4.0, CITATION.cff, tablero en línea y DOI de Zenodo en camino.» |
 | 18 | Riesgos | Tres pruebas pendientes | «γ: es mi Hito 1. A3: ya construida. Carpeta limpia: GitHub la corre en cada cambio. Lo que queda abierto: la robustez, que depende de medir q0 y γ, y la memoria de errores: si un error grave pesa más, aparece histéresis.» |
-| 19 | Por qué este Council | Una frase por Shark | «Axioma: un modelo con supuestos explícitos. Épsilon: verificación ×2. Capital: TRL con métricas. Ágora: todo abierto. Faro: una alerta “reindexar ahora”.» |
+| 19 | Objetivo de control | J(θ) para γ = 0,2, 0,4 y 0,8 | «Mi objetivo: minimizar pérdida de confianza más λ por el costo de reindexar. Si γ es la mitad o el doble, el mejor θ se mueve poco: θ = 0,57 aguanta las tres, y con γ = 0,4 baja J un 21 % frente al θ nominal. El paso siguiente es FPIC sobre el intervalo entre reindexaciones.» |
 | 20 | Cierre | Pedido y decisión | «Regla para el lunes: reindexa cuando haya cambiado el 25 % de los archivos del índice. 50 HMP por el 15 %: con ellas calibro γ y esa regla deja de ser supuesto.» |
 
 Uso de IA: Claude ayudó a redactar el guion a partir de mis resultados; los números salen de `metricas.json`, `trl.json` y el Atlas.
