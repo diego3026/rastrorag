@@ -1,0 +1,164 @@
+@@f8bec2f7ca9d7c03981a12ff8866a9b3923f1699|2026-01-30
+
+M	setup.py
+M	src/requests/__init__.py
+M	src/requests/_internal_utils.py
+M	src/requests/adapters.py
+M	src/requests/auth.py
+M	src/requests/certs.py
+M	src/requests/exceptions.py
+M	src/requests/help.py
+M	src/requests/hooks.py
+M	src/requests/models.py
+M	src/requests/sessions.py
+M	src/requests/utils.py
+M	tests/test_lowlevel.py
+M	tests/test_requests.py
+M	tests/test_testserver.py
+@@cb2c800518423e0042789ab09f8f6e719428a444|2026-01-30
+
+M	setup.py
+@@0c2bbe73982a70623fb81bf16b2507ea0ca80b99|2026-02-06
+
+M	setup.py
+@@47914226c2968802f2cdee3f6f0f6e06e4472f64|2026-02-12
+
+M	src/requests/utils.py
+M	tests/test_utils.py
+@@5f338446f9eabd956e7e132668f330d9de4fc368|2026-02-13
+
+M	src/requests/sessions.py
+@@5e7cb71cd719394f8fc56ea55da3f58bb22ae2b6|2026-02-13
+
+M	src/requests/__version__.py
+@@4bd79e397304d46dfccd76f36c07f66c0295ff82|2026-02-22
+
+M	src/requests/__init__.py
+@@b2a1d33f571518ca9a6148e7da787cc5827f897a|2026-03-02
+
+M	src/requests/__init__.py
+@@e331a288f369973f5de0ec8901c94cae4fa87286|2026-03-24
+
+M	src/requests/adapters.py
+M	src/requests/utils.py
+@@66d21cb07bd6255b1280291c4fafb71803cdb3b7|2026-03-25
+
+M	src/requests/utils.py
+@@bc04dfd6dad4cb02cd92f5daa81eb562d280a761|2026-03-25
+
+M	src/requests/__version__.py
+@@389eea58dfb2f2ee096421a812e3af29c0298951|2026-03-30
+
+M	tests/test_utils.py
+@@bc7dd0fc4d56e808bcdd85ac2d797b3107c89259|2026-03-30
+
+M	src/requests/_internal_utils.py
+M	tests/test_requests.py
+@@f0198e6dfc431a2293dc16e1b1e8fcddc910a7f3|2026-03-30
+
+M	src/requests/utils.py
+M	tests/test_utils.py
+@@111d2b77790bf49943c0dfa09b365371c24aec7e|2026-03-30
+
+M	src/requests/__version__.py
+@@ef439eb779c1eba7cbdeeeb302b11e1e061b4b7d|2026-04-05
+
+M	src/requests/sessions.py
+M	tests/test_requests.py
+@@185f587a78e2d2df31ae8af8c95d97a012213df7|2026-04-11
+
+M	docs/conf.py
+@@a044b020dea43230585126901684a0f30ec635a8|2026-04-15
+
+M	src/requests/auth.py
+@@d2f6bdecc835475c3cfbb83565ea879d7b2712ca|2026-04-15
+
+M	src/requests/models.py
+@@5f3ff9b9e4d3d44960467e7877e06e9efa22f20b|2026-04-19
+
+M	tests/test_requests.py
+@@b294b08fe3b08df9f646f64d1250f96193dab066|2026-04-20
+
+M	src/requests/__init__.py
+@@27e0981962d355b9532256f4dcb3d42f64b04d9c|2026-04-30
+
+M	src/requests/adapters.py
+M	tests/test_requests.py
+@@8f6cda9969f4a98c45ea2922f6bcbefc02256202|2026-04-30
+
+M	tests/test_structures.py
+@@561e4b6889f53584c39a67f8794c53a414f68481|2026-05-03
+
+M	src/requests/__init__.py
+M	src/requests/_internal_utils.py
+A	src/requests/_types.py
+M	src/requests/adapters.py
+M	src/requests/api.py
+M	src/requests/auth.py
+M	src/requests/compat.py
+M	src/requests/cookies.py
+M	src/requests/exceptions.py
+M	src/requests/help.py
+M	src/requests/hooks.py
+M	src/requests/models.py
+M	src/requests/sessions.py
+M	src/requests/status_codes.py
+M	src/requests/structures.py
+M	src/requests/utils.py
+M	tests/test_requests.py
+@@f7822f7c4185b45527f171095c4edf8777efe51b|2026-05-03
+
+M	src/requests/__version__.py
+@@fd628095d7b9ddbf3e987d8a4bf0e6062768916f|2026-05-10
+
+M	src/requests/adapters.py
+M	tests/test_adapters.py
+@@25340ebad09a38e0748aeb26232102022a03ec94|2026-05-10
+
+M	tests/conftest.py
+@@b684dcb9bbf3aa557d1238e72062c4a29737dd1c|2026-05-11
+
+M	src/requests/_types.py
+M	src/requests/sessions.py
+@@3816cfa1abd42dca21b9e837f26c59b246016aaf|2026-05-11
+
+M	src/requests/_types.py
+M	src/requests/utils.py
+@@a4f9a5999bdb9bf2d6e7c8aa973b28cacb17134f|2026-05-11
+
+M	src/requests/utils.py
+M	tests/test_utils.py
+@@86b378d3f60f828daa13ca50aa82e287ff7b66b4|2026-05-11
+
+M	src/requests/sessions.py
+@@0b401c76b6e80a4eecf3c690085b2553f6e261ca|2026-05-11
+
+M	src/requests/__version__.py
+@@6404f345e562d962abe6700a1c357ec1e7e18232|2026-05-12
+
+M	src/requests/models.py
+M	tests/test_requests.py
+@@2144213c307691710c9d665700860fc4993c3035|2026-05-13
+
+M	src/requests/models.py
+@@5691f596134c2feb121e595c77a0178921fcce61|2026-05-13
+
+M	src/requests/_types.py
+@@e511bc72777a94c45d004e010c597925092e1efe|2026-05-13
+
+M	src/requests/_types.py
+M	src/requests/models.py
+M	src/requests/sessions.py
+@@b7b549b54571d03950b16afd2d01bc6ff0348224|2026-05-13
+
+M	src/requests/__version__.py
+@@84d10f0be83e8f6aeca8a05230c52216431c4d0b|2026-05-14
+
+M	src/requests/_types.py
+M	src/requests/models.py
+@@6e83187b8feb273ed4c6cdab5efd8d54901dfab3|2026-05-14
+
+M	src/requests/__version__.py
+@@cd90742ed94d901759e26766197d0ce7c7bd9c8e|2026-05-18
+
+M	src/requests/sessions.py

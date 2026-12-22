@@ -1,0 +1,1166 @@
+@@777b2a1c7e2e2cf3c38f1e65556e5f98015d44ee|2025-12-03
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@875da8fb6ecd7903a3f6da78996461a03075e331|2025-12-03
+
+M	src/test/java/org/apache/commons/lang3/StringUtilsSubstringTest.java
+@@c07547407b6fb2638f1047dc58975f010f3ce06e|2025-12-03
+
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+M	src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java
+M	src/main/java/org/apache/commons/lang3/text/StrTokenizer.java
+@@e1852e78d58631a782c6f1ac42247689e9679062|2025-12-04
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+@@43f9e938e36dfc7823565740cd497f72c41e712b|2025-12-06
+
+M	src/test/java/org/apache/commons/lang3/HashSetvBitSetTest.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsIsMixedCaseTest.java
+@@ecdd2d3c91f111a6c531a4c5211b4b38362f3c68|2025-12-06
+
+A	src/test/java/org/apache/commons/lang3/StringUtilsGetDigitsBenchmark.java
+@@f4464c2ce9a132fba5f9b137747701e6ab9b0c3e|2025-12-07
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@a92cf2da2c5c5a831a99bc6eef550f6404b2d085|2025-12-06
+
+M	src/test/java/org/apache/commons/lang3/StringUtilsTest.java
+@@80bf25d97f3dfa58a9af3cf6534b083217de7c46|2025-12-07
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@bf4a01c81e8936822ee5251dd348f71afe4ee50b|2025-12-09
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+@@58bf1c2faf500c8dc59fd1cc224f44ffb5349bc9|2025-12-09
+
+M	src/test/java/org/apache/commons/lang3/text/StrBuilderTest.java
+@@745a70091f6bc659da2d7f71374859125538b34c|2025-12-13
+
+M	src/main/java/org/apache/commons/lang3/CharSet.java
+M	src/main/java/org/apache/commons/lang3/ObjectUtils.java
+M	src/main/java/org/apache/commons/lang3/SerializationUtils.java
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableDouble.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableFloat.java
+M	src/main/java/org/apache/commons/lang3/reflect/ConstructorUtils.java
+M	src/main/java/org/apache/commons/lang3/util/FluentBitSet.java
+@@97e572cb7e104b09573bba1881a764d9bac81bc8|2025-12-14
+
+M	src/main/java/org/apache/commons/lang3/CharRange.java
+M	src/test/java/org/apache/commons/lang3/CharRangeTest.java
+@@4a021ec2ffb7bbf5f1e2b73557f20c22a60a337a|2025-12-14
+
+M	src/test/java/org/apache/commons/lang3/CharRangeTest.java
+@@a64817368d6bf980f08488124eef9a8585a05168|2025-12-14
+
+M	src/main/java/org/apache/commons/lang3/math/Fraction.java
+@@51313b29d6ac172bbcd2a33405cd48aa2768ec5c|2025-12-14
+
+M	src/main/java/org/apache/commons/lang3/CharRange.java
+@@03aa5a0882a10cd6983fdd35065b476289d5e7d9|2025-12-14
+
+M	src/main/java/org/apache/commons/lang3/CharRange.java
+@@bd40b4511ca092bac23423bff9fbdc2a12e9dd24|2025-12-14
+
+M	src/main/java/org/apache/commons/lang3/Range.java
+@@4f4aa830bc5e2d51722235a9449fac7ef4f425f1|2025-12-15
+
+M	src/main/java/org/apache/commons/lang3/SerializationUtils.java
+@@d8d3872872088db6e748e91ea7e353b5aa5cca06|2025-12-16
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@1196f03e4f0b5de78416771259cb8ab60fb20e0f|2025-12-16
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@3bd1625859000571b99b4193df1360ab18a33910|2025-12-16
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@3014a0f2c9b4f34625995bbbf16aca1ff445b8cf|2025-12-16
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+M	src/test/java/org/apache/commons/lang3/ObjectUtilsTest.java
+@@4161d6019a1f68d0a3dc819702d90ad4044e4c05|2025-12-17
+
+M	src/main/java/org/apache/commons/lang3/CharSetUtils.java
+@@0917cde2275fc557a5c912c75ffeec2c50f7c1d2|2025-12-17
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@9828dc73d4f2dbdd03a7a36f5264e5b265673e52|2025-12-17
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@36e740cebeb947aae7721accaff0b1aaba846926|2025-12-17
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@938587a77f39e03121ba6ca76c613055fd7bf21b|2025-12-18
+
+M	src/main/java/org/apache/commons/lang3/CharSequenceUtils.java
+@@b8d382039a850dff10a90c9abfbbf62228fd8fd1|2025-12-18
+
+M	src/main/java/org/apache/commons/lang3/CharSet.java
+M	src/test/java/org/apache/commons/lang3/CharSetTest.java
+@@ecdd2892d7dd1e286f1c41a434247064a8de37bb|2025-12-18
+
+R097	src/test/java/org/apache/commons/lang3/HashSetvBitSetTest.java	src/test/java/org/apache/commons/lang3/HashSetvBitSetBenchmark.java
+@@de6417d43d061fd5ef17fb12d8bb7d07ac47a9ac|2025-12-18
+
+M	src/main/java/org/apache/commons/lang3/CharSequenceUtils.java
+A	src/test/java/org/apache/commons/lang3/CharSequenceUtilsBenchmark.java
+@@47a48f7ce900b31da198e69b034857e4bacf395f|2025-12-18
+
+M	src/main/java/org/apache/commons/lang3/CharSequenceUtils.java
+@@53dc633eb330bea4335b015a273346553446bb8a|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@7e3571e7e2c6d96f8c491b75b876162687d800c9|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/JavaVersion.java
+M	src/main/java/org/apache/commons/lang3/SystemUtils.java
+M	src/test/java/org/apache/commons/lang3/SystemUtilsTest.java
+@@8d36f424d02a687d915ec591e40978d36d61d6b4|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/JavaVersion.java
+@@07bcc200abc6bc0f20ac99bc9537b6c72e922e64|2025-12-19
+
+M	src/test/java/org/apache/commons/lang3/time/Java15BugFastDateParserTest.java
+@@f2c35205efb15a4cf73ce65dc57fcea2acbe948a|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/SystemUtils.java
+@@472cb8294ee5ec20f4022cd85692e4f02ca9d581|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/JavaVersion.java
+@@3d576e2e0efed2e3639a70c247edb7a89ffb5645|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/SystemUtils.java
+@@2aad1143acb69c6320c949ad0386119e43c1bf23|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/SystemUtils.java
+@@fd154dec975049e4dd22126194518245f4935692|2025-12-19
+
+M	src/test/java/org/apache/commons/lang3/JavaVersionTest.java
+@@1c05980f3d73efa1829b00f54b87eae520e65097|2025-12-19
+
+M	src/main/java/org/apache/commons/lang3/SystemUtils.java
+A	src/test/java/org/apache/commons/lang3/LocaleProblems.java
+M	src/test/java/org/apache/commons/lang3/time/FastDateParserTest.java
+M	src/test/java/org/apache/commons/lang3/time/Java15BugFastDateParserTest.java
+@@0a8ac74c8f008c8164d7db3c7a05f4106dfe3789|2025-12-19
+
+R099	src/test/java/org/apache/commons/lang3/time/Java15BugFastDateParserTest.java	src/test/java/org/apache/commons/lang3/time/FastDateParserJava15BugTest.java
+@@129ea4149bc933f8ac7ab798f257cbf57c99e73b|2025-12-20
+
+M	src/test/java/org/apache/commons/lang3/ClassUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/FunctionsTest.java
+M	src/test/java/org/apache/commons/lang3/compare/ComparableUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/exception/ExceptionUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/function/FailableTest.java
+@@99859f358cbf3dc56667afef747fe5da77b89fd3|2025-12-22
+
+M	src/main/java/org/apache/commons/lang3/Range.java
+@@9b2f986f31c1c4b2842881e7caeea4e11264754a|2025-12-21
+
+M	src/main/java/org/apache/commons/lang3/DoubleRange.java
+M	src/main/java/org/apache/commons/lang3/IntegerRange.java
+M	src/main/java/org/apache/commons/lang3/LongRange.java
+M	src/main/java/org/apache/commons/lang3/ObjectUtils.java
+M	src/test/java/org/apache/commons/lang3/CharRangeTest.java
+@@ed9d43dbb02486527c793b5e29c2f76077c91145|2025-12-22
+
+M	src/main/java/org/apache/commons/lang3/RandomUtils.java
+@@37bfc6e7f46abeea1c7c56be0ebb199e9cb6d2e7|2025-12-22
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+M	src/main/java/org/apache/commons/lang3/RandomUtils.java
+@@5b7bab87b3d837ebc7cb101954735dfc65492ada|2025-12-22
+
+M	src/main/java/org/apache/commons/lang3/RandomUtils.java
+@@1c1d6e90d006c3cccec3acd10d0cef59e650ca6a|2025-12-24
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@371f8c7a7767325658de405bd20d7697dc42e457|2025-12-24
+
+M	src/test/java/org/apache/commons/lang3/CharSetUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/function/MethodFixtures.java
+@@6a4979ba028a257401b9fdfcc23f42d9419fff6f|2025-12-25
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+A	src/test/java/org/apache/commons/lang3/StringUtilsJoinBenchmark.java
+@@6d1313999468c1864bf5833912549abe4c6c6be2|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/CharSequenceUtils.java
+@@3d1512188634b26f108104e68e5fb1d828599ae6|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/CharSequenceUtils.java
+@@6eef4940288990a81ca9bb367c36c9fc96707008|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+@@137e34041626ea1f19ec1bfec379eb6ca4257f55|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+@@3efb7c31e119c858f481aee8c7fdfdc75e80fff0|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+@@8e2297bee5f7904b17552890292a81392139dba2|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/concurrent/ConcurrentUtils.java
+@@2fd51f6092bd88feba934bb8949241983d319a44|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/mutable/MutableBoolean.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableByte.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableDouble.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableFloat.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableInt.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableLong.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableObject.java
+M	src/main/java/org/apache/commons/lang3/mutable/MutableShort.java
+@@ec66903b6519dfc776147988932712172568a5e0|2025-12-26
+
+M	src/main/java/org/apache/commons/lang3/time/DateUtils.java
+@@8b91981bf647312d2b0af0cc5d00d42f5d843868|2025-12-27
+
+M	src/main/java/org/apache/commons/lang3/CharSequenceUtils.java
+@@9bcd8ed37017818f64fa4f2a6fe65540435da44e|2025-12-29
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@bcad40a502cd45b49a5e025938b9711d95c7bde7|2025-12-31
+
+M	src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@4af794ebf4924c68f22acd5366119320fa989e8b|2025-12-31
+
+M	src/test/java/org/apache/commons/lang3/StringUtilsJoinBenchmark.java
+M	src/test/java/org/apache/commons/lang3/function/MethodFixtures.java
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@71d4f3d17f029c16e0783f39d1fbf1ad88bedacf|2025-12-31
+
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@8f8cc04e65506fbe79bbc5efa6f7d44d65f0dbf1|2025-12-31
+
+M	src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@74e7fd172624111016e30bfa0258c68960afb9a0|2025-12-31
+
+M	src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java
+@@458b0a66ed80c44ce23fed2ef013264ec6950c01|2025-12-31
+
+M	src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java
+@@c0d63d3e3c5c74b46eaa4a03fbb33c4d2acb5c81|2025-12-31
+
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@90762e08cfb35f236adbe4cda28af19e54872890|2025-12-31
+
+M	src/main/java/org/apache/commons/lang3/AnnotationUtils.java
+M	src/main/java/org/apache/commons/lang3/ArraySorter.java
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+M	src/main/java/org/apache/commons/lang3/BooleanUtils.java
+M	src/main/java/org/apache/commons/lang3/CharRange.java
+M	src/main/java/org/apache/commons/lang3/CharSet.java
+M	src/main/java/org/apache/commons/lang3/CharSetUtils.java
+M	src/main/java/org/apache/commons/lang3/CharUtils.java
+M	src/main/java/org/apache/commons/lang3/Functions.java
+M	src/main/java/org/apache/commons/lang3/SerializationException.java
+M	src/main/java/org/apache/commons/lang3/SerializationUtils.java
+M	src/main/java/org/apache/commons/lang3/Streams.java
+M	src/main/java/org/apache/commons/lang3/StringEscapeUtils.java
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/main/java/org/apache/commons/lang3/ThreadUtils.java
+M	src/main/java/org/apache/commons/lang3/Validate.java
+M	src/main/java/org/apache/commons/lang3/arch/package-info.java
+M	src/main/java/org/apache/commons/lang3/builder/DiffResult.java
+M	src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/MultilineRecursiveToStringStyle.java
+M	src/main/java/org/apache/commons/lang3/builder/StandardToStringStyle.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ConcurrentUtils.java
+M	src/main/java/org/apache/commons/lang3/concurrent/EventCountCircuitBreaker.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ThresholdCircuitBreaker.java
+M	src/main/java/org/apache/commons/lang3/event/EventListenerSupport.java
+M	src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java
+M	src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java
+M	src/main/java/org/apache/commons/lang3/text/CompositeFormat.java
+M	src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+M	src/main/java/org/apache/commons/lang3/text/StrLookup.java
+M	src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java
+M	src/main/java/org/apache/commons/lang3/text/StrTokenizer.java
+M	src/main/java/org/apache/commons/lang3/text/WordUtils.java
+M	src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java
+M	src/main/java/org/apache/commons/lang3/text/translate/OctalUnescaper.java
+M	src/main/java/org/apache/commons/lang3/time/CalendarUtils.java
+M	src/main/java/org/apache/commons/lang3/time/DateParser.java
+M	src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java
+M	src/main/java/org/apache/commons/lang3/time/FastTimeZone.java
+M	src/main/java/org/apache/commons/lang3/util/FluentBitSet.java
+@@f6bd637c00444035bf1dcb7a23ebecf502c954b2|2025-12-31
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/main/java/org/apache/commons/lang3/SystemUtils.java
+M	src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java
+M	src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java
+@@6f063db56015211f38a283839a19d42079cf54e3|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/BitField.java
+@@f289fde1967fb8090193d73f756bbd0c0713f1e6|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/text/StrTokenizer.java
+@@959aaf58b316e541994aad1ef52d9aab4c8587e7|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/CharRange.java
+@@98567a90ea003a5e0fa68837b88ecbd00a7308b5|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/CharSet.java
+@@2c08a03355574bc286f6939bd4ba7684664d98b8|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/ObjectUtils.java
+@@6c457ac21ac38476679829ea55c46879ad294e8a|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/time/DatePrinter.java
+@@552fcd1f3f638138ce873da01a8f345929fcdd26|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/time/FastDateFormat.java
+@@e4675ec1c0366f34b61bf7156bef60c5678513eb|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/time/FastDateParser.java
+@@044bf3b5bb663128ea89183cae9d49b51c6c5cda|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java
+@@48d6e758f79255da5a1e307a2bbcfa60726ad8a0|2026-01-04
+
+M	src/main/java/org/apache/commons/lang3/AnnotationUtils.java
+M	src/main/java/org/apache/commons/lang3/BooleanUtils.java
+M	src/main/java/org/apache/commons/lang3/CachedRandomBits.java
+M	src/main/java/org/apache/commons/lang3/CharRange.java
+M	src/main/java/org/apache/commons/lang3/ObjectUtils.java
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java
+M	src/main/java/org/apache/commons/lang3/concurrent/AbstractCircuitBreaker.java
+M	src/main/java/org/apache/commons/lang3/concurrent/BackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/CallableBackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/CircuitBreakingException.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ConcurrentException.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ConcurrentRuntimeException.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ConcurrentUtils.java
+M	src/main/java/org/apache/commons/lang3/concurrent/EventCountCircuitBreaker.java
+M	src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ThresholdCircuitBreaker.java
+M	src/main/java/org/apache/commons/lang3/event/EventListenerSupport.java
+M	src/main/java/org/apache/commons/lang3/exception/ContextedException.java
+M	src/main/java/org/apache/commons/lang3/exception/ContextedRuntimeException.java
+M	src/main/java/org/apache/commons/lang3/function/Failable.java
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/main/java/org/apache/commons/lang3/text/CompositeFormat.java
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+M	src/main/java/org/apache/commons/lang3/text/StrLookup.java
+M	src/main/java/org/apache/commons/lang3/text/StrMatcher.java
+M	src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java
+M	src/main/java/org/apache/commons/lang3/text/StrTokenizer.java
+M	src/main/java/org/apache/commons/lang3/text/translate/NumericEntityEscaper.java
+M	src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java
+M	src/main/java/org/apache/commons/lang3/time/CalendarUtils.java
+M	src/main/java/org/apache/commons/lang3/time/DateUtils.java
+M	src/main/java/org/apache/commons/lang3/time/FastDateFormat.java
+M	src/main/java/org/apache/commons/lang3/time/FastDateParser.java
+M	src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java
+M	src/main/java/org/apache/commons/lang3/tuple/ImmutableTriple.java
+M	src/main/java/org/apache/commons/lang3/tuple/MutableTriple.java
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/builder/JsonToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/RecursiveToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/AtomicInitializerSupplierTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/BackgroundInitializerTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/BasicThreadFactoryTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/CallableBackgroundInitializerTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/ConcurrentUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/ConstantInitializerTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/EventCountCircuitBreakerTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializerTest.java
+M	src/test/java/org/apache/commons/lang3/text/ExtendedMessageFormatTest.java
+@@623235ebca46bea1a6e8cc02b7d7084c1698ab80|2026-01-06
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@037880852770c3124f8d61c2dbf2b31f34a75508|2026-01-09
+
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@d9de2fd5b8c65506b1ab14df631cc26ffcd647dc|2026-01-11
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@2909b27c7a556279dfcdea5fed04f0a860b71a44|2026-01-11
+
+M	src/main/java/org/apache/commons/lang3/CharUtils.java
+@@fee3e32155d684487798004a0b6d0826e2a5b451|2026-01-11
+
+M	src/main/java/org/apache/commons/lang3/RegExUtils.java
+@@8089a0c2d3207ed26531f877352336baf1c6c5bb|2026-01-11
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@212d5a746958841ed1c7aaddd1f80fda4d5817a7|2026-01-14
+
+M	src/test/java/org/apache/commons/lang3/ArrayFillTest.java
+@@d0b2c0a0d7e3e96021158b1a1b490e845ec48f14|2026-01-14
+
+M	src/test/java/org/apache/commons/lang3/ArrayFillTest.java
+@@1fa4dae1e67c86dcaeb24364143ae8b2ceccc65f|2026-01-15
+
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@8a10229b89975fcf81c231b0c8313062e43a6d68|2026-01-16
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@2f07d02fca0a66144b7106298fd9eb207783fecc|2026-01-17
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsAbbreviateTest.java
+@@67f50236bf337e20c6daa987d4d42c4fedb482ce|2026-01-16
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsAbbreviateTest.java
+@@4a5ef8ed29f0c135627f43b58c7ab7b6defe37b7|2026-01-17
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsAbbreviateTest.java
+@@e67a2947b7e387941f109d863d0e7e420adc6976|2026-01-17
+
+M	src/test/java/org/apache/commons/lang3/time/FastDateParserTest.java
+@@55611938b170e8b58d31212a888fbdd7c17b2e9f|2026-01-18
+
+M	src/main/java/org/apache/commons/lang3/time/FastDateParser.java
+@@3c1827f39a6c1b652d95b1fe4231b6ffd984963a|2026-01-18
+
+M	src/test/java/org/apache/commons/lang3/time/FastDateParser_TimeZoneStrategyTest.java
+@@47aea5993d289b82c7febdbf9b05ffaad31b6ec9|2026-01-18
+
+M	src/main/java/org/apache/commons/lang3/time/FastDateParser.java
+M	src/main/java/org/apache/commons/lang3/time/TimeZones.java
+M	src/test/java/org/apache/commons/lang3/time/FastDateParser_TimeZoneStrategyTest.java
+M	src/test/java/org/apache/commons/lang3/time/FastDatePrinterTimeZonesTest.java
+@@efe894332c981836e8953b6f2ffc7e2891e8b155|2026-01-18
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+@@1db59d54a7863943014c3d6ed12f17e88f5d05a3|2026-01-18
+
+M	src/main/java/org/apache/commons/lang3/time/FastDateParser.java
+@@e06552624ce137eeb0e1755c92def8de46fc95ab|2026-01-19
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@5d46a39e450f5dd69027329c9bc0542c113a04be|2026-01-19
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+M	src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java
+@@d68bf970beb14fa569e7e629c625ba48c01c2ddc|2026-01-19
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@f2bdb0cb74a08b15439abf18df6ac2b52549394a|2026-01-19
+
+M	src/main/java/org/apache/commons/lang3/BitField.java
+A	src/test/java/org/apache/commons/lang3/BitFieldLongTest.java
+M	src/test/java/org/apache/commons/lang3/BitFieldTest.java
+@@1436c59419fb80257e064d554e678d88698532ae|2026-01-21
+
+D	src/test/java/org/apache/commons/lang3/function/Objects.java
+D	src/test/java/org/apache/commons/lang3/function/ObjectsTest.java
+@@505acb8d15c599b0da1500daa772fb2932df30a2|2026-01-21
+
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@d65e8a6709e55a3d73b384bdfa0553b5082dd16f|2026-01-21
+
+M	src/test/java/org/apache/commons/lang3/ArchUtilsTest.java
+@@04bd273f87a1287074d8d2b21593b3d58914e3e6|2026-01-21
+
+M	src/test/java/org/apache/commons/lang3/StringUtilsGetDigitsBenchmark.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsJoinBenchmark.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderCustomImplementationTest.java
+@@b8286523defe897679c18a3e85be227e9ec2956a|2026-01-22
+
+M	src/main/java/org/apache/commons/lang3/time/TimeZones.java
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@7b8f3b9f199ca424e20ca56d98e742bdfc838748|2026-01-22
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@5db0618c7fec8f1faffe58bdeff289796bd27a9a|2026-01-22
+
+A	src/test/java/org/apache/commons/lang3/arch/ProcessorTest.java
+@@c4ea2b0113b28b9d861acefc296f277e2eddaf9f|2026-01-22
+
+M	src/test/java/org/apache/commons/lang3/arch/ProcessorTest.java
+@@2c68a657e19b8412fa1fe090b72d4910896fecc4|2026-01-22
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+M	src/test/java/org/apache/commons/lang3/ClassUtilsTest.java
+@@a4cf528306f96784ed9c8e4cacb59e128fea92b3|2026-01-22
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@becbcffffe673ad062b2b389a2a31dce7565841e|2026-01-22
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@b076e478e2b2fff603d75b1628430a47dfb88f53|2026-01-24
+
+M	src/main/java/org/apache/commons/lang3/DoubleRange.java
+@@6f2a1062a9f81ece8b039400b34ad1482a35167a|2026-01-24
+
+M	src/main/java/org/apache/commons/lang3/DoubleRange.java
+M	src/main/java/org/apache/commons/lang3/IntegerRange.java
+M	src/main/java/org/apache/commons/lang3/LongRange.java
+M	src/main/java/org/apache/commons/lang3/NumberRange.java
+@@4bb9e2640d008a9cdf5db340ade4dc94b9f41497|2026-01-24
+
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@351510bf02ee0e8d5583aa68f840a869af816bdf|2026-01-24
+
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+@@93be4f0a656220d58a6e16cae2ab2b66b5ea66bf|2026-01-24
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+M	src/main/java/org/apache/commons/lang3/ObjectUtils.java
+@@934e6d85e62af738be6adcdb6abdd0f243445633|2026-01-24
+
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@b98942fba3b2b4ba90c43bfa4effb48a170fe1a6|2026-01-24
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+A	src/test/java/org/apache/commons/lang3/ArrayUtilsGetDimensions.java
+@@91b536e4f502f940c6c64399737a1f129c2e0374|2026-01-24
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@c9a185d6ef08beb5cc5c35aa9369a9a46f3199a2|2026-01-25
+
+M	src/test/java/org/apache/commons/lang3/builder/RecursiveToStringStyleTest.java
+@@3f803b8bf78602c9464b2d01023634e32df1c388|2026-01-25
+
+M	src/main/java/org/apache/commons/lang3/builder/RecursiveToStringStyle.java
+@@1418a770ba436d15693c3bb29a67e501c2008274|2026-01-25
+
+M	src/main/java/org/apache/commons/lang3/builder/RecursiveToStringStyle.java
+M	src/test/java/org/apache/commons/lang3/builder/RecursiveToStringStyleTest.java
+@@eefe5c88bc54a164380652f8c48c375c0ed2fa31|2026-01-25
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+A	src/test/java/org/apache/commons/lang3/ArrayUtilsConcatTest.java
+@@c5b1a87621fe341f343e7bc93249b4fd49a09ff4|2026-01-25
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@87538ebd4de1d3f81aa8cec8af0ace1da1b23f60|2026-01-26
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@26ead6134ad55bf1350e41f05f4d0cbe6d0be4be|2026-01-26
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@cebde0312d37eb5b9f8efb1974ef322bdb25142c|2026-01-26
+
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+@@3617bc18f162f7e02103ff7f94bec1facec65bdd|2026-01-26
+
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+@@9bca5d09c6d16a5524a3cd1d38305687ad7fdca4|2026-01-26
+
+M	src/test/java/org/apache/commons/lang3/builder/HashCodeBuilderTest.java
+@@52c06bea2f2b6c277c517dc9f5bb0d62d17e073c|2026-01-28
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+M	src/test/java/org/apache/commons/lang3/ArrayUtilsTest.java
+@@24e0b283d1f5887457c30e239f0f1ddb79d9f7bd|2026-01-27
+
+M	src/test/java/org/apache/commons/lang3/builder/HashCodeBuilderTest.java
+@@c477140acaa10ad56c203dfc8209f657091f3a3d|2026-01-27
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@7bcb03a49923bc12f7e3f2c04912d0925f178978|2026-01-27
+
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+@@4052e9862bf540f0b294bcf58aad5b5e85eae4ad|2026-01-28
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+A	src/test/java/org/apache/commons/lang3/ClassUtilsShortClassNameTest.java
+@@d40798da5984e49b56efff6b86700edadd1136bf|2026-01-28
+
+M	src/test/java/org/apache/commons/lang3/ClassUtilsShortClassNameTest.java
+@@e1ffb6ea0b9e21ea71c4540b0fca4db8e4c1dd93|2026-01-28
+
+M	src/main/java/org/apache/commons/lang3/ThreadUtils.java
+M	src/test/java/org/apache/commons/lang3/ThreadUtilsTest.java
+@@4eb7bdfb8b6f54219342fbaf8a36f6af94e3e481|2026-02-01
+
+M	src/main/java/org/apache/commons/lang3/Conversion.java
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java
+M	src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java
+@@fa392404994e3e505317f2babf78560363da2330|2026-02-07
+
+M	src/main/java/org/apache/commons/lang3/concurrent/UncheckedFutureImpl.java
+M	src/test/java/org/apache/commons/lang3/concurrent/UncheckedFutureTest.java
+@@21b1c297d4da30b4b973d92077244959387dafc7|2026-02-07
+
+M	src/test/java/org/apache/commons/lang3/concurrent/UncheckedFutureTest.java
+@@4a6a98432f57e6286ba48777268a26b68dfd9547|2026-02-12
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsAbbreviateTest.java
+@@da6d3371c053be80e6d57c969105fcca9999b0af|2026-02-13
+
+M	src/test/java/org/apache/commons/lang3/time/DurationFormatUtilsTest.java
+@@1875db4f71db52f5a741368cc6a6a6a89883427b|2026-02-13
+
+M	src/test/java/org/apache/commons/lang3/time/DurationFormatUtilsTest.java
+@@ef871ec905b71b0e01371fd16f0007a967c6c98d|2026-02-13
+
+M	src/test/java/org/apache/commons/lang3/RangeTest.java
+@@595705d9a97cec393c2161e3f6ca21c1358bfeb8|2026-02-13
+
+M	src/test/java/org/apache/commons/lang3/RangeTest.java
+@@7ebab00f402277ef061410a7a51deb9c3e5aa93b|2026-02-21
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@2eca27e38219fadb4b685024d6065680e1f71000|2026-02-21
+
+M	src/main/java/org/apache/commons/lang3/CharSet.java
+@@7489d6e21334673dc56399de7decaaa00f11ebcf|2026-02-21
+
+M	src/main/java/org/apache/commons/lang3/CharSet.java
+M	src/test/java/org/apache/commons/lang3/CharSetTest.java
+@@32b2d92ca330dca1d3ac3951bc870a21bceb2334|2026-02-21
+
+M	src/main/java/org/apache/commons/lang3/CharSet.java
+@@41ff88094519308750fdcca6b1f7525550bde55f|2026-02-21
+
+M	src/main/java/org/apache/commons/lang3/CharRange.java
+M	src/main/java/org/apache/commons/lang3/Range.java
+@@c62d9f73c6ea5dcbc716f34e798ae88f91889ca6|2026-02-22
+
+M	src/test/java/org/apache/commons/lang3/arch/ProcessorTest.java
+M	src/test/java/org/apache/commons/lang3/reflect/Lang1703Test.java
+M	src/test/java/org/apache/commons/lang3/reflect/Lang1792Test.java
+M	src/test/java/org/apache/commons/lang3/reflect/TypeUtilsTest.java
+@@a6fd5ccd77b145ca45fdb9b7637cfdfa3fa0b7a6|2026-02-22
+
+M	src/test/java/org/apache/commons/lang3/reflect/ConstructorUtilsTest.java
+@@d4d25fd8165ef0e701e95ae032449d0b2962c3d6|2026-02-22
+
+M	src/test/java/org/apache/commons/lang3/time/DateUtilsFragmentTest.java
+@@f00b0b23f653e6641a284eae302c31337944806c|2026-02-22
+
+M	src/test/java/org/apache/commons/lang3/time/DateUtilsTest.java
+@@b56c6882fb2d1bb3eb21adea3ae95c3856ea4b5c|2026-02-22
+
+M	src/test/java/org/apache/commons/lang3/time/DateUtilsTest.java
+@@a9a0dd8a72c51b14f0e5ea4bddfbf228685ff977|2026-02-23
+
+M	src/main/java/org/apache/commons/lang3/time/DateUtils.java
+M	src/test/java/org/apache/commons/lang3/time/DateUtilsTest.java
+@@31844842416cf04d8fe3a0c4bf266778faec6842|2026-02-22
+
+M	src/main/java/org/apache/commons/lang3/time/DateUtils.java
+@@aa47951bd0223d674d2b85d06ccc6f7f1749a682|2026-03-04
+
+M	src/main/java/org/apache/commons/lang3/time/StopWatch.java
+M	src/test/java/org/apache/commons/lang3/time/StopWatchTest.java
+@@677e57f56bfae93af520637d47a615013c930266|2026-03-04
+
+M	src/main/java/org/apache/commons/lang3/time/StopWatch.java
+M	src/test/java/org/apache/commons/lang3/time/StopWatchTest.java
+@@ede2d7ea65fa115e0a2c943b5ab4e2114a3a71be|2026-03-04
+
+M	src/main/java/org/apache/commons/lang3/time/StopWatch.java
+@@ca21966b93b6cc43ce2ec3a37018921d66251ac2|2026-03-04
+
+M	src/main/java/org/apache/commons/lang3/time/StopWatch.java
+@@c28cc55f0db71abcd82b6a8606dfa29d6ed73f92|2026-03-06
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@a8bc9f3dcf4939075ff9bc13c0dc263e61d8d98e|2026-03-06
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@25918c08edf64b02eef7dd3734b91d770c8344aa|2026-03-07
+
+M	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderTest.java
+@@487ba4d9a60e678be874ceb9274384268bb32a13|2026-03-11
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@bd247e45f3edf3d9670398aae63588f2057107ca|2026-03-17
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+@@42869864586c8f420dcb0e54b449af39ca62f161|2026-03-20
+
+M	src/main/java/org/apache/commons/lang3/ArrayUtils.java
+@@e9d7d3508bd825fdce00d673f06968a75bb50b23|2026-03-20
+
+M	src/main/java/org/apache/commons/lang3/Validate.java
+@@422ab637736e06076c04a768ce03ecc2e5344937|2026-03-22
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+M	src/main/java/org/apache/commons/lang3/arch/Processor.java
+M	src/main/java/org/apache/commons/lang3/concurrent/AbstractCircuitBreaker.java
+M	src/main/java/org/apache/commons/lang3/time/DateUtils.java
+M	src/main/java/org/apache/commons/lang3/time/StopWatch.java
+@@088be66cc47df65f628ad044a2685e9046e37b7a|2026-03-24
+
+M	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderTest.java
+@@1d25499cbce483544092bd69521ab62fcfdf775f|2026-03-28
+
+M	src/main/java/org/apache/commons/lang3/ObjectUtils.java
+@@348a6d9b4d6c916a5b5d712e4a4daf48508100cc|2026-04-03
+
+M	src/main/java/org/apache/commons/lang3/RandomUtils.java
+@@2c3fb23f331c9b5c68bff45ef0cbee19c1a0db30|2026-04-05
+
+M	src/test/java/org/apache/commons/lang3/CharsetsTest.java
+M	src/test/java/org/apache/commons/lang3/ClassLoaderUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/ClassUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/EnumUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsValueOfTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderIncludeTest.java
+M	src/test/java/org/apache/commons/lang3/function/BooleanConsumerTest.java
+M	src/test/java/org/apache/commons/lang3/function/ByteConsumerTest.java
+@@1da69ddc391bbafe8bb05aaf7e05ef2f46af804f|2026-04-07
+
+M	src/main/java/org/apache/commons/lang3/CharSequenceUtils.java
+M	src/main/java/org/apache/commons/lang3/LocaleUtils.java
+M	src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java
+@@045d29e161cddaaa602db05dff23df6f20d2bd2c|2026-04-10
+
+M	src/main/java/org/apache/commons/lang3/SystemUtils.java
+@@23a730b8ed392ba424cc275df793dcae88f4cebe|2026-04-15
+
+M	src/main/java/org/apache/commons/lang3/concurrent/BackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/TimedSemaphore.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsAbbreviateTest.java
+M	src/test/java/org/apache/commons/lang3/text/StrSubstitutorTest.java
+@@bb675e1127adb7f7c8d8687667bc11779d8e75eb|2026-04-15
+
+M	src/main/java/org/apache/commons/lang3/ArchUtils.java
+M	src/test/java/org/apache/commons/lang3/ArchUtilsTest.java
+@@127050d2b54bd6224bc53573228e8774dc7be28b|2026-04-16
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@18d3020de7e62b04212cae5f81bd70a10ffa37f2|2026-04-24
+
+M	src/main/java/org/apache/commons/lang3/concurrent/BasicThreadFactory.java
+@@f9861c09eb3d2af3e79e2fa0c523e5e616b94af5|2026-04-24
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+M	src/main/java/org/apache/commons/lang3/JavaVersion.java
+M	src/main/java/org/apache/commons/lang3/concurrent/AbstractCircuitBreaker.java
+M	src/main/java/org/apache/commons/lang3/concurrent/BackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/CallableBackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ConcurrentUtils.java
+M	src/main/java/org/apache/commons/lang3/concurrent/ConstantInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java
+M	src/main/java/org/apache/commons/lang3/concurrent/TimedSemaphore.java
+M	src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java
+@@2062efa81db088015280fb837fde8c127f18c9bf|2026-04-25
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@fa59a31596ce37abe09c5f058c6f2e035f7c6677|2026-04-25
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@45db2840b0d7a4ed23b0659343f0a388eb2bb78e|2026-04-26
+
+A	src/test/java/org/apache/commons/lang3/math/NumberUtilsBenchmark.java
+@@e79cea11136d4ee851bafc434efcb834946524f5|2026-04-27
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+@@14231166c8c74521de15d6d7e10eee757d17dfb0|2026-04-27
+
+M	src/test/java/org/apache/commons/lang3/builder/HashCodeBuilderAndEqualsBuilderTest.java
+M	src/test/java/org/apache/commons/lang3/builder/JsonToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/MultiLineToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/NoFieldNamesToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/RecursiveToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ShortPrefixToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/SimpleToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/builder/StandardToStringStyleTest.java
+M	src/test/java/org/apache/commons/lang3/exception/ExceptionUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/math/IEEE754rUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/time/DateUtilsTest.java
+M	src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java
+M	src/test/java/org/apache/commons/lang3/time/FastDateParserTest.java
+M	src/test/java/org/apache/commons/lang3/time/FastDatePrinterTest.java
+@@26b9fd554406004a74564f5811628fd280d5e445|2026-04-27
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+@@0745c26dac9ac76086f10c302d252a71bf4a68c5|2026-04-27
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@3df7f4440e7447bc55e95400ec511323e708c652|2026-04-30
+
+M	src/main/java/org/apache/commons/lang3/LocaleUtils.java
+M	src/test/java/org/apache/commons/lang3/LocaleUtilsTest.java
+@@c07bc828f0e208455b3f44345f69414eddf00b2f|2026-05-05
+
+M	src/main/java/org/apache/commons/lang3/SystemProperties.java
+M	src/test/java/org/apache/commons/lang3/SystemPropertiesTest.java
+@@b32275662b90f17f7ff6ad686a1817b9dba759d1|2026-05-05
+
+M	src/test/java/org/apache/commons/lang3/AppendableJoinerTest.java
+R098	src/test/java/org/apache/commons/lang3/ArrayUtilsGetDimensions.java	src/test/java/org/apache/commons/lang3/ArrayUtilsGetDimensionsTest.java
+M	src/test/java/org/apache/commons/lang3/BitFieldLongTest.java
+M	src/test/java/org/apache/commons/lang3/CachedRandomBitsTest.java
+M	src/test/java/org/apache/commons/lang3/ClassUtilsOssFuzzTest.java
+M	src/test/java/org/apache/commons/lang3/ClassUtilsShortClassNameTest.java
+M	src/test/java/org/apache/commons/lang3/RuntimeEnvironmentTest.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsAbbreviateTest.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsIsMixedCaseTest.java
+M	src/test/java/org/apache/commons/lang3/StringsTest.java
+M	src/test/java/org/apache/commons/lang3/SystemPropertiesTest.java
+M	src/test/java/org/apache/commons/lang3/arch/ProcessorTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ConversionTest.java
+M	src/test/java/org/apache/commons/lang3/builder/IDKeyTest.java
+M	src/test/java/org/apache/commons/lang3/builder/TestClassBuilder.java
+M	src/test/java/org/apache/commons/lang3/concurrent/ConcurrentExceptionTest.java
+M	src/test/java/org/apache/commons/lang3/concurrent/ConcurrentRuntimeExceptionTest.java
+M	src/test/java/org/apache/commons/lang3/function/ByteSupplierTest.java
+M	src/test/java/org/apache/commons/lang3/function/FailableSupplierTest.java
+M	src/test/java/org/apache/commons/lang3/function/FunctionsTest.java
+M	src/test/java/org/apache/commons/lang3/function/PredicatesTest.java
+M	src/test/java/org/apache/commons/lang3/stream/FailableStreamTest.java
+M	src/test/java/org/apache/commons/lang3/stream/LangCollectorsTest.java
+M	src/test/java/org/apache/commons/lang3/time/TimeZonesTest.java
+M	src/test/java/org/apache/commons/lang3/util/IterableStringTokenizerTest.java
+@@166ceb75286894fab753e29fdce3af4d33d1439a|2026-05-05
+
+M	src/main/java/org/apache/commons/lang3/Range.java
+A	src/test/java/org/apache/commons/lang3/RangeReadObjectTest.java
+M	src/test/java/org/apache/commons/lang3/SerializationUtilsTest.java
+@@eb560776a3430a600dacce67239e69420a607501|2026-05-05
+
+M	src/main/java/org/apache/commons/lang3/Range.java
+M	src/main/java/org/apache/commons/lang3/math/Fraction.java
+M	src/test/java/org/apache/commons/lang3/RangeReadObjectTest.java
+M	src/test/java/org/apache/commons/lang3/SerializationUtilsTest.java
+A	src/test/java/org/apache/commons/lang3/math/FractionReadObjectTest.java
+@@5904c573ffacaa5d8836ffc2b346f400c8901ed1|2026-05-05
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@71803c255ec3fd04ffb20c59c011b29ed4146f91|2026-05-06
+
+M	src/test/java/org/apache/commons/lang3/StringUtilsTrimStripTest.java
+@@8a3edd511c3009936dee7c1376bfadf56c049d1c|2026-05-06
+
+R086	src/test/java/org/apache/commons/lang3/StringUtilsTrimStripTest.java	src/test/java/org/apache/commons/lang3/StringUtilsStripTest.java
+A	src/test/java/org/apache/commons/lang3/StringUtilsTrimTest.java
+@@b64542b5537b699f456cc8facf5e6481140dafaa|2026-05-06
+
+M	src/main/java/org/apache/commons/lang3/ThreadUtils.java
+@@19b59ffddbde0db1405c2cf4df8413ccee189be0|2026-05-06
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+A	src/test/java/org/apache/commons/lang3/StringUtilsJoinExceptionTest.java
+@@f0d1c78a52b9fa4b080b3918bf605e090ac68649|2026-05-06
+
+M	src/test/java/org/apache/commons/lang3/ThreadUtilsTest.java
+@@fd8bd1d7def96e19bb2294cfaa59045b9f743a68|2026-05-06
+
+M	src/test/java/org/apache/commons/lang3/ThreadUtilsTest.java
+@@e985ede4832b91adc76fe54a33cd27251404bcd2|2026-05-06
+
+M	src/test/java/org/apache/commons/lang3/StringUtilsStripTest.java
+@@0c7942f416ec7dbf163e72ce0a62a138f11822ad|2026-05-06
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+@@daa17b8629a7a9921ffe42e7c2c0f0051af42571|2026-05-07
+
+M	src/main/java/org/apache/commons/lang3/reflect/MethodUtils.java
+A	src/test/java/org/apache/commons/lang3/reflect/MethodUtilsAnnotationsTest.java
+@@313d877d57abefdbb1ad0c42781bf719b83d5a35|2026-05-07
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+M	src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java
+@@5914a8e80a547301b76bf8ef691053e4dfc901a7|2026-05-07
+
+M	src/main/java/org/apache/commons/lang3/concurrent/TimedSemaphore.java
+M	src/test/java/org/apache/commons/lang3/concurrent/TimedSemaphoreTest.java
+@@864dd6ea887fd394f15e3b55203d6f52f717373b|2026-05-07
+
+M	src/main/java/org/apache/commons/lang3/Validate.java
+A	src/test/java/org/apache/commons/lang3/ValidateDoublesTest.java
+@@eb202b0b905ac3bbea742f1aad426f5a6c7d604d|2026-05-09
+
+M	src/main/java/org/apache/commons/lang3/function/FailableConsumer.java
+A	src/test/java/org/apache/commons/lang3/function/FailableConsumerTest.java
+@@19e2d568a4ee4910ff470eba40ec040673195d7d|2026-05-09
+
+A	src/test/java/org/apache/commons/lang3/function/FailableBiFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableBiPredicateTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableBooleanSupplierTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableByteConsumerTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableByteSupplierTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableCallableTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoubleBinaryOperatorTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoubleConsumerTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoubleFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoublePredicateTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoubleSupplierTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoubleToIntFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoubleToLongFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableDoubleUnaryOperatorTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntBinaryOperatorTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntConsumerTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntPredicateTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntSupplierTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntToDoubleFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntToFloatFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntToLongFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableIntUnaryOperatorTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongBinaryOperatorTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongConsumerTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongPredicateTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongSupplierTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongToDoubleFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongToIntFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableLongUnaryOperatorTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableObjDoubleConsumerTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableObjIntConsumerTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableObjLongConsumerTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailablePredicateTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableRunnableTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableShortSupplierTest.java
+M	src/test/java/org/apache/commons/lang3/function/FailableSupplierTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableToBooleanFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableToDoubleBiFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableToDoubleFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableToIntBiFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableToIntFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableToLongBiFunctionTest.java
+A	src/test/java/org/apache/commons/lang3/function/FailableToLongFunctionTest.java
+@@ef2bca450f25543b8a3086473f603f0fa1684a45|2026-05-10
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@24aed45851dec4e2cb241f8a684379f934622143|2026-05-10
+
+M	src/test/java/org/apache/commons/lang3/math/NumberUtilsTest.java
+@@990e1f62bd3ead86785bdca2312ed6fe8ed7782c|2026-05-10
+
+A	src/main/java/org/apache/commons/lang3/AutoCloseables.java
+A	src/test/java/org/apache/commons/lang3/AutoCloseablesTest.java
+@@984bf391f3454893fdfe035bf73f2dbb247aa4e9|2026-05-10
+
+M	src/main/java/org/apache/commons/lang3/SystemProperties.java
+@@b353b31066b0f0626fcc743039161b2f2be63a1f|2026-05-10
+
+A	src/main/java/org/apache/commons/lang3/builder/AbstractReflection.java
+M	src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java
+M	src/test/java/org/apache/commons/lang3/AbstractLangTest.java
+A	src/test/java/org/apache/commons/lang3/builder/AbstractBuilderTest.java
+A	src/test/java/org/apache/commons/lang3/builder/AbstractReflectionTest.java
+A	src/test/java/org/apache/commons/lang3/builder/CompareToBuilderNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/CompareToBuilderTest.java
+A	src/test/java/org/apache/commons/lang3/builder/DiffBuilderNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/DiffBuilderTest.java
+A	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderNoForceTest.java
+A	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderReflectJreImplementationNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderReflectJreImplementationTest.java
+M	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderTest.java
+A	src/test/java/org/apache/commons/lang3/builder/JsonToStringStyleNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/JsonToStringStyleTest.java
+A	src/test/java/org/apache/commons/lang3/builder/MultilineRecursiveToStringStyleNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/MultilineRecursiveToStringStyleTest.java
+A	src/test/java/org/apache/commons/lang3/builder/RecursiveToStringStyleNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/RecursiveToStringStyleTest.java
+A	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderCustomImplementationNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderCustomImplementationTest.java
+A	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderExcludeNoForceTest.java
+A	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderExcludeNullValuesNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderExcludeNullValuesTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderExcludeTest.java
+A	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderExcludeWithAnnotationNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderExcludeWithAnnotationTest.java
+A	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderIncludeNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderIncludeTest.java
+A	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderSummaryNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderSummaryTest.java
+A	src/test/java/org/apache/commons/lang3/builder/ToStringBuilderNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/ToStringBuilderTest.java
+@@4c3f1dd00ee7b8800478edb2b50dd687103b5f2a|2026-05-15
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsTest.java
+@@d8abb63a6f30e62363afc77cf08603c1609bc9c6|2026-05-15
+
+M	src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+@@9b95001e9801399c62794aadacf198c787d960a9|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/builder/AbstractReflection.java
+M	src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java
+M	src/test/java/org/apache/commons/lang3/builder/AbstractBuilderTest.java
+M	src/test/java/org/apache/commons/lang3/builder/CompareToBuilderTest.java
+M	src/test/java/org/apache/commons/lang3/builder/DiffBuilderTest.java
+M	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderNoForceTest.java
+M	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderReflectJreImplementationTest.java
+M	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderTest.java
+M	src/test/java/org/apache/commons/lang3/time/StopWatchTest.java
+@@833509f8cdc8ca60eef64ee4d1555388cfd9c03f|2026-05-17
+
+A	src/test/java/org/apache/commons/lang3/builder/ReflectionToStringBuilderOverrideExclude.java
+@@552d7d07d06708961b12272280cca3704901b835|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java
+A	src/test/java/org/apache/commons/lang3/builder/ToStringBuilderAppendCycleTest.java
+@@225d1c8058f39e7bf42f2b77f75a8b88dae4e037|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/text/WordUtils.java
+M	src/test/java/org/apache/commons/lang3/text/WordUtilsTest.java
+@@0953617b75115d2bedb50f8c11bac433b68da182|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+A	src/test/java/org/apache/commons/lang3/builder/HashCodeBuilderCycleTest.java
+@@b368d10351e049fd25ecf63442a6a6ce2ff6808d|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/concurrent/AtomicSafeInitializer.java
+A	src/test/java/org/apache/commons/lang3/concurrent/AtomicSafeInitializerInitTest.java
+@@b401c34a438f0dd7ec1e98939fb68232af86a448|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+A	src/test/java/org/apache/commons/lang3/text/StrBuilderClearTest.java
+@@245d8dffcdab9ba3286b6493da595e28094d42a9|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java
+A	src/test/java/org/apache/commons/lang3/builder/EqualsBuilderReflectionEqualsCycleTest.java
+@@9f7d3b5ec3aab40ee404a652495848213a608f01|2026-05-18
+
+M	src/main/java/org/apache/commons/lang3/text/WordUtils.java
+M	src/test/java/org/apache/commons/lang3/text/WordUtilsTest.java
+@@e2838b281f874302856114e75767fb24799e0cca|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+A	src/test/java/org/apache/commons/lang3/StringUtilsIndexOfAnyTest.java
+@@18979f30e963081e5e0f018448dd3aadc429f51e|2026-05-17
+
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+M	src/test/java/org/apache/commons/lang3/text/StrBuilderClearTest.java
+@@b6d284b49de8460381a1752d25f4d4f387db28e2|2026-05-18
+
+M	src/main/java/org/apache/commons/lang3/ArrayFill.java
+@@0b4a9d95df610bfcc83c375110ac100d08662ba1|2026-05-18
+
+M	src/main/java/org/apache/commons/lang3/LocaleUtils.java
+M	src/test/java/org/apache/commons/lang3/LocaleUtilsTest.java
+@@79380dba919716065f5e16465671782119449a36|2026-05-18
+
+M	src/main/java/org/apache/commons/lang3/time/DurationUtils.java
+M	src/main/java/org/apache/commons/lang3/time/StopWatch.java
+M	src/test/java/org/apache/commons/lang3/time/DurationUtilsTest.java
+@@68c33330820f94f1f335e16eeb201988ad8c1edd|2026-05-18
+
+M	src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java
+M	src/test/java/org/apache/commons/lang3/time/FastDateFormatTest.java
+@@526a03a8701f85e422786f0a4d1fadd3f0c249c1|2026-05-18
+
+M	src/main/java/org/apache/commons/lang3/time/DateUtils.java
+M	src/test/java/org/apache/commons/lang3/time/DateUtilsTest.java
+@@b11591895eed00e9f6e0bcb19178dedbaab4a971|2026-05-18
+
+M	src/main/java/org/apache/commons/lang3/text/FormattableUtils.java
+M	src/test/java/org/apache/commons/lang3/text/FormattableUtilsTest.java
+@@f51d0615d034ae997611ac01fd4c79823122372b|2026-05-20
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+A	src/test/java/org/apache/commons/lang3/ClassUtilsGetShortClassNameTest.java
+@@38f7109f4214300ae6eaf4bd76f5a7f1b2a10dc1|2026-05-21
+
+A	src/main/java/org/apache/commons/lang3/time/ImmutableTimeZone.java
+M	src/main/java/org/apache/commons/lang3/time/TimeZones.java
+A	src/test/java/org/apache/commons/lang3/time/ImmutableTimeZoneTest.java
+A	src/test/java/org/apache/commons/lang3/time/TimeZonesGmtTest.java
+M	src/test/java/org/apache/commons/lang3/time/TimeZonesTest.java
+@@4d5ac2df889aa6f18389e0be0fc74b08271bc11f|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java
+@@b9bc027df25a60188d3400669cd8edad78c737a1|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java
+@@8e2d1bed8623e0f5b281504d151476689f21690a|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/builder/AbstractReflection.java
+M	src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java
+M	src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java
+M	src/test/java/org/apache/commons/lang3/builder/CompareToBuilderTest.java
+@@7db3e126dd480698eb523e72e8dc4e5ed7e7a5c7|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/ArrayFill.java
+M	src/test/java/org/apache/commons/lang3/ArrayFillTest.java
+@@28f46460d63b4c7806a2b9cce382b2b79ba6fd50|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/ClassUtils.java
+M	src/test/java/org/apache/commons/lang3/ClassUtilsTest.java
+@@667b67a1c4e2521a28deee0b673ec4a79a4d993d|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+@@f3e64b3b0e67d7faa0f10b698e08207f972a15b1|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/ArrayFill.java
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+M	src/test/java/org/apache/commons/lang3/ArrayFillTest.java
+M	src/test/java/org/apache/commons/lang3/text/StrBuilderClearTest.java
+@@ef39bc92712d47c100af3b243a8bfcd84a45f116|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+M	src/test/java/org/apache/commons/lang3/text/StrBuilderClearTest.java
+@@1aa5352287f581b628c48c6f61e38866d4a2f64a|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/text/StrBuilder.java
+@@14deed1bff705a46c485733451f462f549ac528d|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java
+M	src/test/java/org/apache/commons/lang3/text/translate/NumericEntityEscaperTest.java
+@@2c0b8483606efbfbaccf600e3bc31fe10533e004|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/time/FastTimeZone.java
+M	src/main/java/org/apache/commons/lang3/time/GmtTimeZone.java
+M	src/test/java/org/apache/commons/lang3/time/FastTimeZoneTest.java
+@@28c2fcbb73e2247ec1a3846e4e55f0ed4986b9c9|2026-05-24
+
+M	src/main/java/org/apache/commons/lang3/Range.java
+M	src/test/java/org/apache/commons/lang3/RangeReadObjectTest.java
+@@186f6bcbab753cdd8b5a58191cc20e91fabe70ed|2026-05-25
+
+M	src/test/java/org/apache/commons/lang3/time/StopWatchTest.java
+@@4f1a343ea40ceade111a5ba2e29215f83a91c26c|2026-05-26
+
+M	src/test/java/org/apache/commons/lang3/time/FastDateParser_TimeZoneStrategyTest.java
+@@9bcc0d0bf84f6278a000eaf39af0e9780be9046c|2026-05-27
+
+M	src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+M	src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java
+@@093cf417bfc2a295c62fd541d39a994fa1d37804|2026-05-27
+
+M	src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java
+@@cefdd9c6e2c70f947436bbb67574ddc8ff107e8d|2026-05-27
+
+M	src/test/java/org/apache/commons/lang3/RandomStringUtilsTest.java
+@@d95e17f1c173a6259886e577cf5acc914ec44c2d|2026-05-29
+
+M	src/main/java/org/apache/commons/lang3/time/DurationUtils.java
+M	src/test/java/org/apache/commons/lang3/time/DurationUtilsTest.java
+@@531e2a2cf1c1e56708859ad2579a5e5760140714|2026-05-29
+
+A	src/main/java/org/apache/commons/lang3/time/Instants.java
+A	src/test/java/org/apache/commons/lang3/time/InstantsTest.java
+@@bd7ffdf5b27004908f10345f3048d4790291fbe0|2026-05-29
+
+M	src/main/java/org/apache/commons/lang3/StringUtils.java
+M	src/test/java/org/apache/commons/lang3/StringUtilsTrimTest.java

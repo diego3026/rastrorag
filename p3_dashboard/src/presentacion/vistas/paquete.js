@@ -5,6 +5,8 @@ import { RASTRO, MEDICION, puntoOperacion, resumenMedicion, robustez, medirTiemp
 import IDENTIDAD from "../../../data/identidad.json";
 import METRICAS from "../../../data/metricas.json";
 import TRL from "../../../data/trl.json";
+import U15 from "../../../data/utilidad_15.json";
+import SENS from "../../../data/sensibilidad_20.json";
 export { IDENTIDAD };
 
 const { C, f, fg, esc, chart } = UI;
@@ -81,6 +83,16 @@ export const metricas = {
     $("#tbl-metricas").innerHTML = `<tr><th>Versión</th><th>Métrica</th><th>Definición</th><th class="num">Valor</th><th>Umbral</th><th>Estado</th></tr>` +
       filas.map((r) => `<tr><td class="mono">${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td class="num">${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td></tr>`).join("") +
       `<tr><td colspan="6" class="nota">Fuente: <code>p3_dashboard/data/metricas.json</code>, escrito por <code>npm run metricas</code> el ${METRICAS.fecha} en ${esc(METRICAS.equipo)}. Robustez de v1 en rojo: con ±20 % en q0 o θ el punto de operación (θ = 0,55) cruza la frontera θ_T = 0,501; la conclusión «reindexar por umbral y no por calendario» sí se mantiene. Punto actual de la app: robustez analítica ${f((rb.igual / rb.tot) * 100, 0)} % en el barrido γ × q0 × c medido; cómputo ${tiempo === null ? "midiendo…" : f(tiempo, 1) + " ms"}.</td></tr>`;
+    const tt = U15.total;
+    $("#tbl-util15").innerHTML = `<tr><th>Repositorio</th><th>t0</th><th class="num">Reindexaciones</th><th class="num">Días sobre el límite · calendario</th><th class="num">· umbral</th></tr>` +
+      U15.ventanas.map((r) => `<tr><td>${r.repo}</td><td>${r.t0}</td><td class="num">${r.reindex}</td><td class="num">${r.calendario}</td><td class="num"><b>${r.umbral}</b></td></tr>`).join("") +
+      `<tr><td colspan="2"><b>Total</b></td><td></td><td class="num"><b>${tt.calendario}</b></td><td class="num"><b>${tt.umbral}</b></td></tr>` +
+      `<tr><td colspan="5" class="nota">Mismo número de reindexaciones en ambas reglas, 180 días de commits reales por ventana, límite Dmax = ${f(U15.Dmax, 3)}. El umbral gana en ${tt.mejor}, empata en ${tt.igual} y pierde en ${tt.peor} de 15 ventanas. Empatan en 0 las ventanas donde el índice nunca llega al límite (django, por ejemplo): ahí el calendario basta. Con la regla de umbral, cada día sobre el límite es el día en que se dispara la alerta. Fuente: <code>data/utilidad_15.json</code> · <code>npm run evidencia</code>.</td></tr>`;
+    const nm = { c: "c · velocidad de cambio del código", gamma: "γ · cuánto empeora la calidad", q0: "q0 · calidad que exige el equipo", a: "a · ganancia de confianza", b: "b · saturación de confianza", theta: "θ · nivel de alerta", Qstar: "Q* · techo de calidad" };
+    $("#tbl-sens").innerHTML = `<tr><th>Parámetro</th><th>Cambio</th><th>¿El equipo adopta con θ = 0,55?</th><th class="num">Días máx. sin reindexar</th><th class="num">Desfase máx. Dmax</th></tr>` +
+      `<tr><td><b>Nominal</b></td><td>—</td><td>${SENS.nominal.adopta ? "sí" : "no"}</td><td class="num">${f(SENS.nominal.Pmax, 1)}</td><td class="num">${f(SENS.nominal.Dmax, 3)}</td></tr>` +
+      SENS.filas.map((r) => `<tr><td>${nm[r.parametro] || r.parametro}</td><td>${r.cambio}</td><td>${r.cambiaConclusion ? '<span class="sem mal">cambia: ' + (r.adopta ? "sí" : "no") + "</span>" : r.adopta ? "sí" : "no"}</td><td class="num">${r.Pmax === null ? "—" : f(r.Pmax, 1)}</td><td class="num">${r.Dmax < 0 ? "— (techo bajo la alerta)" : f(r.Dmax, 3)}</td></tr>`).join("") +
+      `<tr><td colspan="5" class="nota">Uno a la vez, ±20 %. La conclusión cambia solo con q0 +20 % o Q* −20 % (el equipo exige más de lo que el asistente puede dar) y con θ −20 % (alerta por debajo del umbral de abandono). γ no la cambia, pero mueve los días máximos entre 9,5 y 15,7 y el límite entre 1 de cada 5 y 1 de cada 3 archivos. a y b no la mueven. Fuente: <code>data/sensibilidad_20.json</code>.</td></tr>`;
     const todas = t.modelo.concat(t.datos);
     $("#tbl-tests").innerHTML = `<tr><th>ID</th><th>Prueba</th><th>Resultado</th><th>Detalle</th></tr>` + todas.map((r) => `<tr><td class="mono">${r.id}</td><td>${r.nombre}</td><td class="${r.ok ? "ok-t" : "no-t"}">${r.ok ? "pasa" : "falla"}</td><td class="mono" style="font-size:12px">${esc(r.detalle)}</td></tr>`).join("") +
       `<tr><td colspan="4" class="nota">Las mismas pruebas corren fuera del navegador con <code>npm test</code> (Vitest). La insignia «Verificado ×2» solo se enciende si todas pasan.</td></tr>`;

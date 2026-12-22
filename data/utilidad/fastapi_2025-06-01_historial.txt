@@ -1,0 +1,452 @@
+@@535d5b3f9f1546ccb5cc8370e51fcf06f149761e|2025-06-17
+
+M	fastapi/_compat.py
+A	tests/test_openapi_model_description_trim_on_formfeed.py
+@@7c04182724f87e78c39d18d63803ee0108d159f6|2025-06-17
+
+M	scripts/label_approved.py
+@@97fdbdd0d8b3e24b3d850865033f6746ee13f82c|2025-06-17
+
+M	fastapi/applications.py
+M	fastapi/routing.py
+@@b4524145e66b2ab873769bbbb8b1cbd13bf4ba78|2025-06-17
+
+M	fastapi/applications.py
+@@da4605b039d838a849b4edf0e57cf10230eaf956|2025-06-17
+
+R079	tests/test_validate_response_recursive/app_pv1.py	tests/test_validate_response_recursive/app.py
+D	tests/test_validate_response_recursive/app_pv2.py
+R090	tests/test_validate_response_recursive/test_validate_response_recursive_pv1.py	tests/test_validate_response_recursive/test_validate_response_recursive.py
+D	tests/test_validate_response_recursive/test_validate_response_recursive_pv2.py
+@@85a2eed88836dde7d6c8e275c2abc36f4572e78d|2025-06-17
+
+M	tests/test_tutorial/test_settings/test_tutorial001.py
+D	tests/test_tutorial/test_settings/test_tutorial001_pv1.py
+@@30b9dfb11cbef5257cd0006d73884a3c1920b7d4|2025-06-17
+
+M	fastapi/security/oauth2.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial005.py
+@@aebff5006fee3f45c634861ccd15885058ba0965|2025-06-17
+
+M	fastapi/security/oauth2.py
+@@dfe9dde982fe63261aecc13f564670b82011846c|2025-06-17
+
+M	fastapi/applications.py
+@@4734df1db89607c9579d2bb9795b02214e1e1d47|2025-06-17
+
+M	fastapi/__init__.py
+@@9d0d8828cc6b3f0217581d7e607ba8e4d7e0017b|2025-06-26
+
+M	fastapi/dependencies/utils.py
+A	tests/test_union_forms.py
+@@ebdeda2de6e17036e3048940b7a9e725ef6a95b7|2025-06-26
+
+M	fastapi/__init__.py
+@@bd8f358fd93416835b06486566b9d9ab991577b6|2025-07-07
+
+M	fastapi/__init__.py
+@@cad6880fd97d6f25d3f05025c88230285386e7f9|2025-07-11
+
+M	fastapi/routing.py
+@@313723494be79d4b24ccaa60e4f6d1f96c150fed|2025-07-11
+
+M	fastapi/__init__.py
+@@ce26b8e1caa3d375dba527612717c3279a290b3d|2025-07-12
+
+M	scripts/people.py
+@@54c7c34b25e9c71d218f4a01095520bc2b582b24|2025-07-26
+
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial002.py
+@@ae02be90b6857cac1a00ea47c154457effcdcb5d|2025-07-26
+
+M	scripts/translate.py
+@@adc328e258d00c5717070a103626cb48a03abecf|2025-07-26
+
+M	scripts/translate.py
+@@273b06adab5fd527492ff9ed3f98cfa653d10002|2025-07-26
+
+M	scripts/translate.py
+@@6516a6c4a60c91de881cc73c40a3c609001dd29c|2025-07-27
+
+M	scripts/translate.py
+@@9aab3d9e2239c51628f580eff442b630bd165d31|2025-07-28
+
+M	scripts/translate.py
+@@b40acb83c9023af2e52e9b31e63b54db3793447d|2025-07-30
+
+M	scripts/translate.py
+@@784f068abaa57aa25eac104e6d831ca12980f90e|2025-08-31
+
+M	scripts/mkdocs_hooks.py
+@@e902ed5fc68dc73b4fbc5ce3c4434e5c493683ee|2025-08-31
+
+M	docs_src/security/tutorial005.py
+M	docs_src/security/tutorial005_an.py
+M	docs_src/security/tutorial005_an_py310.py
+M	docs_src/security/tutorial005_an_py39.py
+M	docs_src/security/tutorial005_py310.py
+M	docs_src/security/tutorial005_py39.py
+@@d4ddcc5878a6cccd9815e76e69ff1fb52bd52457|2025-08-31
+
+A	docs_src/app_testing/tutorial004.py
+A	tests/test_tutorial/test_testing/test_tutorial004.py
+@@f5b77ff0fcd8e191d9be98d61292ecfaa6cb89a6|2025-08-31
+
+A	docs_src/behind_a_proxy/tutorial001_01.py
+A	tests/test_tutorial/test_behind_a_proxy/test_tutorial001_01.py
+@@7563579dc882aebfaeaf2bc37bd97fead72740a3|2025-09-16
+
+M	docs_src/handling_errors/tutorial005.py
+M	fastapi/exception_handlers.py
+M	fastapi/openapi/utils.py
+M	tests/test_enforce_once_required_parameter.py
+@@a372edf7e8825068a780df643700e6cce7e035c5|2025-09-16
+
+M	fastapi/__init__.py
+@@47acc62e54ff5861ae6479a6f3c3803d1d139316|2025-09-20
+
+M	scripts/docs.py
+@@a95e91e46e230db27a75f39639a1f255a8b177ae|2025-09-20
+
+M	fastapi/encoders.py
+M	fastapi/routing.py
+@@4c9c3b59426f53dcac8bb30640acd895657655bc|2025-09-20
+
+M	scripts/translate.py
+@@fe4542279d59bb5a74ac5b4c84e8edf0efb9ef5b|2025-09-20
+
+M	fastapi/security/api_key.py
+@@11d424c3dc4e7feb2fcf8be32957bf3951a07e44|2025-09-21
+
+M	tests/test_tutorial/test_response_model/test_tutorial003.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_04.py
+D	tests/test_tutorial/test_response_model/test_tutorial003_04_py310.py
+D	tests/test_tutorial/test_response_model/test_tutorial003_py310.py
+@@c831cdbde22e2dbaae8bcac4544a5556a5a04b5e|2025-09-21
+
+M	fastapi/dependencies/utils.py
+M	fastapi/routing.py
+@@5fef4d199b30d53057fd3cd6f78e149bd857d1bc|2025-09-20
+
+M	tests/test_tutorial/test_header_params/test_tutorial003.py
+@@bc5013cd56c1be81aca9b60f43c189c1d05b499a|2025-09-20
+
+M	fastapi/applications.py
+M	fastapi/openapi/utils.py
+M	tests/main.py
+M	tests/test_application.py
+@@9ac56c70f214fd02fc82eccaf4c7da3dfa380f9c|2025-09-20
+
+M	fastapi/dependencies/utils.py
+M	tests/test_compat.py
+@@c2c6049b8f021a5a0576599ed36af930490173b2|2025-09-20
+
+M	fastapi/dependencies/utils.py
+@@8ede27223e48386b4cc97302eea0818e2e767187|2025-09-20
+
+M	fastapi/openapi/models.py
+M	tests/test_custom_schema_fields.py
+A	tests/test_openapi_schema_type.py
+@@2dc769b12174b0f7ad5c2ac16419fc4027ad8372|2025-09-20
+
+M	fastapi/encoders.py
+M	tests/test_jsonable_encoder.py
+@@86e515784dd6ac6beaa1d0cc4c696c15d645cd41|2025-09-20
+
+M	fastapi/_compat.py
+A	tests/test_get_model_definitions_formfeed_escape.py
+@@b51ec36f2e442495de5e4c22ae51a8f5c44917eb|2025-09-20
+
+M	fastapi/dependencies/utils.py
+A	tests/test_return_none_stringified_annotations.py
+@@f1e6f978ce10a6f9b4c668350a79462e9ac330a8|2025-09-21
+
+M	fastapi/utils.py
+A	tests/test_response_model_default_factory.py
+@@382d083e26a28e95c731e85345c85c6dc99b08b4|2025-09-20
+
+M	fastapi/__init__.py
+@@44fc67632bcdae4d078cb11b1a319ac122cbb06f|2025-09-20
+
+M	fastapi/dependencies/utils.py
+A	tests/test_file_and_form_order_issue_9116.py
+@@784f06cb9b7cc63f6a0cb2bc9cf238473eef93e2|2025-09-20
+
+M	fastapi/__init__.py
+@@3eb2ee7510905447a36abe628708f102e09cfa59|2025-09-25
+
+M	fastapi/security/oauth2.py
+@@efdafa43613f084d198e51f6858e8610beddb5ed|2025-09-29
+
+M	docs_src/security/tutorial004.py
+M	docs_src/security/tutorial004_an.py
+M	docs_src/security/tutorial004_an_py310.py
+M	docs_src/security/tutorial004_an_py39.py
+M	docs_src/security/tutorial004_py310.py
+M	docs_src/security/tutorial005.py
+M	docs_src/security/tutorial005_an.py
+M	docs_src/security/tutorial005_an_py310.py
+M	docs_src/security/tutorial005_an_py39.py
+M	docs_src/security/tutorial005_py310.py
+M	docs_src/security/tutorial005_py39.py
+@@e329d78f866a12893699f786f1209a666e1688e3|2025-09-29
+
+A	docs_src/dependencies/tutorial013_an_py310.py
+A	docs_src/dependencies/tutorial014_an_py310.py
+M	fastapi/applications.py
+A	fastapi/middleware/asyncexitstack.py
+M	fastapi/routing.py
+A	tests/test_dependency_after_yield_raise.py
+A	tests/test_dependency_after_yield_streaming.py
+A	tests/test_dependency_after_yield_websockets.py
+M	tests/test_dependency_contextmanager.py
+R100	tests/test_dependency_normal_exceptions.py	tests/test_dependency_yield_except_httpexception.py
+M	tests/test_route_scope.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008c.py
+@@333f1ba737be6507fc707278f6b69cf1f81efdc1|2025-09-29
+
+M	fastapi/__init__.py
+@@06367347e6da987db8e6806792d04b8aad8662e0|2025-09-30
+
+M	scripts/mkdocs_hooks.py
+@@2f6fb122589fbdb9d581de9586c0ab3c4ab4b94f|2025-09-30
+
+M	scripts/deploy_docs_status.py
+@@c970d8a735f75249ae7badb036bf0560c6c2d186|2025-10-08
+
+M	fastapi/_compat.py
+M	fastapi/params.py
+M	tests/test_multi_body_errors.py
+@@01be148429241adb7a9ba5eb8f6cd5e17230b646|2025-10-08
+
+M	fastapi/__init__.py
+@@185cecd891ee9591fd0f3beb65b412339d152bf4|2025-10-08
+
+M	fastapi/_compat.py
+A	tests/test_union_body_discriminator.py
+@@942fce394bd66b841b9399cff815bb8a18cfd4c6|2025-10-08
+
+M	fastapi/__init__.py
+@@3611c3fc5b827ad8e131726152865e71afe2b981|2025-10-10
+
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+@@352dbefc634b21cff94663be1ab0a1aa5dbd6ed5|2025-10-10
+
+M	fastapi/__init__.py
+@@d34918abf00c93ac592c5d1d1c55650d8c1b92ec|2025-10-11
+
+A	docs_src/pydantic_v1_in_v2/tutorial001_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial001_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial002_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial002_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial003_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial003_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial004_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial004_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial004_an_py39.py
+D	fastapi/_compat.py
+A	fastapi/_compat/__init__.py
+A	fastapi/_compat/main.py
+A	fastapi/_compat/model_field.py
+A	fastapi/_compat/shared.py
+A	fastapi/_compat/v1.py
+A	fastapi/_compat/v2.py
+M	fastapi/datastructures.py
+M	fastapi/dependencies/utils.py
+M	fastapi/encoders.py
+M	fastapi/openapi/utils.py
+M	fastapi/routing.py
+A	fastapi/temp_pydantic_v1_params.py
+M	fastapi/utils.py
+M	tests/test_compat.py
+A	tests/test_compat_params_v1.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_openapi_separate_input_output_schemas.py
+A	tests/test_pydantic_v1_v2_01.py
+A	tests/test_pydantic_v1_v2_list.py
+A	tests/test_pydantic_v1_v2_mixed.py
+A	tests/test_pydantic_v1_v2_multifile/__init__.py
+A	tests/test_pydantic_v1_v2_multifile/main.py
+A	tests/test_pydantic_v1_v2_multifile/modelsv1.py
+A	tests/test_pydantic_v1_v2_multifile/modelsv2.py
+A	tests/test_pydantic_v1_v2_multifile/modelsv2b.py
+A	tests/test_pydantic_v1_v2_multifile/test_multifile.py
+A	tests/test_pydantic_v1_v2_noneable.py
+M	tests/test_response_model_as_return_annotation.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/__init__.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial001.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py
+M	tests/utils.py
+@@2e721e1b02186467dc3a7a95dfe45d8e7bd7d0d9|2025-10-11
+
+M	fastapi/__init__.py
+@@dde7bd1ceb4b081165b75c90b2694b98c7dafce3|2025-10-11
+
+M	fastapi/applications.py
+@@d8c691f7f09989fa51b331b8a7a1ecfe93815a2f|2025-10-20
+
+M	fastapi/_compat/__init__.py
+M	fastapi/_compat/main.py
+A	fastapi/_compat/may_v1.py
+M	fastapi/_compat/shared.py
+M	fastapi/_compat/v1.py
+M	fastapi/_compat/v2.py
+M	fastapi/dependencies/utils.py
+M	fastapi/encoders.py
+M	fastapi/temp_pydantic_v1_params.py
+M	fastapi/utils.py
+M	tests/test_compat.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_response_model_as_return_annotation.py
+@@864b569cf8453654fc3bc2c64108c0f644e2918c|2025-10-20
+
+M	fastapi/__init__.py
+@@d390f2e41fb508de416071d481937bc7be486589|2025-10-23
+
+M	fastapi/applications.py
+M	fastapi/background.py
+M	fastapi/datastructures.py
+M	fastapi/encoders.py
+M	fastapi/exceptions.py
+M	fastapi/openapi/docs.py
+M	fastapi/param_functions.py
+M	fastapi/routing.py
+M	fastapi/security/api_key.py
+M	fastapi/security/http.py
+M	fastapi/security/oauth2.py
+M	fastapi/security/open_id_connect_url.py
+@@cd40c5b40ffd8ba0c6a6a6c96bbf34ec1cf9c525|2025-10-23
+
+M	fastapi/__init__.py
+@@78c94c3f565b9b992d1eecafaeb0991e2b177d7c|2025-10-27
+
+M	fastapi/__init__.py
+@@6a657f360db5a666c75ba143e0d923ad05789b1d|2025-10-29
+
+M	fastapi/_compat/v2.py
+A	tests/test_no_schema_split.py
+M	tests/test_pydantic_v1_v2_multifile/test_multifile.py
+@@22ccca21fc13b7ac138e277490ec4d05b4f5094a|2025-10-29
+
+M	fastapi/__init__.py
+@@c144f9fbd356e7e378a6b42cff68cf4a4667111a|2025-10-30
+
+M	fastapi/dependencies/utils.py
+M	fastapi/params.py
+M	tests/test_params_repr.py
+@@bb88a0f94a9633b861f90f6752e397980a7cfea9|2025-10-30
+
+M	fastapi/dependencies/utils.py
+@@dcfb8b9dda7b8117141b89e84527b48f978e0b31|2025-10-30
+
+M	fastapi/dependencies/utils.py
+A	tests/test_dependency_paramless.py
+@@2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211|2025-10-30
+
+M	fastapi/__init__.py
+@@496de1816aa01a59c75a7dcd27fd3c6245fa255a|2025-10-31
+
+M	fastapi/dependencies/utils.py
+A	tests/test_top_level_security_scheme_in_openapi.py
+@@fad35ef43fdde74845b416cd2dc795ff489e9719|2025-10-31
+
+M	fastapi/__init__.py
+@@ac438b99342c859ae0e10f7064021125bd247bf5|2025-11-03
+
+A	docs_src/dependencies/tutorial008e.py
+A	docs_src/dependencies/tutorial008e_an.py
+A	docs_src/dependencies/tutorial008e_an_py39.py
+M	fastapi/dependencies/models.py
+M	fastapi/dependencies/utils.py
+M	fastapi/exceptions.py
+M	fastapi/param_functions.py
+M	fastapi/params.py
+M	fastapi/routing.py
+M	fastapi/types.py
+A	tests/test_dependency_yield_scope.py
+A	tests/test_dependency_yield_scope_websockets.py
+A	tests/test_tutorial/test_dependencies/test_tutorial008e.py
+@@4efae81a76b809998c12fc0f7e1c172f451cb304|2025-11-03
+
+M	fastapi/__init__.py
+@@282f372eda661c865fa1208bd0371bf47d190b2a|2025-11-08
+
+M	fastapi/dependencies/utils.py
+M	tests/test_dependency_yield_scope.py
+@@1c7e2540c22ba5e81250cc715d82db31e52a63d6|2025-11-08
+
+M	fastapi/__init__.py
+@@5d40dfbc9bc1df1c7801acc53857ec7a072b7697|2025-11-13
+
+M	fastapi/_compat/v2.py
+A	tests/test_schema_ref_pydantic_v2.py
+@@02e108d1663149faac4156dd23595cbdf74287c2|2025-11-13
+
+M	fastapi/__init__.py
+@@994d6cc912ecb160e1495132bcd347f4511708bc|2025-11-17
+
+M	scripts/docs.py
+@@df83eb7278edf036612dc1b4c33c02415123d6a7|2025-11-18
+
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+@@85701631a0241c5f02b4940734a5428f66abe167|2025-11-19
+
+M	fastapi/dependencies/utils.py
+M	fastapi/params.py
+A	tests/test_depends_hashable.py
+@@325fd16d32fd815633d6caf3d0d75aa7f30c51c9|2025-11-19
+
+M	fastapi/__init__.py
+@@be5a6311f5ad542f253f48ca95cd863026b67c05|2025-11-20
+
+M	scripts/docs.py
+@@32b375c5e445efb1efd129d825016bec8dbfb08a|2025-11-21
+
+M	scripts/docs.py
+@@4f3ff797361a7a1d953353d90fd809d54469267f|2025-11-23
+
+M	scripts/docs.py
+@@51ad909ffe9f5b2d5c9315554e75e39a8a2d725c|2025-11-24
+
+A	docs_src/authentication_error_status_code/tutorial001_an.py
+A	docs_src/authentication_error_status_code/tutorial001_an_py39.py
+M	docs_src/security/tutorial003.py
+M	docs_src/security/tutorial003_an.py
+M	docs_src/security/tutorial003_an_py310.py
+M	docs_src/security/tutorial003_an_py39.py
+M	docs_src/security/tutorial003_py310.py
+M	fastapi/security/api_key.py
+M	fastapi/security/http.py
+M	fastapi/security/oauth2.py
+M	fastapi/security/open_id_connect_url.py
+M	tests/test_security_api_key_cookie.py
+M	tests/test_security_api_key_cookie_description.py
+M	tests/test_security_api_key_header.py
+M	tests/test_security_api_key_header_description.py
+M	tests/test_security_api_key_query.py
+M	tests/test_security_api_key_query_description.py
+M	tests/test_security_http_base.py
+M	tests/test_security_http_base_description.py
+M	tests/test_security_http_basic_optional.py
+M	tests/test_security_http_basic_realm.py
+M	tests/test_security_http_basic_realm_description.py
+M	tests/test_security_http_bearer.py
+M	tests/test_security_http_bearer_description.py
+M	tests/test_security_http_digest.py
+M	tests/test_security_http_digest_description.py
+M	tests/test_security_oauth2.py
+M	tests/test_security_openid_connect.py
+M	tests/test_security_openid_connect_description.py
+M	tests/test_top_level_security_scheme_in_openapi.py
+A	tests/test_tutorial/test_authentication_error_status_code/__init__.py
+A	tests/test_tutorial/test_authentication_error_status_code/test_tutorial001.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial006.py
+@@5b0625df96e4ea11b54fcb2a76f21f7ad94764fe|2025-11-24
+
+M	fastapi/__init__.py

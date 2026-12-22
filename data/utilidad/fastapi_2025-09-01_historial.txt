@@ -1,0 +1,3697 @@
+@@7563579dc882aebfaeaf2bc37bd97fead72740a3|2025-09-16
+
+M	docs_src/handling_errors/tutorial005.py
+M	fastapi/exception_handlers.py
+M	fastapi/openapi/utils.py
+M	tests/test_enforce_once_required_parameter.py
+@@a372edf7e8825068a780df643700e6cce7e035c5|2025-09-16
+
+M	fastapi/__init__.py
+@@47acc62e54ff5861ae6479a6f3c3803d1d139316|2025-09-20
+
+M	scripts/docs.py
+@@a95e91e46e230db27a75f39639a1f255a8b177ae|2025-09-20
+
+M	fastapi/encoders.py
+M	fastapi/routing.py
+@@4c9c3b59426f53dcac8bb30640acd895657655bc|2025-09-20
+
+M	scripts/translate.py
+@@fe4542279d59bb5a74ac5b4c84e8edf0efb9ef5b|2025-09-20
+
+M	fastapi/security/api_key.py
+@@11d424c3dc4e7feb2fcf8be32957bf3951a07e44|2025-09-21
+
+M	tests/test_tutorial/test_response_model/test_tutorial003.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_04.py
+D	tests/test_tutorial/test_response_model/test_tutorial003_04_py310.py
+D	tests/test_tutorial/test_response_model/test_tutorial003_py310.py
+@@c831cdbde22e2dbaae8bcac4544a5556a5a04b5e|2025-09-21
+
+M	fastapi/dependencies/utils.py
+M	fastapi/routing.py
+@@5fef4d199b30d53057fd3cd6f78e149bd857d1bc|2025-09-20
+
+M	tests/test_tutorial/test_header_params/test_tutorial003.py
+@@bc5013cd56c1be81aca9b60f43c189c1d05b499a|2025-09-20
+
+M	fastapi/applications.py
+M	fastapi/openapi/utils.py
+M	tests/main.py
+M	tests/test_application.py
+@@9ac56c70f214fd02fc82eccaf4c7da3dfa380f9c|2025-09-20
+
+M	fastapi/dependencies/utils.py
+M	tests/test_compat.py
+@@c2c6049b8f021a5a0576599ed36af930490173b2|2025-09-20
+
+M	fastapi/dependencies/utils.py
+@@8ede27223e48386b4cc97302eea0818e2e767187|2025-09-20
+
+M	fastapi/openapi/models.py
+M	tests/test_custom_schema_fields.py
+A	tests/test_openapi_schema_type.py
+@@2dc769b12174b0f7ad5c2ac16419fc4027ad8372|2025-09-20
+
+M	fastapi/encoders.py
+M	tests/test_jsonable_encoder.py
+@@86e515784dd6ac6beaa1d0cc4c696c15d645cd41|2025-09-20
+
+M	fastapi/_compat.py
+A	tests/test_get_model_definitions_formfeed_escape.py
+@@b51ec36f2e442495de5e4c22ae51a8f5c44917eb|2025-09-20
+
+M	fastapi/dependencies/utils.py
+A	tests/test_return_none_stringified_annotations.py
+@@f1e6f978ce10a6f9b4c668350a79462e9ac330a8|2025-09-21
+
+M	fastapi/utils.py
+A	tests/test_response_model_default_factory.py
+@@382d083e26a28e95c731e85345c85c6dc99b08b4|2025-09-20
+
+M	fastapi/__init__.py
+@@44fc67632bcdae4d078cb11b1a319ac122cbb06f|2025-09-20
+
+M	fastapi/dependencies/utils.py
+A	tests/test_file_and_form_order_issue_9116.py
+@@784f06cb9b7cc63f6a0cb2bc9cf238473eef93e2|2025-09-20
+
+M	fastapi/__init__.py
+@@3eb2ee7510905447a36abe628708f102e09cfa59|2025-09-25
+
+M	fastapi/security/oauth2.py
+@@efdafa43613f084d198e51f6858e8610beddb5ed|2025-09-29
+
+M	docs_src/security/tutorial004.py
+M	docs_src/security/tutorial004_an.py
+M	docs_src/security/tutorial004_an_py310.py
+M	docs_src/security/tutorial004_an_py39.py
+M	docs_src/security/tutorial004_py310.py
+M	docs_src/security/tutorial005.py
+M	docs_src/security/tutorial005_an.py
+M	docs_src/security/tutorial005_an_py310.py
+M	docs_src/security/tutorial005_an_py39.py
+M	docs_src/security/tutorial005_py310.py
+M	docs_src/security/tutorial005_py39.py
+@@e329d78f866a12893699f786f1209a666e1688e3|2025-09-29
+
+A	docs_src/dependencies/tutorial013_an_py310.py
+A	docs_src/dependencies/tutorial014_an_py310.py
+M	fastapi/applications.py
+A	fastapi/middleware/asyncexitstack.py
+M	fastapi/routing.py
+A	tests/test_dependency_after_yield_raise.py
+A	tests/test_dependency_after_yield_streaming.py
+A	tests/test_dependency_after_yield_websockets.py
+M	tests/test_dependency_contextmanager.py
+R100	tests/test_dependency_normal_exceptions.py	tests/test_dependency_yield_except_httpexception.py
+M	tests/test_route_scope.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008c.py
+@@333f1ba737be6507fc707278f6b69cf1f81efdc1|2025-09-29
+
+M	fastapi/__init__.py
+@@06367347e6da987db8e6806792d04b8aad8662e0|2025-09-30
+
+M	scripts/mkdocs_hooks.py
+@@2f6fb122589fbdb9d581de9586c0ab3c4ab4b94f|2025-09-30
+
+M	scripts/deploy_docs_status.py
+@@c970d8a735f75249ae7badb036bf0560c6c2d186|2025-10-08
+
+M	fastapi/_compat.py
+M	fastapi/params.py
+M	tests/test_multi_body_errors.py
+@@01be148429241adb7a9ba5eb8f6cd5e17230b646|2025-10-08
+
+M	fastapi/__init__.py
+@@185cecd891ee9591fd0f3beb65b412339d152bf4|2025-10-08
+
+M	fastapi/_compat.py
+A	tests/test_union_body_discriminator.py
+@@942fce394bd66b841b9399cff815bb8a18cfd4c6|2025-10-08
+
+M	fastapi/__init__.py
+@@3611c3fc5b827ad8e131726152865e71afe2b981|2025-10-10
+
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+@@352dbefc634b21cff94663be1ab0a1aa5dbd6ed5|2025-10-10
+
+M	fastapi/__init__.py
+@@d34918abf00c93ac592c5d1d1c55650d8c1b92ec|2025-10-11
+
+A	docs_src/pydantic_v1_in_v2/tutorial001_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial001_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial002_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial002_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial003_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial003_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial004_an.py
+A	docs_src/pydantic_v1_in_v2/tutorial004_an_py310.py
+A	docs_src/pydantic_v1_in_v2/tutorial004_an_py39.py
+D	fastapi/_compat.py
+A	fastapi/_compat/__init__.py
+A	fastapi/_compat/main.py
+A	fastapi/_compat/model_field.py
+A	fastapi/_compat/shared.py
+A	fastapi/_compat/v1.py
+A	fastapi/_compat/v2.py
+M	fastapi/datastructures.py
+M	fastapi/dependencies/utils.py
+M	fastapi/encoders.py
+M	fastapi/openapi/utils.py
+M	fastapi/routing.py
+A	fastapi/temp_pydantic_v1_params.py
+M	fastapi/utils.py
+M	tests/test_compat.py
+A	tests/test_compat_params_v1.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_openapi_separate_input_output_schemas.py
+A	tests/test_pydantic_v1_v2_01.py
+A	tests/test_pydantic_v1_v2_list.py
+A	tests/test_pydantic_v1_v2_mixed.py
+A	tests/test_pydantic_v1_v2_multifile/__init__.py
+A	tests/test_pydantic_v1_v2_multifile/main.py
+A	tests/test_pydantic_v1_v2_multifile/modelsv1.py
+A	tests/test_pydantic_v1_v2_multifile/modelsv2.py
+A	tests/test_pydantic_v1_v2_multifile/modelsv2b.py
+A	tests/test_pydantic_v1_v2_multifile/test_multifile.py
+A	tests/test_pydantic_v1_v2_noneable.py
+M	tests/test_response_model_as_return_annotation.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/__init__.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial001.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py
+A	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py
+M	tests/utils.py
+@@2e721e1b02186467dc3a7a95dfe45d8e7bd7d0d9|2025-10-11
+
+M	fastapi/__init__.py
+@@dde7bd1ceb4b081165b75c90b2694b98c7dafce3|2025-10-11
+
+M	fastapi/applications.py
+@@d8c691f7f09989fa51b331b8a7a1ecfe93815a2f|2025-10-20
+
+M	fastapi/_compat/__init__.py
+M	fastapi/_compat/main.py
+A	fastapi/_compat/may_v1.py
+M	fastapi/_compat/shared.py
+M	fastapi/_compat/v1.py
+M	fastapi/_compat/v2.py
+M	fastapi/dependencies/utils.py
+M	fastapi/encoders.py
+M	fastapi/temp_pydantic_v1_params.py
+M	fastapi/utils.py
+M	tests/test_compat.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_response_model_as_return_annotation.py
+@@864b569cf8453654fc3bc2c64108c0f644e2918c|2025-10-20
+
+M	fastapi/__init__.py
+@@d390f2e41fb508de416071d481937bc7be486589|2025-10-23
+
+M	fastapi/applications.py
+M	fastapi/background.py
+M	fastapi/datastructures.py
+M	fastapi/encoders.py
+M	fastapi/exceptions.py
+M	fastapi/openapi/docs.py
+M	fastapi/param_functions.py
+M	fastapi/routing.py
+M	fastapi/security/api_key.py
+M	fastapi/security/http.py
+M	fastapi/security/oauth2.py
+M	fastapi/security/open_id_connect_url.py
+@@cd40c5b40ffd8ba0c6a6a6c96bbf34ec1cf9c525|2025-10-23
+
+M	fastapi/__init__.py
+@@78c94c3f565b9b992d1eecafaeb0991e2b177d7c|2025-10-27
+
+M	fastapi/__init__.py
+@@6a657f360db5a666c75ba143e0d923ad05789b1d|2025-10-29
+
+M	fastapi/_compat/v2.py
+A	tests/test_no_schema_split.py
+M	tests/test_pydantic_v1_v2_multifile/test_multifile.py
+@@22ccca21fc13b7ac138e277490ec4d05b4f5094a|2025-10-29
+
+M	fastapi/__init__.py
+@@c144f9fbd356e7e378a6b42cff68cf4a4667111a|2025-10-30
+
+M	fastapi/dependencies/utils.py
+M	fastapi/params.py
+M	tests/test_params_repr.py
+@@bb88a0f94a9633b861f90f6752e397980a7cfea9|2025-10-30
+
+M	fastapi/dependencies/utils.py
+@@dcfb8b9dda7b8117141b89e84527b48f978e0b31|2025-10-30
+
+M	fastapi/dependencies/utils.py
+A	tests/test_dependency_paramless.py
+@@2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211|2025-10-30
+
+M	fastapi/__init__.py
+@@496de1816aa01a59c75a7dcd27fd3c6245fa255a|2025-10-31
+
+M	fastapi/dependencies/utils.py
+A	tests/test_top_level_security_scheme_in_openapi.py
+@@fad35ef43fdde74845b416cd2dc795ff489e9719|2025-10-31
+
+M	fastapi/__init__.py
+@@ac438b99342c859ae0e10f7064021125bd247bf5|2025-11-03
+
+A	docs_src/dependencies/tutorial008e.py
+A	docs_src/dependencies/tutorial008e_an.py
+A	docs_src/dependencies/tutorial008e_an_py39.py
+M	fastapi/dependencies/models.py
+M	fastapi/dependencies/utils.py
+M	fastapi/exceptions.py
+M	fastapi/param_functions.py
+M	fastapi/params.py
+M	fastapi/routing.py
+M	fastapi/types.py
+A	tests/test_dependency_yield_scope.py
+A	tests/test_dependency_yield_scope_websockets.py
+A	tests/test_tutorial/test_dependencies/test_tutorial008e.py
+@@4efae81a76b809998c12fc0f7e1c172f451cb304|2025-11-03
+
+M	fastapi/__init__.py
+@@282f372eda661c865fa1208bd0371bf47d190b2a|2025-11-08
+
+M	fastapi/dependencies/utils.py
+M	tests/test_dependency_yield_scope.py
+@@1c7e2540c22ba5e81250cc715d82db31e52a63d6|2025-11-08
+
+M	fastapi/__init__.py
+@@5d40dfbc9bc1df1c7801acc53857ec7a072b7697|2025-11-13
+
+M	fastapi/_compat/v2.py
+A	tests/test_schema_ref_pydantic_v2.py
+@@02e108d1663149faac4156dd23595cbdf74287c2|2025-11-13
+
+M	fastapi/__init__.py
+@@994d6cc912ecb160e1495132bcd347f4511708bc|2025-11-17
+
+M	scripts/docs.py
+@@df83eb7278edf036612dc1b4c33c02415123d6a7|2025-11-18
+
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+@@85701631a0241c5f02b4940734a5428f66abe167|2025-11-19
+
+M	fastapi/dependencies/utils.py
+M	fastapi/params.py
+A	tests/test_depends_hashable.py
+@@325fd16d32fd815633d6caf3d0d75aa7f30c51c9|2025-11-19
+
+M	fastapi/__init__.py
+@@be5a6311f5ad542f253f48ca95cd863026b67c05|2025-11-20
+
+M	scripts/docs.py
+@@32b375c5e445efb1efd129d825016bec8dbfb08a|2025-11-21
+
+M	scripts/docs.py
+@@4f3ff797361a7a1d953353d90fd809d54469267f|2025-11-23
+
+M	scripts/docs.py
+@@51ad909ffe9f5b2d5c9315554e75e39a8a2d725c|2025-11-24
+
+A	docs_src/authentication_error_status_code/tutorial001_an.py
+A	docs_src/authentication_error_status_code/tutorial001_an_py39.py
+M	docs_src/security/tutorial003.py
+M	docs_src/security/tutorial003_an.py
+M	docs_src/security/tutorial003_an_py310.py
+M	docs_src/security/tutorial003_an_py39.py
+M	docs_src/security/tutorial003_py310.py
+M	fastapi/security/api_key.py
+M	fastapi/security/http.py
+M	fastapi/security/oauth2.py
+M	fastapi/security/open_id_connect_url.py
+M	tests/test_security_api_key_cookie.py
+M	tests/test_security_api_key_cookie_description.py
+M	tests/test_security_api_key_header.py
+M	tests/test_security_api_key_header_description.py
+M	tests/test_security_api_key_query.py
+M	tests/test_security_api_key_query_description.py
+M	tests/test_security_http_base.py
+M	tests/test_security_http_base_description.py
+M	tests/test_security_http_basic_optional.py
+M	tests/test_security_http_basic_realm.py
+M	tests/test_security_http_basic_realm_description.py
+M	tests/test_security_http_bearer.py
+M	tests/test_security_http_bearer_description.py
+M	tests/test_security_http_digest.py
+M	tests/test_security_http_digest_description.py
+M	tests/test_security_oauth2.py
+M	tests/test_security_openid_connect.py
+M	tests/test_security_openid_connect_description.py
+M	tests/test_top_level_security_scheme_in_openapi.py
+A	tests/test_tutorial/test_authentication_error_status_code/__init__.py
+A	tests/test_tutorial/test_authentication_error_status_code/test_tutorial001.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial006.py
+@@5b0625df96e4ea11b54fcb2a76f21f7ad94764fe|2025-11-24
+
+M	fastapi/__init__.py
+@@378ad688b7e57efb190506b3b36be65eb8ad5e6f|2025-11-30
+
+M	fastapi/dependencies/utils.py
+A	tests/test_security_scopes_dont_propagate.py
+@@63d7a2b9978258d13dfc22664e60fc2110d30e20|2025-11-30
+
+M	fastapi/__init__.py
+@@7fbd30460f480e90faf321b9158bffb5116000d5|2025-11-30
+
+M	fastapi/dependencies/models.py
+M	fastapi/dependencies/utils.py
+A	tests/test_security_scopes.py
+A	tests/test_security_scopes_sub_dependency.py
+@@f2bab952678f301349c9805dd576af9425a95953|2025-11-30
+
+M	fastapi/__init__.py
+@@20f40b29c0241fc73d82857ab456ef6fda15659f|2025-12-02
+
+M	fastapi/encoders.py
+M	tests/test_jsonable_encoder.py
+@@bf322d0e94abf67fc407abb26c9718c3ac73d2d4|2025-12-02
+
+M	tests/test_fastapi_cli.py
+@@8f99a2b7347aeaff09ca3f06eaecf52a786ef2dc|2025-12-02
+
+M	fastapi/_compat/v2.py
+A	tests/test_schema_compat_pydantic_v2.py
+@@c3373205d03af626631b12ad91f26e77e6ddfd49|2025-12-02
+
+M	fastapi/__init__.py
+@@d68c066246c9a70f179ca165614dac19b8c8beeb|2025-12-02
+
+M	fastapi/dependencies/utils.py
+A	tests/test_form_default.py
+@@6cf40df24d1d199fd25d034fc87fcae284fc23a2|2025-12-02
+
+M	fastapi/dependencies/utils.py
+M	tests/test_forms_single_model.py
+@@de5bec637c6af5126382c1e604514964ba9e5093|2025-12-02
+
+M	fastapi/dependencies/utils.py
+A	tests/test_query_cookie_header_model_extra_params.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial003.py
+@@cb3792d39e1004947419a2a06b5764894730892d|2025-12-02
+
+M	fastapi/utils.py
+@@3c54a8f07b70cdd40e3d81ea319e9fcccd2481d2|2025-12-02
+
+M	fastapi/__init__.py
+@@0f613d9051ce8a84b19c3786647a6d0cfc7973f6|2025-12-02
+
+M	fastapi/_compat/v2.py
+M	tests/test_compat.py
+A	tests/test_optional_file_list.py
+@@015b4fae9ce949ce46b285dabce7aa050b370eba|2025-12-02
+
+M	fastapi/dependencies/utils.py
+A	tests/test_request_param_model_by_alias.py
+@@c516c9904bfd07a5b48aaac205740bc20e8ec21e|2025-12-02
+
+M	fastapi/__init__.py
+@@dcf0299195c7182b0b0f9d07118a157a05490b8d|2025-12-02
+
+M	fastapi/applications.py
+@@f95a174288c07182905b6742b973e6e174dac598|2025-12-02
+
+M	fastapi/_compat/v2.py
+M	tests/test_computed_fields.py
+@@4976568fc7cb7501729d8f84d946cde1e91299cd|2025-12-02
+
+M	fastapi/__init__.py
+@@73c411e1b92a1659fef76655562e6d2f28be064e|2025-12-02
+
+M	fastapi/dependencies/models.py
+A	tests/test_dependency_wrapped.py
+@@247ef32e790ef296d8febc3fbc639849ff24b1a5|2025-12-02
+
+M	fastapi/routing.py
+@@a79ae3d66fb093adfe9f8d15a53af74b49947562|2025-12-02
+
+M	fastapi/routing.py
+@@80d69ae0bb393c728c61c41086b770237b7b676c|2025-12-02
+
+M	fastapi/_compat/v2.py
+M	tests/test_compat.py
+@@1c1e584abd5cb98920bf22966f7a8b79d3ec64be|2025-12-02
+
+M	fastapi/dependencies/utils.py
+A	tests/forward_reference_type.py
+A	tests/test_wrapped_method_forward_reference.py
+@@982448661630e2f412f18a192eed29d0da4a8fb1|2025-12-03
+
+M	fastapi/dependencies/models.py
+A	tests/test_dependency_partial.py
+@@c57ac7bdf3613798c94caceff562a41fa16d4a2d|2025-12-02
+
+M	fastapi/__init__.py
+@@bba4d4c95e0de8fc9c99f88c269909d37d64d494|2025-12-03
+
+M	fastapi/dependencies/models.py
+M	fastapi/dependencies/utils.py
+M	tests/test_dependency_wrapped.py
+@@811fa898752e7f5697733a2958ff79ad8dfb5276|2025-12-04
+
+M	fastapi/__init__.py
+@@861598b4e30a7a7297aee803097f77431f799ea5|2025-12-04
+
+M	fastapi/dependencies/utils.py
+A	tests/test_stringified_annotations_simple.py
+@@603df6e36f59cc4a3e189f506b8f36d1e816c3ac|2025-12-04
+
+M	fastapi/__init__.py
+@@0ec4bafca204c92dca903437e78514246fe14eac|2025-12-04
+
+M	fastapi/openapi/utils.py
+A	tests/test_security_oauth2_authorization_code_bearer_scopes_openapi.py
+@@eb1d50479ba0ac873e4ffa08a824b1d822ca3a17|2025-12-04
+
+M	fastapi/__init__.py
+@@0b5fa563cdfb887e4145d8419ae91b6a40905349|2025-12-04
+
+M	fastapi/dependencies/models.py
+M	fastapi/dependencies/utils.py
+M	fastapi/openapi/utils.py
+M	tests/test_security_oauth2_authorization_code_bearer_scopes_openapi.py
+A	tests/test_security_oauth2_authorization_code_bearer_scopes_openapi_simple.py
+@@f0dd1046a688935ffd23666b3d4164b838a4d8fe|2025-12-04
+
+M	fastapi/__init__.py
+@@812a1926f06391b22b081fdb11fe7528e3b91293|2025-12-05
+
+M	fastapi/_compat/v2.py
+M	tests/test_openapi_separate_input_output_schemas.py
+@@da0ffab0b260475499294d3dc767409d7bca5c34|2025-12-05
+
+M	fastapi/dependencies/models.py
+M	tests/test_dependency_class.py
+@@08b09e5236e315b6f10265ed229f130d4befb4ea|2025-12-05
+
+M	fastapi/__init__.py
+@@e1117f75505bbdb2d42321a009dbf26c9c2b8b6d|2025-12-06
+
+M	fastapi/exceptions.py
+M	fastapi/routing.py
+A	tests/test_validation_error_context.py
+@@5b6245666b8a499d2551caff7567056ef7f881b2|2025-12-06
+
+M	scripts/mkdocs_hooks.py
+@@b5ca13249e3f2002c70c3f2de528a128af2008f7|2025-12-06
+
+M	fastapi/__init__.py
+@@8cedb742cb59f72a752bb0a6b4f73c02aeb15bf6|2025-12-09
+
+A	tests/test_pydanticv2_dataclasses_uuid_stringified_annotations.py
+@@9475024640f2e204944c5aa2cd9c67a8826189d9|2025-12-10
+
+A	docs_src/additional_responses/tutorial002_py310.py
+A	docs_src/additional_responses/tutorial004_py310.py
+A	docs_src/custom_request_and_route/tutorial001_an.py
+A	docs_src/custom_request_and_route/tutorial001_an_py310.py
+A	docs_src/custom_request_and_route/tutorial001_an_py39.py
+A	docs_src/custom_request_and_route/tutorial001_py310.py
+A	docs_src/custom_request_and_route/tutorial001_py39.py
+A	docs_src/custom_request_and_route/tutorial002_an.py
+A	docs_src/custom_request_and_route/tutorial002_an_py310.py
+A	docs_src/custom_request_and_route/tutorial002_an_py39.py
+A	docs_src/custom_request_and_route/tutorial002_py310.py
+A	docs_src/custom_request_and_route/tutorial002_py39.py
+A	docs_src/custom_request_and_route/tutorial003_py310.py
+A	docs_src/dataclasses/tutorial001_py310.py
+A	docs_src/dataclasses/tutorial002_py310.py
+A	docs_src/dataclasses/tutorial002_py39.py
+A	docs_src/dataclasses/tutorial003_py310.py
+A	docs_src/dataclasses/tutorial003_py39.py
+A	docs_src/openapi_callbacks/tutorial001_py310.py
+A	docs_src/path_operation_advanced_configuration/tutorial004_py310.py
+A	docs_src/path_operation_advanced_configuration/tutorial004_py39.py
+A	docs_src/path_operation_advanced_configuration/tutorial007_pv1_py39.py
+A	docs_src/path_operation_advanced_configuration/tutorial007_py39.py
+A	docs_src/response_directly/tutorial001_py310.py
+M	docs_src/settings/app03/config.py
+A	docs_src/settings/app03/config_pv1.py
+M	docs_src/settings/app03_an/main.py
+M	docs_src/settings/app03_an_py39/config.py
+A	docs_src/settings/app03_an_py39/config_pv1.py
+M	docs_src/settings/app03_an_py39/main.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial002.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial004.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial001.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial002.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial003.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial002.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial003.py
+M	tests/test_tutorial/test_openapi_callbacks/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial004.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007_pv1.py
+A	tests/test_tutorial/test_response_directly/__init__.py
+A	tests/test_tutorial/test_response_directly/test_tutorial001.py
+M	tests/test_tutorial/test_settings/test_app02.py
+A	tests/test_tutorial/test_settings/test_app03.py
+A	tests/test_tutorial/test_using_request_directly/__init__.py
+A	tests/test_tutorial/test_using_request_directly/test_tutorial001.py
+M	tests/test_tutorial/test_websockets/test_tutorial003.py
+D	tests/test_tutorial/test_websockets/test_tutorial003_py39.py
+@@42b250d14dd42d3c0c24dd085fa53878172a985f|2025-12-10
+
+M	fastapi/_compat/v2.py
+A	tests/test_arbitrary_types.py
+@@60699f306b67dc1f4918ebea17f04d7a48cda645|2025-12-10
+
+M	fastapi/__init__.py
+@@7ba042e069ad424a584a37f1db03887798d9af80|2025-12-10
+
+M	fastapi/dependencies/utils.py
+A	tests/test_stringified_annotation_dependency.py
+@@7b0b915749582206025f306924e6a7bf86041a13|2025-12-10
+
+M	fastapi/__init__.py
+@@cd9d093f603b81f34eb2751e9ca4522089fa9696|2025-12-10
+
+M	docs_src/handling_errors/tutorial004.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial004.py
+@@6c54bcefd3c37c8656e909980af00f86acea99c3|2025-12-11
+
+A	tests/test_request_params/__init__.py
+A	tests/test_request_params/test_body/__init__.py
+A	tests/test_request_params/test_body/test_list.py
+A	tests/test_request_params/test_body/test_optional_list.py
+A	tests/test_request_params/test_body/test_optional_str.py
+A	tests/test_request_params/test_body/test_required_str.py
+A	tests/test_request_params/test_body/utils.py
+A	tests/test_request_params/test_cookie/__init__.py
+A	tests/test_request_params/test_cookie/test_list.py
+A	tests/test_request_params/test_cookie/test_optional_list.py
+A	tests/test_request_params/test_cookie/test_optional_str.py
+A	tests/test_request_params/test_cookie/test_required_str.py
+A	tests/test_request_params/test_file/__init__.py
+A	tests/test_request_params/test_file/test_list.py
+A	tests/test_request_params/test_file/test_optional.py
+A	tests/test_request_params/test_file/test_optional_list.py
+A	tests/test_request_params/test_file/test_required.py
+A	tests/test_request_params/test_file/utils.py
+A	tests/test_request_params/test_form/__init__.py
+A	tests/test_request_params/test_form/test_list.py
+A	tests/test_request_params/test_form/test_optional_list.py
+A	tests/test_request_params/test_form/test_optional_str.py
+A	tests/test_request_params/test_form/test_required_str.py
+A	tests/test_request_params/test_form/utils.py
+A	tests/test_request_params/test_header/__init__.py
+A	tests/test_request_params/test_header/test_list.py
+A	tests/test_request_params/test_header/test_optional_list.py
+A	tests/test_request_params/test_header/test_optional_str.py
+A	tests/test_request_params/test_header/test_required_str.py
+A	tests/test_request_params/test_path/__init__.py
+A	tests/test_request_params/test_path/test_list.py
+A	tests/test_request_params/test_path/test_optional_list.py
+A	tests/test_request_params/test_path/test_optional_str.py
+A	tests/test_request_params/test_path/test_required_str.py
+A	tests/test_request_params/test_query/__init__.py
+A	tests/test_request_params/test_query/test_list.py
+A	tests/test_request_params/test_query/test_optional_list.py
+A	tests/test_request_params/test_query/test_optional_str.py
+A	tests/test_request_params/test_query/test_required_str.py
+@@c0556ac3a50420d0ba298b5641517c61f3c1c2c4|2025-12-12
+
+M	fastapi/_compat/v2.py
+A	tests/test_union_body_discriminator_annotated.py
+@@3fe6522aaed4d36d6a38175a4a8137ee0fc62451|2025-12-12
+
+M	fastapi/__init__.py
+@@d86c47477e4d91b5e1f07973b3437908558a8b4b|2025-12-12
+
+M	fastapi/_compat/v2.py
+M	fastapi/dependencies/utils.py
+M	fastapi/openapi/utils.py
+M	fastapi/params.py
+M	tests/test_request_params/test_body/test_list.py
+M	tests/test_request_params/test_body/test_optional_list.py
+M	tests/test_request_params/test_body/test_optional_str.py
+M	tests/test_request_params/test_body/test_required_str.py
+M	tests/test_request_params/test_cookie/test_optional_str.py
+M	tests/test_request_params/test_cookie/test_required_str.py
+M	tests/test_request_params/test_file/test_list.py
+M	tests/test_request_params/test_file/test_optional.py
+M	tests/test_request_params/test_file/test_optional_list.py
+M	tests/test_request_params/test_file/test_required.py
+M	tests/test_request_params/test_form/test_list.py
+M	tests/test_request_params/test_form/test_optional_list.py
+M	tests/test_request_params/test_form/test_optional_str.py
+M	tests/test_request_params/test_form/test_required_str.py
+M	tests/test_request_params/test_header/test_list.py
+M	tests/test_request_params/test_header/test_optional_list.py
+M	tests/test_request_params/test_header/test_optional_str.py
+M	tests/test_request_params/test_header/test_required_str.py
+M	tests/test_request_params/test_path/test_required_str.py
+M	tests/test_request_params/test_query/test_list.py
+M	tests/test_request_params/test_query/test_optional_list.py
+M	tests/test_request_params/test_query/test_optional_str.py
+M	tests/test_request_params/test_query/test_required_str.py
+@@b1d9769f97295a238df8c2d318ad65dd6a40c6ff|2025-12-12
+
+M	fastapi/__init__.py
+@@c54834838628966ac14c45e2a57c31383e0c8a9f|2025-12-16
+
+M	scripts/contributors.py
+M	scripts/people.py
+M	scripts/sponsors.py
+M	scripts/topic_repos.py
+M	scripts/translate.py
+@@2e7aaea52483dbc5af3c61b6b6ec146e2a7efc01|2025-12-16
+
+M	scripts/translate.py
+@@5da1cb07927575ca3fa036f82fd220ca84510106|2025-12-16
+
+M	scripts/translate.py
+@@58bc4a15ac46abffcb0aea1481996337cd5a58e3|2025-12-16
+
+M	scripts/docs.py
+@@ed5c5bef5e085260473c8a46c3ab92ebd17aacfd|2025-12-17
+
+M	scripts/docs.py
+@@ed97d9dc0c23651eaef1181ac530a6992f5059c2|2025-12-17
+
+R100	docs_src/additional_responses/tutorial001.py	docs_src/additional_responses/tutorial001_py39.py
+R100	docs_src/additional_responses/tutorial002.py	docs_src/additional_responses/tutorial002_py39.py
+R100	docs_src/additional_responses/tutorial003.py	docs_src/additional_responses/tutorial003_py39.py
+R100	docs_src/additional_responses/tutorial004.py	docs_src/additional_responses/tutorial004_py39.py
+D	docs_src/additional_status_codes/tutorial001_an.py
+R100	docs_src/additional_status_codes/tutorial001.py	docs_src/additional_status_codes/tutorial001_py39.py
+R100	docs_src/advanced_middleware/tutorial001.py	docs_src/advanced_middleware/tutorial001_py39.py
+R100	docs_src/advanced_middleware/tutorial002.py	docs_src/advanced_middleware/tutorial002_py39.py
+R100	docs_src/advanced_middleware/tutorial003.py	docs_src/advanced_middleware/tutorial003_py39.py
+R100	docs_src/app_testing/app_b/__init__.py	docs_src/app_testing/app_a_py39/__init__.py
+R100	docs_src/app_testing/main.py	docs_src/app_testing/app_a_py39/main.py
+R100	docs_src/app_testing/test_main.py	docs_src/app_testing/app_a_py39/test_main.py
+D	docs_src/app_testing/app_b_an/main.py
+D	docs_src/app_testing/app_b_an/test_main.py
+R100	docs_src/app_testing/app_b_an/__init__.py	docs_src/app_testing/app_b_py39/__init__.py
+R100	docs_src/app_testing/app_b/main.py	docs_src/app_testing/app_b_py39/main.py
+R100	docs_src/app_testing/app_b/test_main.py	docs_src/app_testing/app_b_py39/test_main.py
+R100	docs_src/app_testing/tutorial001.py	docs_src/app_testing/tutorial001_py39.py
+R100	docs_src/app_testing/tutorial002.py	docs_src/app_testing/tutorial002_py39.py
+R100	docs_src/app_testing/tutorial003.py	docs_src/app_testing/tutorial003_py39.py
+R100	docs_src/app_testing/tutorial004.py	docs_src/app_testing/tutorial004_py39.py
+R100	docs_src/bigger_applications/app/__init__.py	docs_src/async_tests/app_a_py39/__init__.py
+R100	docs_src/async_tests/main.py	docs_src/async_tests/app_a_py39/main.py
+R100	docs_src/async_tests/test_main.py	docs_src/async_tests/app_a_py39/test_main.py
+D	docs_src/authentication_error_status_code/tutorial001_an.py
+R100	docs_src/background_tasks/tutorial001.py	docs_src/background_tasks/tutorial001_py39.py
+D	docs_src/background_tasks/tutorial002_an.py
+R100	docs_src/background_tasks/tutorial002.py	docs_src/background_tasks/tutorial002_py39.py
+R100	docs_src/behind_a_proxy/tutorial001_01.py	docs_src/behind_a_proxy/tutorial001_01_py39.py
+R100	docs_src/behind_a_proxy/tutorial001.py	docs_src/behind_a_proxy/tutorial001_py39.py
+R100	docs_src/behind_a_proxy/tutorial002.py	docs_src/behind_a_proxy/tutorial002_py39.py
+R100	docs_src/behind_a_proxy/tutorial003.py	docs_src/behind_a_proxy/tutorial003_py39.py
+R100	docs_src/behind_a_proxy/tutorial004.py	docs_src/behind_a_proxy/tutorial004_py39.py
+D	docs_src/bigger_applications/app_an/dependencies.py
+D	docs_src/bigger_applications/app_an/internal/admin.py
+D	docs_src/bigger_applications/app_an/main.py
+D	docs_src/bigger_applications/app_an/routers/items.py
+D	docs_src/bigger_applications/app_an/routers/users.py
+R100	docs_src/bigger_applications/app/internal/__init__.py	docs_src/bigger_applications/app_py39/__init__.py
+R100	docs_src/bigger_applications/app/dependencies.py	docs_src/bigger_applications/app_py39/dependencies.py
+R100	docs_src/bigger_applications/app/routers/__init__.py	docs_src/bigger_applications/app_py39/internal/__init__.py
+R100	docs_src/bigger_applications/app/internal/admin.py	docs_src/bigger_applications/app_py39/internal/admin.py
+R100	docs_src/bigger_applications/app/main.py	docs_src/bigger_applications/app_py39/main.py
+R100	docs_src/bigger_applications/app_an/__init__.py	docs_src/bigger_applications/app_py39/routers/__init__.py
+R100	docs_src/bigger_applications/app/routers/items.py	docs_src/bigger_applications/app_py39/routers/items.py
+R100	docs_src/bigger_applications/app/routers/users.py	docs_src/bigger_applications/app_py39/routers/users.py
+R100	docs_src/body/tutorial001.py	docs_src/body/tutorial001_py39.py
+R100	docs_src/body/tutorial002.py	docs_src/body/tutorial002_py39.py
+R100	docs_src/body/tutorial003.py	docs_src/body/tutorial003_py39.py
+R100	docs_src/body/tutorial004.py	docs_src/body/tutorial004_py39.py
+D	docs_src/body_fields/tutorial001_an.py
+R100	docs_src/body_fields/tutorial001.py	docs_src/body_fields/tutorial001_py39.py
+D	docs_src/body_multiple_params/tutorial001_an.py
+R100	docs_src/body_multiple_params/tutorial001.py	docs_src/body_multiple_params/tutorial001_py39.py
+R100	docs_src/body_multiple_params/tutorial002.py	docs_src/body_multiple_params/tutorial002_py39.py
+D	docs_src/body_multiple_params/tutorial003_an.py
+R100	docs_src/body_multiple_params/tutorial003.py	docs_src/body_multiple_params/tutorial003_py39.py
+D	docs_src/body_multiple_params/tutorial004_an.py
+R100	docs_src/body_multiple_params/tutorial004.py	docs_src/body_multiple_params/tutorial004_py39.py
+D	docs_src/body_multiple_params/tutorial005_an.py
+R100	docs_src/body_multiple_params/tutorial005.py	docs_src/body_multiple_params/tutorial005_py39.py
+R100	docs_src/body_nested_models/tutorial001.py	docs_src/body_nested_models/tutorial001_py39.py
+D	docs_src/body_nested_models/tutorial002.py
+D	docs_src/body_nested_models/tutorial003.py
+D	docs_src/body_nested_models/tutorial004.py
+D	docs_src/body_nested_models/tutorial005.py
+D	docs_src/body_nested_models/tutorial006.py
+D	docs_src/body_nested_models/tutorial007.py
+D	docs_src/body_nested_models/tutorial008.py
+D	docs_src/body_nested_models/tutorial009.py
+D	docs_src/body_updates/tutorial001.py
+D	docs_src/body_updates/tutorial002.py
+R100	docs_src/conditional_openapi/tutorial001.py	docs_src/conditional_openapi/tutorial001_py39.py
+R100	docs_src/configure_swagger_ui/tutorial001.py	docs_src/configure_swagger_ui/tutorial001_py39.py
+R100	docs_src/configure_swagger_ui/tutorial002.py	docs_src/configure_swagger_ui/tutorial002_py39.py
+R100	docs_src/configure_swagger_ui/tutorial003.py	docs_src/configure_swagger_ui/tutorial003_py39.py
+D	docs_src/cookie_param_models/tutorial001_an.py
+R100	docs_src/cookie_param_models/tutorial001.py	docs_src/cookie_param_models/tutorial001_py39.py
+D	docs_src/cookie_param_models/tutorial002_an.py
+D	docs_src/cookie_param_models/tutorial002_pv1_an.py
+R100	docs_src/cookie_param_models/tutorial002_pv1.py	docs_src/cookie_param_models/tutorial002_pv1_py39.py
+R100	docs_src/cookie_param_models/tutorial002.py	docs_src/cookie_param_models/tutorial002_py39.py
+D	docs_src/cookie_params/tutorial001_an.py
+R100	docs_src/cookie_params/tutorial001.py	docs_src/cookie_params/tutorial001_py39.py
+R100	docs_src/cors/tutorial001.py	docs_src/cors/tutorial001_py39.py
+R100	docs_src/custom_docs_ui/tutorial001.py	docs_src/custom_docs_ui/tutorial001_py39.py
+R100	docs_src/custom_docs_ui/tutorial002.py	docs_src/custom_docs_ui/tutorial002_py39.py
+D	docs_src/custom_request_and_route/tutorial001.py
+D	docs_src/custom_request_and_route/tutorial001_an.py
+D	docs_src/custom_request_and_route/tutorial002.py
+D	docs_src/custom_request_and_route/tutorial002_an.py
+R100	docs_src/custom_request_and_route/tutorial003.py	docs_src/custom_request_and_route/tutorial003_py39.py
+R100	docs_src/custom_response/tutorial001.py	docs_src/custom_response/tutorial001_py39.py
+R100	docs_src/custom_response/tutorial001b.py	docs_src/custom_response/tutorial001b_py39.py
+R100	docs_src/custom_response/tutorial002.py	docs_src/custom_response/tutorial002_py39.py
+R100	docs_src/custom_response/tutorial003.py	docs_src/custom_response/tutorial003_py39.py
+R100	docs_src/custom_response/tutorial004.py	docs_src/custom_response/tutorial004_py39.py
+R100	docs_src/custom_response/tutorial005.py	docs_src/custom_response/tutorial005_py39.py
+R100	docs_src/custom_response/tutorial006.py	docs_src/custom_response/tutorial006_py39.py
+R100	docs_src/custom_response/tutorial006b.py	docs_src/custom_response/tutorial006b_py39.py
+R100	docs_src/custom_response/tutorial006c.py	docs_src/custom_response/tutorial006c_py39.py
+R100	docs_src/custom_response/tutorial007.py	docs_src/custom_response/tutorial007_py39.py
+R100	docs_src/custom_response/tutorial008.py	docs_src/custom_response/tutorial008_py39.py
+R100	docs_src/custom_response/tutorial009.py	docs_src/custom_response/tutorial009_py39.py
+R100	docs_src/custom_response/tutorial009b.py	docs_src/custom_response/tutorial009b_py39.py
+R100	docs_src/custom_response/tutorial009c.py	docs_src/custom_response/tutorial009c_py39.py
+R100	docs_src/custom_response/tutorial010.py	docs_src/custom_response/tutorial010_py39.py
+R100	docs_src/dataclasses/tutorial001.py	docs_src/dataclasses/tutorial001_py39.py
+D	docs_src/dataclasses/tutorial002.py
+D	docs_src/dataclasses/tutorial003.py
+R100	docs_src/debugging/tutorial001.py	docs_src/debugging/tutorial001_py39.py
+D	docs_src/dependencies/tutorial001_02_an.py
+D	docs_src/dependencies/tutorial001_an.py
+R100	docs_src/dependencies/tutorial001.py	docs_src/dependencies/tutorial001_py39.py
+D	docs_src/dependencies/tutorial002_an.py
+R100	docs_src/dependencies/tutorial002.py	docs_src/dependencies/tutorial002_py39.py
+D	docs_src/dependencies/tutorial003_an.py
+R100	docs_src/dependencies/tutorial003.py	docs_src/dependencies/tutorial003_py39.py
+D	docs_src/dependencies/tutorial004_an.py
+R100	docs_src/dependencies/tutorial004.py	docs_src/dependencies/tutorial004_py39.py
+D	docs_src/dependencies/tutorial005_an.py
+R100	docs_src/dependencies/tutorial005.py	docs_src/dependencies/tutorial005_py39.py
+D	docs_src/dependencies/tutorial006_an.py
+R100	docs_src/dependencies/tutorial006.py	docs_src/dependencies/tutorial006_py39.py
+R100	docs_src/dependencies/tutorial007.py	docs_src/dependencies/tutorial007_py39.py
+D	docs_src/dependencies/tutorial008_an.py
+R100	docs_src/dependencies/tutorial008.py	docs_src/dependencies/tutorial008_py39.py
+D	docs_src/dependencies/tutorial008b_an.py
+R100	docs_src/dependencies/tutorial008b.py	docs_src/dependencies/tutorial008b_py39.py
+D	docs_src/dependencies/tutorial008c_an.py
+R100	docs_src/dependencies/tutorial008c.py	docs_src/dependencies/tutorial008c_py39.py
+D	docs_src/dependencies/tutorial008d_an.py
+R100	docs_src/dependencies/tutorial008d.py	docs_src/dependencies/tutorial008d_py39.py
+D	docs_src/dependencies/tutorial008e_an.py
+R100	docs_src/dependencies/tutorial008e.py	docs_src/dependencies/tutorial008e_py39.py
+D	docs_src/dependencies/tutorial009.py
+R100	docs_src/dependencies/tutorial010.py	docs_src/dependencies/tutorial010_py39.py
+D	docs_src/dependencies/tutorial011_an.py
+R100	docs_src/dependencies/tutorial011.py	docs_src/dependencies/tutorial011_py39.py
+D	docs_src/dependencies/tutorial012_an.py
+M	docs_src/dependencies/tutorial012_an_py39.py
+R100	docs_src/dependencies/tutorial012.py	docs_src/dependencies/tutorial012_py39.py
+D	docs_src/dependency_testing/tutorial001_an.py
+R100	docs_src/dependency_testing/tutorial001.py	docs_src/dependency_testing/tutorial001_py39.py
+R100	docs_src/encoder/tutorial001.py	docs_src/encoder/tutorial001_py39.py
+R100	docs_src/events/tutorial001.py	docs_src/events/tutorial001_py39.py
+R100	docs_src/events/tutorial002.py	docs_src/events/tutorial002_py39.py
+R100	docs_src/events/tutorial003.py	docs_src/events/tutorial003_py39.py
+R100	docs_src/extending_openapi/tutorial001.py	docs_src/extending_openapi/tutorial001_py39.py
+D	docs_src/extra_data_types/tutorial001_an.py
+R100	docs_src/extra_data_types/tutorial001.py	docs_src/extra_data_types/tutorial001_py39.py
+R100	docs_src/extra_models/tutorial001.py	docs_src/extra_models/tutorial001_py39.py
+R100	docs_src/extra_models/tutorial002.py	docs_src/extra_models/tutorial002_py39.py
+R100	docs_src/extra_models/tutorial003.py	docs_src/extra_models/tutorial003_py39.py
+D	docs_src/extra_models/tutorial004.py
+D	docs_src/extra_models/tutorial005.py
+R100	docs_src/first_steps/tutorial001.py	docs_src/first_steps/tutorial001_py39.py
+D	docs_src/first_steps/tutorial002.py
+R100	docs_src/first_steps/tutorial003.py	docs_src/first_steps/tutorial003_py39.py
+D	docs_src/generate_clients/tutorial001.py
+D	docs_src/generate_clients/tutorial002.py
+D	docs_src/generate_clients/tutorial003.py
+R100	docs_src/generate_clients/tutorial004.py	docs_src/generate_clients/tutorial004_py39.py
+R100	docs_src/graphql/tutorial001.py	docs_src/graphql/tutorial001_py39.py
+R100	docs_src/handling_errors/tutorial001.py	docs_src/handling_errors/tutorial001_py39.py
+R100	docs_src/handling_errors/tutorial002.py	docs_src/handling_errors/tutorial002_py39.py
+R100	docs_src/handling_errors/tutorial003.py	docs_src/handling_errors/tutorial003_py39.py
+R100	docs_src/handling_errors/tutorial004.py	docs_src/handling_errors/tutorial004_py39.py
+R100	docs_src/handling_errors/tutorial005.py	docs_src/handling_errors/tutorial005_py39.py
+R100	docs_src/handling_errors/tutorial006.py	docs_src/handling_errors/tutorial006_py39.py
+D	docs_src/header_param_models/tutorial001.py
+D	docs_src/header_param_models/tutorial001_an.py
+D	docs_src/header_param_models/tutorial002.py
+D	docs_src/header_param_models/tutorial002_an.py
+D	docs_src/header_param_models/tutorial002_pv1.py
+D	docs_src/header_param_models/tutorial002_pv1_an.py
+D	docs_src/header_param_models/tutorial003.py
+D	docs_src/header_param_models/tutorial003_an.py
+D	docs_src/header_params/tutorial001_an.py
+R100	docs_src/header_params/tutorial001.py	docs_src/header_params/tutorial001_py39.py
+D	docs_src/header_params/tutorial002_an.py
+R100	docs_src/header_params/tutorial002.py	docs_src/header_params/tutorial002_py39.py
+D	docs_src/header_params/tutorial003.py
+D	docs_src/header_params/tutorial003_an.py
+R100	docs_src/metadata/tutorial001_1.py	docs_src/metadata/tutorial001_1_py39.py
+R100	docs_src/metadata/tutorial001.py	docs_src/metadata/tutorial001_py39.py
+R100	docs_src/metadata/tutorial002.py	docs_src/metadata/tutorial002_py39.py
+R100	docs_src/metadata/tutorial003.py	docs_src/metadata/tutorial003_py39.py
+R100	docs_src/metadata/tutorial004.py	docs_src/metadata/tutorial004_py39.py
+R100	docs_src/middleware/tutorial001.py	docs_src/middleware/tutorial001_py39.py
+R100	docs_src/openapi_callbacks/tutorial001.py	docs_src/openapi_callbacks/tutorial001_py39.py
+R100	docs_src/openapi_webhooks/tutorial001.py	docs_src/openapi_webhooks/tutorial001_py39.py
+R100	docs_src/path_operation_advanced_configuration/tutorial001.py	docs_src/path_operation_advanced_configuration/tutorial001_py39.py
+R100	docs_src/path_operation_advanced_configuration/tutorial002.py	docs_src/path_operation_advanced_configuration/tutorial002_py39.py
+R100	docs_src/path_operation_advanced_configuration/tutorial003.py	docs_src/path_operation_advanced_configuration/tutorial003_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial004.py
+R100	docs_src/path_operation_advanced_configuration/tutorial005.py	docs_src/path_operation_advanced_configuration/tutorial005_py39.py
+R100	docs_src/path_operation_advanced_configuration/tutorial006.py	docs_src/path_operation_advanced_configuration/tutorial006_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial007.py
+D	docs_src/path_operation_advanced_configuration/tutorial007_pv1.py
+D	docs_src/path_operation_configuration/tutorial001.py
+D	docs_src/path_operation_configuration/tutorial002.py
+R100	docs_src/path_operation_configuration/tutorial002b.py	docs_src/path_operation_configuration/tutorial002b_py39.py
+D	docs_src/path_operation_configuration/tutorial003.py
+D	docs_src/path_operation_configuration/tutorial004.py
+D	docs_src/path_operation_configuration/tutorial005.py
+R100	docs_src/path_operation_configuration/tutorial006.py	docs_src/path_operation_configuration/tutorial006_py39.py
+R100	docs_src/path_params/tutorial001.py	docs_src/path_params/tutorial001_py39.py
+R100	docs_src/path_params/tutorial002.py	docs_src/path_params/tutorial002_py39.py
+R100	docs_src/path_params/tutorial003.py	docs_src/path_params/tutorial003_py39.py
+R100	docs_src/path_params/tutorial003b.py	docs_src/path_params/tutorial003b_py39.py
+R100	docs_src/path_params/tutorial004.py	docs_src/path_params/tutorial004_py39.py
+R100	docs_src/path_params/tutorial005.py	docs_src/path_params/tutorial005_py39.py
+D	docs_src/path_params_numeric_validations/tutorial001_an.py
+R100	docs_src/path_params_numeric_validations/tutorial001.py	docs_src/path_params_numeric_validations/tutorial001_py39.py
+D	docs_src/path_params_numeric_validations/tutorial002_an.py
+R100	docs_src/path_params_numeric_validations/tutorial002.py	docs_src/path_params_numeric_validations/tutorial002_py39.py
+D	docs_src/path_params_numeric_validations/tutorial003_an.py
+R100	docs_src/path_params_numeric_validations/tutorial003.py	docs_src/path_params_numeric_validations/tutorial003_py39.py
+D	docs_src/path_params_numeric_validations/tutorial004_an.py
+R100	docs_src/path_params_numeric_validations/tutorial004.py	docs_src/path_params_numeric_validations/tutorial004_py39.py
+D	docs_src/path_params_numeric_validations/tutorial005_an.py
+R100	docs_src/path_params_numeric_validations/tutorial005.py	docs_src/path_params_numeric_validations/tutorial005_py39.py
+D	docs_src/path_params_numeric_validations/tutorial006_an.py
+R100	docs_src/path_params_numeric_validations/tutorial006.py	docs_src/path_params_numeric_validations/tutorial006_py39.py
+R100	docs_src/pydantic_v1_in_v2/tutorial001_an.py	docs_src/pydantic_v1_in_v2/tutorial001_an_py39.py
+R100	docs_src/pydantic_v1_in_v2/tutorial002_an.py	docs_src/pydantic_v1_in_v2/tutorial002_an_py39.py
+R100	docs_src/pydantic_v1_in_v2/tutorial003_an.py	docs_src/pydantic_v1_in_v2/tutorial003_an_py39.py
+D	docs_src/pydantic_v1_in_v2/tutorial004_an.py
+R100	docs_src/python_types/tutorial001.py	docs_src/python_types/tutorial001_py39.py
+R100	docs_src/python_types/tutorial002.py	docs_src/python_types/tutorial002_py39.py
+R100	docs_src/python_types/tutorial003.py	docs_src/python_types/tutorial003_py39.py
+R100	docs_src/python_types/tutorial004.py	docs_src/python_types/tutorial004_py39.py
+R100	docs_src/python_types/tutorial005.py	docs_src/python_types/tutorial005_py39.py
+D	docs_src/python_types/tutorial006.py
+D	docs_src/python_types/tutorial007.py
+D	docs_src/python_types/tutorial008.py
+R100	docs_src/python_types/tutorial008b.py	docs_src/python_types/tutorial008b_py39.py
+R100	docs_src/python_types/tutorial009.py	docs_src/python_types/tutorial009_py39.py
+R100	docs_src/python_types/tutorial009b.py	docs_src/python_types/tutorial009b_py39.py
+R100	docs_src/python_types/tutorial009c.py	docs_src/python_types/tutorial009c_py39.py
+R100	docs_src/python_types/tutorial010.py	docs_src/python_types/tutorial010_py39.py
+D	docs_src/python_types/tutorial011.py
+R100	docs_src/python_types/tutorial012.py	docs_src/python_types/tutorial012_py39.py
+D	docs_src/python_types/tutorial013.py
+D	docs_src/query_param_models/tutorial001.py
+D	docs_src/query_param_models/tutorial001_an.py
+M	docs_src/query_param_models/tutorial001_an_py39.py
+M	docs_src/query_param_models/tutorial001_py39.py
+D	docs_src/query_param_models/tutorial002.py
+D	docs_src/query_param_models/tutorial002_an.py
+M	docs_src/query_param_models/tutorial002_an_py39.py
+D	docs_src/query_param_models/tutorial002_pv1.py
+D	docs_src/query_param_models/tutorial002_pv1_an.py
+M	docs_src/query_param_models/tutorial002_pv1_an_py39.py
+M	docs_src/query_param_models/tutorial002_pv1_py39.py
+M	docs_src/query_param_models/tutorial002_py39.py
+R100	docs_src/query_params/tutorial001.py	docs_src/query_params/tutorial001_py39.py
+R100	docs_src/query_params/tutorial002.py	docs_src/query_params/tutorial002_py39.py
+R100	docs_src/query_params/tutorial003.py	docs_src/query_params/tutorial003_py39.py
+R100	docs_src/query_params/tutorial004.py	docs_src/query_params/tutorial004_py39.py
+R100	docs_src/query_params/tutorial005.py	docs_src/query_params/tutorial005_py39.py
+R100	docs_src/query_params/tutorial006.py	docs_src/query_params/tutorial006_py39.py
+D	docs_src/query_params/tutorial006b.py
+R100	docs_src/query_params_str_validations/tutorial001.py	docs_src/query_params_str_validations/tutorial001_py39.py
+R081	docs_src/query_params_str_validations/tutorial002_an.py	docs_src/query_params_str_validations/tutorial002_an_py39.py
+R100	docs_src/query_params_str_validations/tutorial002.py	docs_src/query_params_str_validations/tutorial002_py39.py
+D	docs_src/query_params_str_validations/tutorial003_an.py
+R100	docs_src/query_params_str_validations/tutorial003.py	docs_src/query_params_str_validations/tutorial003_py39.py
+D	docs_src/query_params_str_validations/tutorial004_an.py
+R100	docs_src/query_params_str_validations/tutorial004.py	docs_src/query_params_str_validations/tutorial004_py39.py
+D	docs_src/query_params_str_validations/tutorial005_an.py
+R100	docs_src/query_params_str_validations/tutorial005.py	docs_src/query_params_str_validations/tutorial005_py39.py
+D	docs_src/query_params_str_validations/tutorial006_an.py
+R100	docs_src/query_params_str_validations/tutorial006.py	docs_src/query_params_str_validations/tutorial006_py39.py
+D	docs_src/query_params_str_validations/tutorial006c_an.py
+R100	docs_src/query_params_str_validations/tutorial006c.py	docs_src/query_params_str_validations/tutorial006c_py39.py
+D	docs_src/query_params_str_validations/tutorial007_an.py
+R100	docs_src/query_params_str_validations/tutorial007.py	docs_src/query_params_str_validations/tutorial007_py39.py
+D	docs_src/query_params_str_validations/tutorial008_an.py
+R100	docs_src/query_params_str_validations/tutorial008.py	docs_src/query_params_str_validations/tutorial008_py39.py
+D	docs_src/query_params_str_validations/tutorial009_an.py
+R100	docs_src/query_params_str_validations/tutorial009.py	docs_src/query_params_str_validations/tutorial009_py39.py
+D	docs_src/query_params_str_validations/tutorial010_an.py
+R100	docs_src/query_params_str_validations/tutorial010.py	docs_src/query_params_str_validations/tutorial010_py39.py
+D	docs_src/query_params_str_validations/tutorial011.py
+D	docs_src/query_params_str_validations/tutorial011_an.py
+D	docs_src/query_params_str_validations/tutorial012.py
+D	docs_src/query_params_str_validations/tutorial012_an.py
+D	docs_src/query_params_str_validations/tutorial013_an.py
+R100	docs_src/query_params_str_validations/tutorial013.py	docs_src/query_params_str_validations/tutorial013_py39.py
+D	docs_src/query_params_str_validations/tutorial014_an.py
+R100	docs_src/query_params_str_validations/tutorial014.py	docs_src/query_params_str_validations/tutorial014_py39.py
+D	docs_src/query_params_str_validations/tutorial015_an.py
+D	docs_src/request_files/tutorial001_02_an.py
+R100	docs_src/request_files/tutorial001_02.py	docs_src/request_files/tutorial001_02_py39.py
+D	docs_src/request_files/tutorial001_03_an.py
+R100	docs_src/request_files/tutorial001_03.py	docs_src/request_files/tutorial001_03_py39.py
+D	docs_src/request_files/tutorial001_an.py
+R100	docs_src/request_files/tutorial001.py	docs_src/request_files/tutorial001_py39.py
+D	docs_src/request_files/tutorial002.py
+D	docs_src/request_files/tutorial002_an.py
+D	docs_src/request_files/tutorial003.py
+D	docs_src/request_files/tutorial003_an.py
+D	docs_src/request_form_models/tutorial001_an.py
+R100	docs_src/request_form_models/tutorial001.py	docs_src/request_form_models/tutorial001_py39.py
+D	docs_src/request_form_models/tutorial002_an.py
+D	docs_src/request_form_models/tutorial002_pv1_an.py
+R100	docs_src/request_form_models/tutorial002_pv1.py	docs_src/request_form_models/tutorial002_pv1_py39.py
+R100	docs_src/request_form_models/tutorial002.py	docs_src/request_form_models/tutorial002_py39.py
+D	docs_src/request_forms/tutorial001_an.py
+R100	docs_src/request_forms/tutorial001.py	docs_src/request_forms/tutorial001_py39.py
+D	docs_src/request_forms_and_files/tutorial001_an.py
+R100	docs_src/request_forms_and_files/tutorial001.py	docs_src/request_forms_and_files/tutorial001_py39.py
+R100	docs_src/response_change_status_code/tutorial001.py	docs_src/response_change_status_code/tutorial001_py39.py
+R100	docs_src/response_cookies/tutorial001.py	docs_src/response_cookies/tutorial001_py39.py
+R100	docs_src/response_cookies/tutorial002.py	docs_src/response_cookies/tutorial002_py39.py
+R100	docs_src/response_directly/tutorial001.py	docs_src/response_directly/tutorial001_py39.py
+R100	docs_src/response_directly/tutorial002.py	docs_src/response_directly/tutorial002_py39.py
+R100	docs_src/response_headers/tutorial001.py	docs_src/response_headers/tutorial001_py39.py
+R100	docs_src/response_headers/tutorial002.py	docs_src/response_headers/tutorial002_py39.py
+D	docs_src/response_model/tutorial001.py
+D	docs_src/response_model/tutorial001_01.py
+R100	docs_src/response_model/tutorial002.py	docs_src/response_model/tutorial002_py39.py
+R100	docs_src/response_model/tutorial003_01.py	docs_src/response_model/tutorial003_01_py39.py
+R100	docs_src/response_model/tutorial003_02.py	docs_src/response_model/tutorial003_02_py39.py
+R100	docs_src/response_model/tutorial003_03.py	docs_src/response_model/tutorial003_03_py39.py
+R100	docs_src/response_model/tutorial003_04.py	docs_src/response_model/tutorial003_04_py39.py
+R100	docs_src/response_model/tutorial003_05.py	docs_src/response_model/tutorial003_05_py39.py
+R100	docs_src/response_model/tutorial003.py	docs_src/response_model/tutorial003_py39.py
+D	docs_src/response_model/tutorial004.py
+R100	docs_src/response_model/tutorial005.py	docs_src/response_model/tutorial005_py39.py
+R100	docs_src/response_model/tutorial006.py	docs_src/response_model/tutorial006_py39.py
+R100	docs_src/response_status_code/tutorial001.py	docs_src/response_status_code/tutorial001_py39.py
+R100	docs_src/response_status_code/tutorial002.py	docs_src/response_status_code/tutorial002_py39.py
+R100	docs_src/schema_extra_example/tutorial001_pv1.py	docs_src/schema_extra_example/tutorial001_pv1_py39.py
+R100	docs_src/schema_extra_example/tutorial001.py	docs_src/schema_extra_example/tutorial001_py39.py
+R100	docs_src/schema_extra_example/tutorial002.py	docs_src/schema_extra_example/tutorial002_py39.py
+D	docs_src/schema_extra_example/tutorial003_an.py
+R100	docs_src/schema_extra_example/tutorial003.py	docs_src/schema_extra_example/tutorial003_py39.py
+D	docs_src/schema_extra_example/tutorial004_an.py
+R100	docs_src/schema_extra_example/tutorial004.py	docs_src/schema_extra_example/tutorial004_py39.py
+D	docs_src/schema_extra_example/tutorial005_an.py
+R100	docs_src/schema_extra_example/tutorial005.py	docs_src/schema_extra_example/tutorial005_py39.py
+D	docs_src/security/tutorial001_an.py
+R100	docs_src/security/tutorial001.py	docs_src/security/tutorial001_py39.py
+D	docs_src/security/tutorial002_an.py
+R100	docs_src/security/tutorial002.py	docs_src/security/tutorial002_py39.py
+D	docs_src/security/tutorial003_an.py
+R100	docs_src/security/tutorial003.py	docs_src/security/tutorial003_py39.py
+D	docs_src/security/tutorial004_an.py
+R100	docs_src/security/tutorial004.py	docs_src/security/tutorial004_py39.py
+D	docs_src/security/tutorial005.py
+D	docs_src/security/tutorial005_an.py
+D	docs_src/security/tutorial006_an.py
+R100	docs_src/security/tutorial006.py	docs_src/security/tutorial006_py39.py
+D	docs_src/security/tutorial007_an.py
+R100	docs_src/security/tutorial007.py	docs_src/security/tutorial007_py39.py
+D	docs_src/separate_openapi_schemas/tutorial001.py
+D	docs_src/separate_openapi_schemas/tutorial002.py
+R100	docs_src/bigger_applications/app_an/internal/__init__.py	docs_src/settings/app01_py39/__init__.py
+R100	docs_src/settings/app01/config.py	docs_src/settings/app01_py39/config.py
+R100	docs_src/settings/app01/main.py	docs_src/settings/app01_py39/main.py
+D	docs_src/settings/app02/__init__.py
+D	docs_src/settings/app02_an/__init__.py
+D	docs_src/settings/app02_an/config.py
+D	docs_src/settings/app02_an/main.py
+D	docs_src/settings/app02_an/test_main.py
+R100	docs_src/bigger_applications/app_an/routers/__init__.py	docs_src/settings/app02_py39/__init__.py
+R100	docs_src/settings/app02/config.py	docs_src/settings/app02_py39/config.py
+R100	docs_src/settings/app02/main.py	docs_src/settings/app02_py39/main.py
+R100	docs_src/settings/app02/test_main.py	docs_src/settings/app02_py39/test_main.py
+D	docs_src/settings/app03/__init__.py
+D	docs_src/settings/app03_an/__init__.py
+D	docs_src/settings/app03_an/config.py
+D	docs_src/settings/app03_an/config_pv1.py
+D	docs_src/settings/app03_an/main.py
+R100	docs_src/settings/app01/__init__.py	docs_src/settings/app03_py39/__init__.py
+R100	docs_src/settings/app03/config.py	docs_src/settings/app03_py39/config.py
+R100	docs_src/settings/app03/config_pv1.py	docs_src/settings/app03_py39/config_pv1.py
+R100	docs_src/settings/app03/main.py	docs_src/settings/app03_py39/main.py
+R100	docs_src/settings/tutorial001_pv1.py	docs_src/settings/tutorial001_pv1_py39.py
+R100	docs_src/settings/tutorial001.py	docs_src/settings/tutorial001_py39.py
+D	docs_src/sql_databases/tutorial001.py
+D	docs_src/sql_databases/tutorial001_an.py
+D	docs_src/sql_databases/tutorial002.py
+D	docs_src/sql_databases/tutorial002_an.py
+R100	docs_src/static_files/tutorial001.py	docs_src/static_files/tutorial001_py39.py
+R100	docs_src/sub_applications/tutorial001.py	docs_src/sub_applications/tutorial001_py39.py
+R100	docs_src/templates/tutorial001.py	docs_src/templates/tutorial001_py39.py
+R100	docs_src/using_request_directly/tutorial001.py	docs_src/using_request_directly/tutorial001_py39.py
+R100	docs_src/websockets/tutorial001.py	docs_src/websockets/tutorial001_py39.py
+D	docs_src/websockets/tutorial002_an.py
+R100	docs_src/websockets/tutorial002.py	docs_src/websockets/tutorial002_py39.py
+D	docs_src/websockets/tutorial003.py
+R100	docs_src/wsgi/tutorial001.py	docs_src/wsgi/tutorial001_py39.py
+M	fastapi/_compat/shared.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial001.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial002.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial003.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial004.py
+M	tests/test_tutorial/test_additional_status_codes/test_tutorial001.py
+M	tests/test_tutorial/test_advanced_middleware/test_tutorial001.py
+M	tests/test_tutorial/test_advanced_middleware/test_tutorial002.py
+M	tests/test_tutorial/test_advanced_middleware/test_tutorial003.py
+R058	tests/test_tutorial/test_async_tests/test_main.py	tests/test_tutorial/test_async_tests/test_main_a.py
+M	tests/test_tutorial/test_authentication_error_status_code/test_tutorial001.py
+M	tests/test_tutorial/test_background_tasks/test_tutorial001.py
+M	tests/test_tutorial/test_background_tasks/test_tutorial002.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial001.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial001_01.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial002.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial003.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial004.py
+M	tests/test_tutorial/test_bigger_applications/test_main.py
+M	tests/test_tutorial/test_body/test_tutorial001.py
+M	tests/test_tutorial/test_body_fields/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial003.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial009.py
+M	tests/test_tutorial/test_body_updates/test_tutorial001.py
+M	tests/test_tutorial/test_conditional_openapi/test_tutorial001.py
+M	tests/test_tutorial/test_configure_swagger_ui/test_tutorial001.py
+M	tests/test_tutorial/test_configure_swagger_ui/test_tutorial002.py
+M	tests/test_tutorial/test_configure_swagger_ui/test_tutorial003.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_cookie_params/test_tutorial001.py
+M	tests/test_tutorial/test_cors/test_tutorial001.py
+M	tests/test_tutorial/test_custom_docs_ui/test_tutorial001.py
+M	tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial001.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial002.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial003.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial004.py
+M	tests/test_tutorial/test_custom_response/test_tutorial005.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006c.py
+M	tests/test_tutorial/test_custom_response/test_tutorial007.py
+M	tests/test_tutorial/test_custom_response/test_tutorial008.py
+M	tests/test_tutorial/test_custom_response/test_tutorial009.py
+M	tests/test_tutorial/test_custom_response/test_tutorial009b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial009c.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial002.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial003.py
+M	tests/test_tutorial/test_dependencies/test_tutorial001.py
+M	tests/test_tutorial/test_dependencies/test_tutorial004.py
+M	tests/test_tutorial/test_dependencies/test_tutorial006.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008b.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008c.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008d.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008e.py
+M	tests/test_tutorial/test_dependencies/test_tutorial012.py
+M	tests/test_tutorial/test_events/test_tutorial001.py
+M	tests/test_tutorial/test_events/test_tutorial002.py
+M	tests/test_tutorial/test_events/test_tutorial003.py
+M	tests/test_tutorial/test_extending_openapi/test_tutorial001.py
+M	tests/test_tutorial/test_extra_data_types/test_tutorial001.py
+M	tests/test_tutorial/test_extra_models/test_tutorial003.py
+M	tests/test_tutorial/test_extra_models/test_tutorial004.py
+M	tests/test_tutorial/test_extra_models/test_tutorial005.py
+M	tests/test_tutorial/test_first_steps/test_tutorial001.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial003.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial001.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial002.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial003.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial004.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial005.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial006.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial003.py
+M	tests/test_tutorial/test_header_params/test_tutorial001.py
+M	tests/test_tutorial/test_header_params/test_tutorial002.py
+M	tests/test_tutorial/test_header_params/test_tutorial003.py
+M	tests/test_tutorial/test_metadata/test_tutorial001.py
+M	tests/test_tutorial/test_metadata/test_tutorial001_1.py
+M	tests/test_tutorial/test_metadata/test_tutorial004.py
+M	tests/test_tutorial/test_openapi_callbacks/test_tutorial001.py
+M	tests/test_tutorial/test_openapi_webhooks/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial002.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial003.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial004.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial006.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007_pv1.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial002b.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial006.py
+M	tests/test_tutorial/test_path_params/test_tutorial004.py
+M	tests/test_tutorial/test_path_params/test_tutorial005.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial001.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_query_params/test_tutorial005.py
+M	tests/test_tutorial/test_query_params/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial010.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial011.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial012.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial013.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial014.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial015.py
+M	tests/test_tutorial/test_request_files/test_tutorial001.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_02.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_03.py
+M	tests/test_tutorial/test_request_files/test_tutorial002.py
+M	tests/test_tutorial/test_request_files/test_tutorial003.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial001.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py
+M	tests/test_tutorial/test_request_forms/test_tutorial001.py
+M	tests/test_tutorial/test_request_forms_and_files/test_tutorial001.py
+M	tests/test_tutorial/test_response_change_status_code/test_tutorial001.py
+M	tests/test_tutorial/test_response_cookies/test_tutorial001.py
+M	tests/test_tutorial/test_response_cookies/test_tutorial002.py
+M	tests/test_tutorial/test_response_directly/test_tutorial001.py
+M	tests/test_tutorial/test_response_headers/test_tutorial001.py
+M	tests/test_tutorial/test_response_headers/test_tutorial002.py
+M	tests/test_tutorial/test_response_model/test_tutorial003.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_01.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_02.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_03.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_04.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_05.py
+M	tests/test_tutorial/test_response_model/test_tutorial004.py
+M	tests/test_tutorial/test_response_model/test_tutorial005.py
+M	tests/test_tutorial/test_response_model/test_tutorial006.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001_pv1.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial004.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial005.py
+M	tests/test_tutorial/test_security/test_tutorial001.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial005.py
+M	tests/test_tutorial/test_security/test_tutorial006.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial001.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial002.py
+M	tests/test_tutorial/test_settings/test_app02.py
+M	tests/test_tutorial/test_settings/test_app03.py
+M	tests/test_tutorial/test_settings/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+M	tests/test_tutorial/test_sub_applications/test_tutorial001.py
+M	tests/test_tutorial/test_templates/test_tutorial001.py
+R090	tests/test_tutorial/test_testing/test_main.py	tests/test_tutorial/test_testing/test_main_a.py
+M	tests/test_tutorial/test_testing/test_main_b.py
+M	tests/test_tutorial/test_testing/test_tutorial001.py
+M	tests/test_tutorial/test_testing/test_tutorial002.py
+M	tests/test_tutorial/test_testing/test_tutorial003.py
+M	tests/test_tutorial/test_testing/test_tutorial004.py
+M	tests/test_tutorial/test_testing_dependencies/test_tutorial001.py
+M	tests/test_tutorial/test_using_request_directly/test_tutorial001.py
+M	tests/test_tutorial/test_websockets/test_tutorial001.py
+M	tests/test_tutorial/test_websockets/test_tutorial002.py
+M	tests/test_tutorial/test_websockets/test_tutorial003.py
+M	tests/test_tutorial/test_wsgi/test_tutorial001.py
+@@1c4fc96c917a1097149b6e1ff8e36a62f8d994b1|2025-12-17
+
+M	docs_src/header_params/tutorial003_an_py39.py
+M	fastapi/_compat/main.py
+M	fastapi/_compat/may_v1.py
+M	fastapi/_compat/model_field.py
+M	fastapi/_compat/shared.py
+M	fastapi/_compat/v1.py
+M	fastapi/_compat/v2.py
+M	fastapi/applications.py
+M	fastapi/background.py
+M	fastapi/concurrency.py
+M	fastapi/datastructures.py
+M	fastapi/dependencies/models.py
+M	fastapi/dependencies/utils.py
+M	fastapi/encoders.py
+M	fastapi/exceptions.py
+M	fastapi/openapi/docs.py
+M	fastapi/openapi/models.py
+M	fastapi/openapi/utils.py
+M	fastapi/param_functions.py
+M	fastapi/params.py
+M	fastapi/routing.py
+M	fastapi/security/api_key.py
+M	fastapi/security/http.py
+M	fastapi/security/oauth2.py
+M	fastapi/security/open_id_connect_url.py
+M	fastapi/security/utils.py
+M	fastapi/temp_pydantic_v1_params.py
+M	fastapi/types.py
+M	fastapi/utils.py
+M	pdm_build.py
+M	scripts/docs.py
+M	scripts/mkdocs_hooks.py
+M	scripts/notify_translations.py
+M	scripts/people.py
+M	tests/main.py
+M	tests/test_additional_properties.py
+M	tests/test_additional_responses_custom_validationerror.py
+M	tests/test_additional_responses_response_class.py
+M	tests/test_allow_inf_nan_in_enforcing.py
+M	tests/test_ambiguous_params.py
+M	tests/test_annotated.py
+M	tests/test_arbitrary_types.py
+M	tests/test_compat.py
+M	tests/test_compat_params_v1.py
+M	tests/test_custom_schema_fields.py
+M	tests/test_datastructures.py
+M	tests/test_dependency_after_yield_raise.py
+M	tests/test_dependency_after_yield_streaming.py
+M	tests/test_dependency_after_yield_websockets.py
+M	tests/test_dependency_class.py
+M	tests/test_dependency_contextmanager.py
+M	tests/test_dependency_contextvars.py
+M	tests/test_dependency_duplicates.py
+M	tests/test_dependency_paramless.py
+M	tests/test_dependency_partial.py
+M	tests/test_dependency_security_overrides.py
+M	tests/test_dependency_wrapped.py
+M	tests/test_dependency_yield_scope.py
+M	tests/test_dependency_yield_scope_websockets.py
+M	tests/test_file_and_form_order_issue_9116.py
+M	tests/test_form_default.py
+M	tests/test_forms_single_model.py
+M	tests/test_forms_single_param.py
+M	tests/test_generate_unique_id_function.py
+M	tests/test_generic_parameterless_depends.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_invalid_path_param.py
+M	tests/test_invalid_sequence_param.py
+M	tests/test_multi_body_errors.py
+M	tests/test_multi_query_errors.py
+M	tests/test_no_schema_split.py
+M	tests/test_openapi_schema_type.py
+M	tests/test_openapi_separate_input_output_schemas.py
+M	tests/test_optional_file_list.py
+M	tests/test_params_repr.py
+M	tests/test_pydantic_v1_v2_01.py
+M	tests/test_pydantic_v1_v2_list.py
+M	tests/test_pydantic_v1_v2_mixed.py
+M	tests/test_pydantic_v1_v2_multifile/main.py
+M	tests/test_pydantic_v1_v2_multifile/modelsv1.py
+M	tests/test_pydantic_v1_v2_multifile/modelsv2.py
+M	tests/test_pydantic_v1_v2_multifile/modelsv2b.py
+M	tests/test_pydantic_v1_v2_noneable.py
+M	tests/test_pydanticv2_dataclasses_uuid_stringified_annotations.py
+M	tests/test_regex_deprecated_body.py
+M	tests/test_regex_deprecated_params.py
+M	tests/test_request_body_parameters_media_type.py
+M	tests/test_request_params/test_body/test_list.py
+M	tests/test_request_params/test_body/test_optional_list.py
+M	tests/test_request_params/test_body/test_optional_str.py
+M	tests/test_request_params/test_body/test_required_str.py
+M	tests/test_request_params/test_body/utils.py
+M	tests/test_request_params/test_cookie/test_optional_str.py
+M	tests/test_request_params/test_cookie/test_required_str.py
+M	tests/test_request_params/test_file/test_list.py
+M	tests/test_request_params/test_file/test_optional.py
+M	tests/test_request_params/test_file/test_optional_list.py
+M	tests/test_request_params/test_file/test_required.py
+M	tests/test_request_params/test_file/utils.py
+M	tests/test_request_params/test_form/test_list.py
+M	tests/test_request_params/test_form/test_optional_list.py
+M	tests/test_request_params/test_form/test_optional_str.py
+M	tests/test_request_params/test_form/test_required_str.py
+M	tests/test_request_params/test_form/utils.py
+M	tests/test_request_params/test_header/test_list.py
+M	tests/test_request_params/test_header/test_optional_list.py
+M	tests/test_request_params/test_header/test_optional_str.py
+M	tests/test_request_params/test_header/test_required_str.py
+M	tests/test_request_params/test_path/test_required_str.py
+M	tests/test_request_params/test_query/test_list.py
+M	tests/test_request_params/test_query/test_optional_list.py
+M	tests/test_request_params/test_query/test_optional_str.py
+M	tests/test_request_params/test_query/test_required_str.py
+M	tests/test_response_by_alias.py
+M	tests/test_response_class_no_mediatype.py
+M	tests/test_response_code_no_body.py
+M	tests/test_response_model_as_return_annotation.py
+M	tests/test_response_model_data_filter.py
+M	tests/test_response_model_data_filter_no_inheritance.py
+M	tests/test_response_model_invalid.py
+M	tests/test_response_model_sub_types.py
+M	tests/test_router_events.py
+M	tests/test_security_oauth2_authorization_code_bearer_scopes_openapi.py
+M	tests/test_security_oauth2_authorization_code_bearer_scopes_openapi_simple.py
+M	tests/test_security_scopes.py
+M	tests/test_security_scopes_dont_propagate.py
+M	tests/test_security_scopes_sub_dependency.py
+M	tests/test_serialize_response.py
+M	tests/test_serialize_response_dataclass.py
+M	tests/test_serialize_response_model.py
+M	tests/test_stringified_annotation_dependency.py
+M	tests/test_stringified_annotations_simple.py
+M	tests/test_tuples.py
+M	tests/test_tutorial/test_websockets/test_tutorial003.py
+M	tests/test_union_body_discriminator.py
+M	tests/test_union_body_discriminator_annotated.py
+M	tests/test_union_forms.py
+M	tests/test_validate_response.py
+M	tests/test_validate_response_dataclass.py
+M	tests/test_validate_response_recursive/app.py
+M	tests/test_webhooks_security.py
+M	tests/test_ws_dependencies.py
+@@c75f17d483bfc6f79cc94d1d6acfc6b080005eff|2025-12-17
+
+M	fastapi/__init__.py
+@@caee1d3123113808f6f3fbfb78a5ff809e9e085b|2025-12-18
+
+A	tests/benchmarks/__init__.py
+A	tests/benchmarks/test_general_performance.py
+@@d70ed5eceb01ebd3056e31f88805b0cc3d09ed83|2025-12-20
+
+M	docs_src/python_types/tutorial005_py39.py
+@@e2cd8a420110132bd08893d743fdb617f59fd15b|2025-12-20
+
+M	docs_src/body/tutorial002_py310.py
+M	docs_src/body/tutorial002_py39.py
+M	docs_src/body/tutorial003_py310.py
+M	docs_src/body/tutorial003_py39.py
+M	docs_src/body/tutorial004_py310.py
+M	docs_src/body/tutorial004_py39.py
+M	docs_src/body_updates/tutorial002_py310.py
+M	docs_src/body_updates/tutorial002_py39.py
+D	docs_src/cookie_param_models/tutorial002_pv1_an_py310.py
+D	docs_src/cookie_param_models/tutorial002_pv1_an_py39.py
+D	docs_src/cookie_param_models/tutorial002_pv1_py310.py
+D	docs_src/cookie_param_models/tutorial002_pv1_py39.py
+M	docs_src/extra_models/tutorial001_py310.py
+M	docs_src/extra_models/tutorial001_py39.py
+M	docs_src/extra_models/tutorial002_py310.py
+M	docs_src/extra_models/tutorial002_py39.py
+D	docs_src/header_param_models/tutorial002_pv1_an_py310.py
+D	docs_src/header_param_models/tutorial002_pv1_an_py39.py
+D	docs_src/header_param_models/tutorial002_pv1_py310.py
+D	docs_src/header_param_models/tutorial002_pv1_py39.py
+M	docs_src/path_operation_advanced_configuration/tutorial007_pv1_py39.py
+D	docs_src/query_param_models/tutorial002_pv1_an_py310.py
+D	docs_src/query_param_models/tutorial002_pv1_an_py39.py
+D	docs_src/query_param_models/tutorial002_pv1_py310.py
+D	docs_src/query_param_models/tutorial002_pv1_py39.py
+M	docs_src/request_form_models/tutorial002_pv1_an_py39.py
+M	docs_src/request_form_models/tutorial002_pv1_py39.py
+M	docs_src/schema_extra_example/tutorial001_pv1_py310.py
+M	docs_src/schema_extra_example/tutorial001_pv1_py39.py
+M	docs_src/settings/app03_an_py39/config_pv1.py
+M	docs_src/settings/app03_py39/config_pv1.py
+M	docs_src/settings/tutorial001_pv1_py39.py
+M	fastapi/_compat/__init__.py
+M	fastapi/_compat/main.py
+M	fastapi/_compat/may_v1.py
+M	fastapi/_compat/v1.py
+M	fastapi/_compat/v2.py
+M	fastapi/datastructures.py
+M	fastapi/dependencies/utils.py
+M	fastapi/encoders.py
+M	fastapi/openapi/models.py
+M	fastapi/params.py
+M	fastapi/routing.py
+M	fastapi/temp_pydantic_v1_params.py
+M	fastapi/utils.py
+M	tests/test_additional_properties_bool.py
+M	tests/test_ambiguous_params.py
+M	tests/test_arbitrary_types.py
+M	tests/test_compat.py
+M	tests/test_compat_params_v1.py
+M	tests/test_computed_fields.py
+M	tests/test_custom_schema_fields.py
+M	tests/test_datastructures.py
+M	tests/test_datetime_custom_encoder.py
+M	tests/test_filter_pydantic_sub_model/app_pv1.py
+M	tests/test_filter_pydantic_sub_model/test_filter_pydantic_sub_model_pv1.py
+M	tests/test_filter_pydantic_sub_model_pv2.py
+M	tests/test_forms_single_model.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_inherited_custom_class.py
+M	tests/test_jsonable_encoder.py
+M	tests/test_no_schema_split.py
+M	tests/test_openapi_separate_input_output_schemas.py
+M	tests/test_pydantic_v1_v2_01.py
+M	tests/test_pydantic_v1_v2_list.py
+M	tests/test_pydantic_v1_v2_mixed.py
+M	tests/test_pydantic_v1_v2_multifile/test_multifile.py
+M	tests/test_pydantic_v1_v2_noneable.py
+M	tests/test_query_cookie_header_model_extra_params.py
+M	tests/test_read_with_orm_mode.py
+M	tests/test_request_param_model_by_alias.py
+M	tests/test_request_params/test_body/test_list.py
+M	tests/test_request_params/test_body/test_optional_list.py
+M	tests/test_request_params/test_body/test_optional_str.py
+M	tests/test_request_params/test_body/test_required_str.py
+M	tests/test_request_params/test_cookie/test_optional_str.py
+M	tests/test_request_params/test_cookie/test_required_str.py
+M	tests/test_request_params/test_file/test_list.py
+M	tests/test_request_params/test_file/test_optional.py
+M	tests/test_request_params/test_file/test_optional_list.py
+M	tests/test_request_params/test_file/test_required.py
+M	tests/test_request_params/test_form/test_list.py
+M	tests/test_request_params/test_form/test_optional_list.py
+M	tests/test_request_params/test_form/test_optional_str.py
+M	tests/test_request_params/test_form/test_required_str.py
+M	tests/test_request_params/test_header/test_list.py
+M	tests/test_request_params/test_header/test_optional_list.py
+M	tests/test_request_params/test_header/test_optional_str.py
+M	tests/test_request_params/test_header/test_required_str.py
+M	tests/test_request_params/test_path/test_required_str.py
+M	tests/test_request_params/test_query/test_list.py
+M	tests/test_request_params/test_query/test_optional_list.py
+M	tests/test_request_params/test_query/test_optional_str.py
+M	tests/test_request_params/test_query/test_required_str.py
+M	tests/test_response_by_alias.py
+M	tests/test_schema_compat_pydantic_v2.py
+M	tests/test_schema_extra_examples.py
+M	tests/test_schema_ref_pydantic_v2.py
+M	tests/test_tutorial/test_body_updates/test_tutorial001.py
+M	tests/test_tutorial/test_conditional_openapi/test_tutorial001.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial003.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial004.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial001.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial015.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py
+M	tests/test_tutorial/test_response_directly/test_tutorial001.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001_pv1.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial001.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial002.py
+M	tests/test_tutorial/test_settings/test_app02.py
+M	tests/test_tutorial/test_settings/test_app03.py
+M	tests/test_tutorial/test_settings/test_tutorial001.py
+M	tests/test_union_body_discriminator.py
+M	tests/test_union_body_discriminator_annotated.py
+M	tests/test_validate_response_recursive/app.py
+M	tests/utils.py
+@@10252b193716e8b5c64d5b6760fc9aac9e3787d6|2025-12-20
+
+M	fastapi/__init__.py
+@@1d93d531bc950ae880679e2e365fb6d7e028d106|2025-12-21
+
+M	scripts/translate.py
+@@6e42bcd8ce2ade33d94f478310dad20ee84f8f0f|2025-12-21
+
+M	fastapi/dependencies/utils.py
+M	fastapi/routing.py
+M	tests/benchmarks/test_general_performance.py
+M	tests/test_compat_params_v1.py
+M	tests/test_datetime_custom_encoder.py
+M	tests/test_filter_pydantic_sub_model/app_pv1.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+A	tests/test_pydantic_v1_deprecation_warnings.py
+M	tests/test_pydantic_v1_v2_01.py
+M	tests/test_pydantic_v1_v2_list.py
+M	tests/test_pydantic_v1_v2_mixed.py
+M	tests/test_pydantic_v1_v2_multifile/main.py
+M	tests/test_pydantic_v1_v2_noneable.py
+M	tests/test_read_with_orm_mode.py
+M	tests/test_response_model_as_return_annotation.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001_pv1.py
+@@c4a1ab503635918938e3741d1fb6f2fff73dc1d3|2025-12-21
+
+M	fastapi/__init__.py
+@@b9b2793bda6898295593302b1213b4a61b91dd31|2025-12-21
+
+M	scripts/docs.py
+@@3063ada72f4cd493393e1d8f13bb6498f8d5cb93|2025-12-26
+
+A	docs_src/additional_responses/__init__.py
+A	docs_src/additional_status_codes/__init__.py
+A	docs_src/advanced_middleware/__init__.py
+A	docs_src/authentication_error_status_code/__init__.py
+A	docs_src/background_tasks/__init__.py
+A	docs_src/behind_a_proxy/__init__.py
+A	docs_src/body/__init__.py
+A	docs_src/body_fields/__init__.py
+A	docs_src/body_multiple_params/__init__.py
+A	docs_src/body_nested_models/__init__.py
+A	docs_src/body_updates/__init__.py
+A	docs_src/conditional_openapi/__init__.py
+A	docs_src/configure_swagger_ui/__init__.py
+A	docs_src/cookie_param_models/__init__.py
+A	docs_src/cookie_params/__init__.py
+A	docs_src/cors/__init__.py
+A	docs_src/custom_docs_ui/__init__.py
+A	docs_src/custom_request_and_route/__init__.py
+A	docs_src/custom_response/__init__.py
+A	docs_src/dataclasses_/__init__.py
+R100	docs_src/dataclasses/tutorial001_py310.py	docs_src/dataclasses_/tutorial001_py310.py
+R100	docs_src/dataclasses/tutorial001_py39.py	docs_src/dataclasses_/tutorial001_py39.py
+R100	docs_src/dataclasses/tutorial002_py310.py	docs_src/dataclasses_/tutorial002_py310.py
+R100	docs_src/dataclasses/tutorial002_py39.py	docs_src/dataclasses_/tutorial002_py39.py
+R100	docs_src/dataclasses/tutorial003_py310.py	docs_src/dataclasses_/tutorial003_py310.py
+R100	docs_src/dataclasses/tutorial003_py39.py	docs_src/dataclasses_/tutorial003_py39.py
+A	docs_src/debugging/__init__.py
+A	docs_src/dependencies/__init__.py
+A	docs_src/dependency_testing/__init__.py
+A	docs_src/encoder/__init__.py
+A	docs_src/events/__init__.py
+A	docs_src/extending_openapi/__init__.py
+A	docs_src/extra_data_types/__init__.py
+A	docs_src/extra_models/__init__.py
+A	docs_src/first_steps/__init__.py
+A	docs_src/generate_clients/__init__.py
+A	docs_src/graphql_/__init__.py
+R100	docs_src/graphql/tutorial001_py39.py	docs_src/graphql_/tutorial001_py39.py
+A	docs_src/handling_errors/__init__.py
+A	docs_src/header_param_models/__init__.py
+A	docs_src/header_params/__init__.py
+A	docs_src/metadata/__init__.py
+A	docs_src/middleware/__init__.py
+A	docs_src/openapi_callbacks/__init__.py
+A	docs_src/openapi_webhooks/__init__.py
+A	docs_src/path_operation_advanced_configuration/__init__.py
+A	docs_src/path_operation_configuration/__init__.py
+A	docs_src/path_params/__init__.py
+A	docs_src/path_params_numeric_validations/__init__.py
+A	docs_src/pydantic_v1_in_v2/__init__.py
+A	docs_src/python_types/__init__.py
+A	docs_src/query_param_models/__init__.py
+A	docs_src/query_params/__init__.py
+A	docs_src/query_params_str_validations/__init__.py
+A	docs_src/request_files/__init__.py
+A	docs_src/request_form_models/__init__.py
+A	docs_src/request_forms/__init__.py
+A	docs_src/request_forms_and_files/__init__.py
+A	docs_src/response_change_status_code/__init__.py
+A	docs_src/response_cookies/__init__.py
+A	docs_src/response_directly/__init__.py
+A	docs_src/response_headers/__init__.py
+A	docs_src/response_model/__init__.py
+A	docs_src/response_status_code/__init__.py
+A	docs_src/schema_extra_example/__init__.py
+A	docs_src/security/__init__.py
+A	docs_src/separate_openapi_schemas/__init__.py
+A	docs_src/settings/__init__.py
+A	docs_src/static_files/__init__.py
+A	docs_src/sub_applications/__init__.py
+A	docs_src/templates/__init__.py
+A	docs_src/templates/static/__init__.py
+A	docs_src/templates/templates/__init__.py
+A	docs_src/using_request_directly/__init__.py
+A	docs_src/wsgi/__init__.py
+A	tests/test_tutorial/test_body/test_tutorial002.py
+A	tests/test_tutorial/test_body/test_tutorial003.py
+A	tests/test_tutorial/test_body/test_tutorial004.py
+A	tests/test_tutorial/test_body_multiple_params/test_tutorial002.py
+A	tests/test_tutorial/test_body_multiple_params/test_tutorial004.py
+A	tests/test_tutorial/test_body_multiple_params/test_tutorial005.py
+A	tests/test_tutorial/test_body_nested_models/test_tutorial001_tutorial002_tutorial003.py
+A	tests/test_tutorial/test_body_nested_models/test_tutorial004.py
+A	tests/test_tutorial/test_body_nested_models/test_tutorial005.py
+A	tests/test_tutorial/test_body_nested_models/test_tutorial006.py
+A	tests/test_tutorial/test_body_nested_models/test_tutorial007.py
+A	tests/test_tutorial/test_body_nested_models/test_tutorial008.py
+A	tests/test_tutorial/test_body_updates/test_tutorial002.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001.py
+A	tests/test_tutorial/test_custom_response/test_tutorial002_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial002.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial003.py
+A	tests/test_tutorial/test_debugging/__init__.py
+A	tests/test_tutorial/test_debugging/test_tutorial001.py
+R086	tests/test_tutorial/test_dependencies/test_tutorial001.py	tests/test_tutorial/test_dependencies/test_tutorial001_tutorial001_02.py
+R089	tests/test_tutorial/test_dependencies/test_tutorial004.py	tests/test_tutorial/test_dependencies/test_tutorial002_tutorial003_tutorial004.py
+A	tests/test_tutorial/test_dependencies/test_tutorial005.py
+A	tests/test_tutorial/test_dependencies/test_tutorial007.py
+A	tests/test_tutorial/test_dependencies/test_tutorial008.py
+A	tests/test_tutorial/test_dependencies/test_tutorial010.py
+A	tests/test_tutorial/test_dependencies/test_tutorial011.py
+A	tests/test_tutorial/test_encoder/__init__.py
+A	tests/test_tutorial/test_encoder/test_tutorial001.py
+A	tests/test_tutorial/test_extra_models/test_tutorial001_tutorial002.py
+R070	tests/test_tutorial/test_first_steps/test_tutorial001.py	tests/test_tutorial/test_first_steps/test_tutorial001_tutorial002_tutorial003.py
+A	tests/test_tutorial/test_generate_clients/test_tutorial001.py
+A	tests/test_tutorial/test_generate_clients/test_tutorial002.py
+A	tests/test_tutorial/test_generate_clients/test_tutorial004.py
+A	tests/test_tutorial/test_graphql/__init__.py
+A	tests/test_tutorial/test_graphql/test_tutorial001.py
+R061	tests/test_tutorial/test_custom_response/test_tutorial004.py	tests/test_tutorial/test_metadata/test_tutorial002.py
+A	tests/test_tutorial/test_metadata/test_tutorial003.py
+A	tests/test_tutorial/test_middleware/__init__.py
+A	tests/test_tutorial/test_middleware/test_tutorial001.py
+A	tests/test_tutorial/test_path_operation_configurations/test_tutorial001.py
+A	tests/test_tutorial/test_path_operation_configurations/test_tutorial002.py
+A	tests/test_tutorial/test_path_operation_configurations/test_tutorial003_tutorial004.py
+A	tests/test_tutorial/test_path_params/test_tutorial001.py
+A	tests/test_tutorial/test_path_params/test_tutorial002.py
+A	tests/test_tutorial/test_path_params/test_tutorial003.py
+A	tests/test_tutorial/test_path_params/test_tutorial003b.py
+A	tests/test_tutorial/test_path_params_numeric_validations/__init__.py
+A	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial001.py
+A	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial002_tutorial003.py
+A	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial004.py
+A	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial005.py
+A	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial006.py
+A	tests/test_tutorial/test_python_types/__init__.py
+A	tests/test_tutorial/test_python_types/test_tutorial001_tutorial002.py
+A	tests/test_tutorial/test_python_types/test_tutorial003.py
+A	tests/test_tutorial/test_python_types/test_tutorial004.py
+A	tests/test_tutorial/test_python_types/test_tutorial005.py
+A	tests/test_tutorial/test_python_types/test_tutorial006.py
+A	tests/test_tutorial/test_python_types/test_tutorial007.py
+A	tests/test_tutorial/test_python_types/test_tutorial008.py
+A	tests/test_tutorial/test_python_types/test_tutorial008b.py
+A	tests/test_tutorial/test_python_types/test_tutorial009_tutorial009b.py
+A	tests/test_tutorial/test_python_types/test_tutorial009c.py
+A	tests/test_tutorial/test_python_types/test_tutorial010.py
+A	tests/test_tutorial/test_python_types/test_tutorial011.py
+A	tests/test_tutorial/test_python_types/test_tutorial012.py
+A	tests/test_tutorial/test_python_types/test_tutorial013.py
+A	tests/test_tutorial/test_query_params/test_tutorial001.py
+A	tests/test_tutorial/test_query_params/test_tutorial002.py
+A	tests/test_tutorial/test_query_params/test_tutorial003.py
+A	tests/test_tutorial/test_query_params/test_tutorial004.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial001.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial002.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial003.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial004.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial005.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial006.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial006c.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial007.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial008.py
+A	tests/test_tutorial/test_query_params_str_validations/test_tutorial009.py
+A	tests/test_tutorial/test_response_directly/test_tutorial002.py
+A	tests/test_tutorial/test_response_model/test_tutorial001_tutorial001_01.py
+A	tests/test_tutorial/test_response_model/test_tutorial002.py
+A	tests/test_tutorial/test_response_status_code/__init__.py
+A	tests/test_tutorial/test_response_status_code/test_tutorial001_tutorial002.py
+A	tests/test_tutorial/test_schema_extra_example/test_tutorial002.py
+A	tests/test_tutorial/test_schema_extra_example/test_tutorial003.py
+A	tests/test_tutorial/test_security/test_tutorial002.py
+A	tests/test_tutorial/test_security/test_tutorial004.py
+A	tests/test_tutorial/test_security/test_tutorial007.py
+A	tests/test_tutorial/test_settings/test_app01.py
+A	tests/test_tutorial/test_static_files/__init__.py
+A	tests/test_tutorial/test_static_files/test_tutorial001.py
+@@535b5daa317a9d1d1f9a1058e57650a7beefa861|2025-12-26
+
+M	fastapi/dependencies/utils.py
+M	fastapi/exceptions.py
+M	fastapi/openapi/utils.py
+M	fastapi/params.py
+M	fastapi/routing.py
+M	fastapi/temp_pydantic_v1_params.py
+M	fastapi/utils.py
+M	tests/benchmarks/test_general_performance.py
+M	tests/test_compat_params_v1.py
+M	tests/test_pydantic_v1_deprecation_warnings.py
+M	tests/test_regex_deprecated_body.py
+M	tests/test_regex_deprecated_params.py
+M	tests/test_schema_extra_examples.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py
+M	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial004.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001_pv1.py
+@@cd90c78391f86f3fd06d5b327bffad9666b05b44|2025-12-26
+
+M	fastapi/__init__.py
+@@34e884156f38dff4094a7764ff895c4d4b872060|2025-12-26
+
+M	tests/benchmarks/test_general_performance.py
+@@e3006305518a56ea35f62a31748ad26fe4356fcc|2025-12-27
+
+D	docs_src/request_form_models/tutorial002_pv1_an_py39.py
+D	docs_src/request_form_models/tutorial002_pv1_py39.py
+M	fastapi/_compat/__init__.py
+D	fastapi/_compat/main.py
+D	fastapi/_compat/may_v1.py
+D	fastapi/_compat/model_field.py
+M	fastapi/_compat/shared.py
+D	fastapi/_compat/v1.py
+M	fastapi/_compat/v2.py
+M	fastapi/datastructures.py
+M	fastapi/dependencies/utils.py
+M	fastapi/encoders.py
+M	fastapi/exceptions.py
+M	fastapi/openapi/models.py
+M	fastapi/openapi/utils.py
+M	fastapi/param_functions.py
+M	fastapi/params.py
+M	fastapi/routing.py
+D	fastapi/temp_pydantic_v1_params.py
+M	fastapi/utils.py
+M	tests/test_compat.py
+D	tests/test_compat_params_v1.py
+M	tests/test_datetime_custom_encoder.py
+D	tests/test_filter_pydantic_sub_model/__init__.py
+D	tests/test_filter_pydantic_sub_model/app_pv1.py
+D	tests/test_filter_pydantic_sub_model/test_filter_pydantic_sub_model_pv1.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_inherited_custom_class.py
+M	tests/test_jsonable_encoder.py
+D	tests/test_pydantic_v1_deprecation_warnings.py
+A	tests/test_pydantic_v1_error.py
+D	tests/test_pydantic_v1_v2_01.py
+D	tests/test_pydantic_v1_v2_list.py
+D	tests/test_pydantic_v1_v2_mixed.py
+D	tests/test_pydantic_v1_v2_multifile/__init__.py
+D	tests/test_pydantic_v1_v2_multifile/main.py
+D	tests/test_pydantic_v1_v2_multifile/modelsv1.py
+D	tests/test_pydantic_v1_v2_multifile/modelsv2.py
+D	tests/test_pydantic_v1_v2_multifile/modelsv2b.py
+D	tests/test_pydantic_v1_v2_multifile/test_multifile.py
+D	tests/test_pydantic_v1_v2_noneable.py
+M	tests/test_read_with_orm_mode.py
+M	tests/test_response_model_as_return_annotation.py
+D	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007_pv1.py
+D	tests/test_tutorial/test_pydantic_v1_in_v2/__init__.py
+D	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial001.py
+D	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py
+D	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py
+D	tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py
+D	tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py
+D	tests/test_tutorial/test_schema_extra_example/test_tutorial001_pv1.py
+M	tests/test_tutorial/test_settings/test_app03.py
+M	tests/test_tutorial/test_settings/test_tutorial001.py
+M	tests/utils.py
+@@8322a4445a3b25acd9b26b61192571b2d92f9bcd|2025-12-27
+
+M	fastapi/__init__.py
+@@44c849c4fc3636f54eae74ab4e586c8ca9f3fb59|2025-12-27
+
+M	tests/test_additional_properties_bool.py
+M	tests/test_additional_responses_custom_model_in_callback.py
+M	tests/test_annotated.py
+M	tests/test_application.py
+M	tests/test_dependency_duplicates.py
+M	tests/test_dependency_overrides.py
+M	tests/test_extra_routes.py
+M	tests/test_filter_pydantic_sub_model_pv2.py
+M	tests/test_forms_single_model.py
+M	tests/test_infer_param_optionality.py
+M	tests/test_multi_body_errors.py
+M	tests/test_multi_query_errors.py
+M	tests/test_openapi_examples.py
+M	tests/test_openapi_query_parameter_extension.py
+M	tests/test_openapi_servers.py
+M	tests/test_params_repr.py
+M	tests/test_path.py
+M	tests/test_query.py
+M	tests/test_regex_deprecated_body.py
+M	tests/test_regex_deprecated_params.py
+M	tests/test_request_params/test_body/test_list.py
+M	tests/test_request_params/test_body/test_optional_list.py
+M	tests/test_request_params/test_body/test_optional_str.py
+M	tests/test_request_params/test_body/test_required_str.py
+M	tests/test_request_params/test_cookie/test_optional_str.py
+M	tests/test_request_params/test_cookie/test_required_str.py
+M	tests/test_request_params/test_file/test_list.py
+M	tests/test_request_params/test_file/test_optional.py
+M	tests/test_request_params/test_file/test_optional_list.py
+M	tests/test_request_params/test_file/test_required.py
+M	tests/test_request_params/test_form/test_list.py
+M	tests/test_request_params/test_form/test_optional_list.py
+M	tests/test_request_params/test_form/test_optional_str.py
+M	tests/test_request_params/test_form/test_required_str.py
+M	tests/test_request_params/test_header/test_list.py
+M	tests/test_request_params/test_header/test_optional_list.py
+M	tests/test_request_params/test_header/test_optional_str.py
+M	tests/test_request_params/test_header/test_required_str.py
+M	tests/test_request_params/test_query/test_list.py
+M	tests/test_request_params/test_query/test_optional_list.py
+M	tests/test_request_params/test_query/test_optional_str.py
+M	tests/test_request_params/test_query/test_required_str.py
+M	tests/test_schema_extra_examples.py
+M	tests/test_security_oauth2.py
+M	tests/test_security_oauth2_optional.py
+M	tests/test_security_oauth2_optional_description.py
+M	tests/test_sub_callbacks.py
+M	tests/test_tuples.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial002.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial004.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial003.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial004.py
+M	tests/test_tutorial/test_bigger_applications/test_main.py
+M	tests/test_tutorial/test_body/test_tutorial001.py
+M	tests/test_tutorial/test_body_fields/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial003.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial009.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_cookie_params/test_tutorial001.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial002.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial002.py
+M	tests/test_tutorial/test_dependencies/test_tutorial006.py
+M	tests/test_tutorial/test_dependencies/test_tutorial012.py
+M	tests/test_tutorial/test_extra_data_types/test_tutorial001.py
+M	tests/test_tutorial/test_extra_models/test_tutorial003.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial005.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial006.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial003.py
+M	tests/test_tutorial/test_header_params/test_tutorial001.py
+M	tests/test_tutorial/test_header_params/test_tutorial002.py
+M	tests/test_tutorial/test_header_params/test_tutorial003.py
+M	tests/test_tutorial/test_openapi_callbacks/test_tutorial001.py
+M	tests/test_tutorial/test_path_params/test_tutorial005.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_query_params/test_tutorial005.py
+M	tests/test_tutorial/test_query_params/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial010.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial011.py
+M	tests/test_tutorial/test_request_files/test_tutorial001.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_02.py
+M	tests/test_tutorial/test_request_files/test_tutorial002.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial001.py
+M	tests/test_tutorial/test_request_forms/test_tutorial001.py
+M	tests/test_tutorial/test_request_forms_and_files/test_tutorial001.py
+M	tests/test_tutorial/test_response_model/test_tutorial003.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_01.py
+M	tests/test_tutorial/test_response_model/test_tutorial004.py
+M	tests/test_tutorial/test_response_model/test_tutorial005.py
+M	tests/test_tutorial/test_response_model/test_tutorial006.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial004.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial005.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial005.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+M	tests/test_union_body.py
+M	tests/test_union_body_discriminator.py
+M	tests/test_union_inherited_body.py
+@@1b42639296b47f1344e24c1789f649caabbee67c|2025-12-27
+
+M	tests/test_request_params/test_body/test_list.py
+M	tests/test_request_params/test_file/test_list.py
+M	tests/test_request_params/test_form/test_list.py
+M	tests/test_request_params/test_header/test_list.py
+M	tests/test_request_params/test_query/test_list.py
+@@3b1b4f034bebddb873d4bd8c1bb5f52aaae17240|2025-12-27
+
+M	scripts/translate.py
+@@d9b7b65b8139eca2a3a2b61c9a024ffd970d5c3c|2025-12-29
+
+M	scripts/translate.py
+@@d1c67c0055af1c0d187a55cf8ba3f020a73303c1|2026-01-11
+
+A	scripts/doc_parsing_utils.py
+A	scripts/tests/test_translation_fixer/conftest.py
+A	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_lines_number_mismatch.py
+A	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_mermaid.py
+A	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_number_mismatch.py
+A	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_wrong_lang_code.py
+A	scripts/tests/test_translation_fixer/test_code_includes/test_number_mismatch.py
+A	scripts/tests/test_translation_fixer/test_complex_doc/test_compex_doc.py
+A	scripts/tests/test_translation_fixer/test_header_permalinks/test_header_level_mismatch.py
+A	scripts/tests/test_translation_fixer/test_header_permalinks/test_header_number_mismatch.py
+A	scripts/tests/test_translation_fixer/test_html_links/test_html_links_number_mismatch.py
+A	scripts/tests/test_translation_fixer/test_markdown_links/test_mkd_links_number_mismatch.py
+A	scripts/translation_fixer.py
+@@7eac6e31695bd02d3607aa4416df50a02bc5445a|2026-01-10
+
+M	scripts/doc_parsing_utils.py
+M	scripts/docs.py
+M	scripts/notify_translations.py
+M	scripts/tests/test_translation_fixer/conftest.py
+M	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_lines_number_mismatch.py
+M	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_mermaid.py
+M	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_number_mismatch.py
+M	scripts/tests/test_translation_fixer/test_code_blocks/test_code_blocks_wrong_lang_code.py
+M	scripts/tests/test_translation_fixer/test_code_includes/test_number_mismatch.py
+M	scripts/tests/test_translation_fixer/test_complex_doc/test_compex_doc.py
+M	scripts/tests/test_translation_fixer/test_header_permalinks/test_header_level_mismatch.py
+M	scripts/tests/test_translation_fixer/test_header_permalinks/test_header_number_mismatch.py
+M	scripts/tests/test_translation_fixer/test_html_links/test_html_links_number_mismatch.py
+M	scripts/tests/test_translation_fixer/test_markdown_links/test_mkd_links_number_mismatch.py
+@@cefd50702a5269351fadbf8110628356bd505449|2026-01-10
+
+M	scripts/translate.py
+@@49653aa295eedd1f0deeae6d61f4324c70d74e32|2026-01-10
+
+M	scripts/translate.py
+@@6f977366a4154b762f257460b028f44e9686e5a6|2026-01-10
+
+M	scripts/docs.py
+@@cf8dc98aadc07d28c8f3dc0497324128e782c358|2026-01-10
+
+M	scripts/docs.py
+@@1054fbd2563c91ac7798ae25c486c426df9d7909|2026-01-11
+
+M	scripts/docs.py
+@@f3f498100f1d0edc344e200b215d42a6e46473fd|2026-02-03
+
+M	fastapi/_compat/v2.py
+M	fastapi/dependencies/utils.py
+M	fastapi/utils.py
+@@261736ab4c3d7a3ec642071ba6f9408ebf9618d1|2026-02-04
+
+M	fastapi/_compat/shared.py
+@@dc3278654f13614d255edca66954326966f6620d|2026-02-04
+
+M	docs_src/wsgi/tutorial001_py39.py
+M	fastapi/middleware/wsgi.py
+@@27b91d4ad606876a06f25ea82c989374d54311fd|2026-02-04
+
+M	scripts/translate.py
+@@741c7345eaecbeedd3ea83f6e7d1048b33ce332b|2026-02-04
+
+M	docs_src/app_testing/app_b_an_py310/main.py
+M	docs_src/app_testing/app_b_an_py39/main.py
+M	docs_src/app_testing/app_b_py310/main.py
+M	docs_src/app_testing/app_b_py39/main.py
+M	docs_src/body_updates/tutorial002_py310.py
+M	docs_src/body_updates/tutorial002_py39.py
+M	docs_src/path_operation_advanced_configuration/tutorial004_py310.py
+M	docs_src/path_operation_advanced_configuration/tutorial004_py39.py
+M	docs_src/path_operation_configuration/tutorial001_py310.py
+M	docs_src/path_operation_configuration/tutorial001_py39.py
+M	docs_src/path_operation_configuration/tutorial002_py310.py
+M	docs_src/path_operation_configuration/tutorial002_py39.py
+M	docs_src/path_operation_configuration/tutorial003_py310.py
+M	docs_src/path_operation_configuration/tutorial003_py39.py
+M	docs_src/path_operation_configuration/tutorial004_py310.py
+M	docs_src/path_operation_configuration/tutorial004_py39.py
+M	docs_src/path_operation_configuration/tutorial005_py310.py
+M	docs_src/path_operation_configuration/tutorial005_py39.py
+M	docs_src/security/tutorial004_an_py310.py
+M	docs_src/security/tutorial004_an_py39.py
+M	docs_src/security/tutorial004_py310.py
+M	docs_src/security/tutorial004_py39.py
+M	docs_src/security/tutorial005_an_py310.py
+M	docs_src/security/tutorial005_an_py39.py
+M	docs_src/security/tutorial005_py310.py
+M	docs_src/security/tutorial005_py39.py
+@@3a41403ccda1a727135fec91dea118ad8f2cf50a|2026-02-04
+
+M	fastapi/applications.py
+M	fastapi/exceptions.py
+M	fastapi/openapi/docs.py
+M	fastapi/param_functions.py
+M	fastapi/security/oauth2.py
+@@08dad5c69fbeac83616226b4d56b6c79b8683767|2026-02-04
+
+M	fastapi/openapi/utils.py
+A	tests/test_additional_responses_union_duplicate_anyof.py
+@@41352de24c41f3df540ea410696aa2116ab59394|2026-02-04
+
+M	fastapi/dependencies/utils.py
+M	tests/test_invalid_sequence_param.py
+@@61f95c9606ff548d449e9d1e0612d93e2ec3c97f|2026-02-04
+
+M	scripts/mkdocs_hooks.py
+@@3ee652dd0c9e5c1bc38b6cadb6a2a036866c0dd3|2026-02-04
+
+M	docs_src/metadata/tutorial001_1_py39.py
+M	tests/test_tutorial/test_metadata/test_tutorial001_1.py
+@@9df1f8293d979506cd75280ed4812658323c2c98|2026-02-04
+
+M	docs_src/app_testing/app_b_an_py310/main.py
+M	docs_src/app_testing/app_b_an_py39/main.py
+M	docs_src/app_testing/app_b_py310/main.py
+M	docs_src/app_testing/app_b_py39/main.py
+@@0748214c43d0793b56a309199f45b9bf78c0da26|2026-02-04
+
+M	fastapi/types.py
+@@741f77d571eeeb2cde4fe11dcfe038c4d925a046|2026-02-04
+
+M	fastapi/openapi/docs.py
+@@1d96b3e3f14fa5a226ae817d1095b868796beb60|2026-02-04
+
+M	fastapi/security/utils.py
+M	tests/test_security_http_base.py
+M	tests/test_security_oauth2_authorization_code_bearer.py
+@@09f5941f0e18db2b28b40d35a5da7a94c23eb9ed|2026-02-04
+
+M	fastapi/dependencies/utils.py
+A	tests/test_stringified_annotation_dependency_py314.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008.py
+M	tests/utils.py
+@@440bfd70a948c187dadb2e89ee7e94933e867a00|2026-02-04
+
+M	fastapi/encoders.py
+@@75c47187f31b6f60e59dda2d6db26984043ab95c|2026-02-04
+
+M	fastapi/openapi/utils.py
+M	tests/test_additional_properties.py
+M	tests/test_additional_properties_bool.py
+M	tests/test_additional_responses_custom_model_in_callback.py
+M	tests/test_additional_responses_default_validationerror.py
+M	tests/test_annotated.py
+M	tests/test_application.py
+M	tests/test_dependency_duplicates.py
+M	tests/test_enforce_once_required_parameter.py
+M	tests/test_extra_routes.py
+M	tests/test_filter_pydantic_sub_model_pv2.py
+M	tests/test_forms_single_param.py
+M	tests/test_generate_unique_id_function.py
+M	tests/test_get_model_definitions_formfeed_escape.py
+M	tests/test_get_request_body.py
+M	tests/test_include_router_defaults_overrides.py
+M	tests/test_infer_param_optionality.py
+M	tests/test_modules_same_name_body/test_main.py
+M	tests/test_multi_body_errors.py
+M	tests/test_multi_query_errors.py
+M	tests/test_no_schema_split.py
+M	tests/test_openapi_examples.py
+M	tests/test_openapi_query_parameter_extension.py
+M	tests/test_openapi_separate_input_output_schemas.py
+M	tests/test_param_in_path_and_dependency.py
+M	tests/test_param_include_in_schema.py
+M	tests/test_put_no_body.py
+M	tests/test_regex_deprecated_body.py
+M	tests/test_regex_deprecated_params.py
+M	tests/test_repeated_dependency_schema.py
+M	tests/test_repeated_parameter_alias.py
+M	tests/test_reponse_set_reponse_code_empty.py
+M	tests/test_request_body_parameters_media_type.py
+M	tests/test_schema_extra_examples.py
+M	tests/test_security_oauth2.py
+M	tests/test_security_oauth2_optional.py
+M	tests/test_security_oauth2_optional_description.py
+M	tests/test_starlette_exception.py
+M	tests/test_sub_callbacks.py
+M	tests/test_tuples.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial001.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial002.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial003.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial004.py
+M	tests/test_tutorial/test_bigger_applications/test_main.py
+M	tests/test_tutorial/test_body/test_tutorial001.py
+M	tests/test_tutorial/test_body/test_tutorial002.py
+M	tests/test_tutorial/test_body/test_tutorial003.py
+M	tests/test_tutorial/test_body/test_tutorial004.py
+M	tests/test_tutorial/test_body_fields/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial002.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial003.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial004.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial005.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial001_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial004.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial005.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial006.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial007.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial008.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial009.py
+M	tests/test_tutorial/test_body_updates/test_tutorial001.py
+M	tests/test_tutorial/test_body_updates/test_tutorial002.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_cookie_params/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial003.py
+M	tests/test_tutorial/test_dependencies/test_tutorial001_tutorial001_02.py
+M	tests/test_tutorial/test_dependencies/test_tutorial002_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_dependencies/test_tutorial005.py
+M	tests/test_tutorial/test_dependencies/test_tutorial006.py
+M	tests/test_tutorial/test_dependencies/test_tutorial011.py
+M	tests/test_tutorial/test_dependencies/test_tutorial012.py
+M	tests/test_tutorial/test_encoder/test_tutorial001.py
+M	tests/test_tutorial/test_events/test_tutorial001.py
+M	tests/test_tutorial/test_events/test_tutorial003.py
+M	tests/test_tutorial/test_extra_data_types/test_tutorial001.py
+M	tests/test_tutorial/test_extra_models/test_tutorial001_tutorial002.py
+M	tests/test_tutorial/test_extra_models/test_tutorial003.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial001.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial002.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial003.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial004.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial001.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial002.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial003.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial004.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial005.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial006.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial003.py
+M	tests/test_tutorial/test_header_params/test_tutorial001.py
+M	tests/test_tutorial/test_header_params/test_tutorial002.py
+M	tests/test_tutorial/test_header_params/test_tutorial003.py
+M	tests/test_tutorial/test_openapi_callbacks/test_tutorial001.py
+M	tests/test_tutorial/test_openapi_webhooks/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial004.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial002.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_path_params/test_tutorial001.py
+M	tests/test_tutorial/test_path_params/test_tutorial002.py
+M	tests/test_tutorial/test_path_params/test_tutorial003.py
+M	tests/test_tutorial/test_path_params/test_tutorial004.py
+M	tests/test_tutorial/test_path_params/test_tutorial005.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial001.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial004.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial005.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial006.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_query_params/test_tutorial001.py
+M	tests/test_tutorial/test_query_params/test_tutorial002.py
+M	tests/test_tutorial/test_query_params/test_tutorial003.py
+M	tests/test_tutorial/test_query_params/test_tutorial004.py
+M	tests/test_tutorial/test_query_params/test_tutorial005.py
+M	tests/test_tutorial/test_query_params/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial001.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial002.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial003.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial004.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial005.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial006c.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial007.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial008.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial009.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial010.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial011.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial012.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial013.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial014.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial015.py
+M	tests/test_tutorial/test_request_files/test_tutorial001.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_02.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_03.py
+M	tests/test_tutorial/test_request_files/test_tutorial002.py
+M	tests/test_tutorial/test_request_files/test_tutorial003.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial001.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002.py
+M	tests/test_tutorial/test_request_forms/test_tutorial001.py
+M	tests/test_tutorial/test_request_forms_and_files/test_tutorial001.py
+M	tests/test_tutorial/test_response_directly/test_tutorial001.py
+M	tests/test_tutorial/test_response_model/test_tutorial001_tutorial001_01.py
+M	tests/test_tutorial/test_response_model/test_tutorial002.py
+M	tests/test_tutorial/test_response_model/test_tutorial003.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_01.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_02.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_05.py
+M	tests/test_tutorial/test_response_model/test_tutorial004.py
+M	tests/test_tutorial/test_response_model/test_tutorial005.py
+M	tests/test_tutorial/test_response_model/test_tutorial006.py
+M	tests/test_tutorial/test_response_status_code/test_tutorial001_tutorial002.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial002.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial003.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial004.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial005.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial004.py
+M	tests/test_tutorial/test_security/test_tutorial005.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial001.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial002.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+M	tests/test_tutorial/test_using_request_directly/test_tutorial001.py
+M	tests/test_union_body.py
+M	tests/test_union_body_discriminator.py
+M	tests/test_union_body_discriminator_annotated.py
+M	tests/test_union_forms.py
+M	tests/test_union_inherited_body.py
+M	tests/test_webhooks_security.py
+@@aea61373ae0c97b32611fc2dc993e84a9729edf8|2026-02-04
+
+M	scripts/translate.py
+@@b0e99d66e80426f3f13dd4bcbcb78d2a39ec10b5|2026-02-04
+
+M	scripts/docs.py
+@@84a5bcf82d265eb72fc2845f6625785a1524f023|2026-02-04
+
+M	scripts/translate.py
+@@1de0de56c8e9f90d1e8f5fe82323f343d0c2a936|2026-02-04
+
+M	fastapi/__init__.py
+@@0e68d36cd5796384e833e97b57e98d17adc3c5ff|2026-02-04
+
+M	scripts/docs.py
+@@b49435becdf53942be248fc2ffc7f53df5ac313c|2026-02-05
+
+M	fastapi/dependencies/utils.py
+A	tests/test_response_dependency.py
+@@97145588f5442aa7c3830173813d5d1a2c893521|2026-02-05
+
+M	fastapi/dependencies/utils.py
+A	tests/test_dependency_pep695.py
+@@c5fd75a321496b1f8212744bde217ec8ea956154|2026-02-06
+
+M	fastapi/dependencies/utils.py
+A	tests/test_json_type.py
+@@23ddf09dd197ba099edc1b06eba61f7fc20a5ade|2026-02-05
+
+M	scripts/translate.py
+@@72325f698f7ab55e7df2f7fc40cc52693eadd687|2026-02-05
+
+M	scripts/docs.py
+@@570e592a03c37c0436fea3727bd1be873417d9fb|2026-02-05
+
+M	scripts/docs.py
+@@79406a4b04078155ccc03e2d48ca0799836cfb4b|2026-02-05
+
+M	fastapi/__init__.py
+@@f9f79926047d7f5d8e0127dd585e7683ee57e9f7|2026-02-06
+
+M	fastapi/routing.py
+M	tests/test_router_events.py
+@@36985f5f25a5a706e5c9bd4630a3c74f45f6bfe7|2026-02-06
+
+M	fastapi/__init__.py
+@@3c49346238643287780d9f0d673f88b0d02df109|2026-02-06
+
+M	fastapi/_compat/__init__.py
+M	fastapi/_compat/shared.py
+M	fastapi/_compat/v2.py
+M	fastapi/routing.py
+M	fastapi/utils.py
+@@cf55bade7ea6e4bf85a167e8aed1c6167e7a4196|2026-02-06
+
+M	fastapi/_compat/__init__.py
+M	fastapi/_compat/v2.py
+M	fastapi/dependencies/utils.py
+M	fastapi/openapi/utils.py
+M	fastapi/routing.py
+@@d59fbc3494940c9afe675cc89271bd0fa744574f|2026-02-07
+
+M	fastapi/_compat/__init__.py
+M	fastapi/_compat/shared.py
+M	fastapi/_compat/v2.py
+M	fastapi/dependencies/utils.py
+M	fastapi/openapi/models.py
+M	fastapi/openapi/utils.py
+M	fastapi/routing.py
+M	fastapi/utils.py
+@@8eac94bd91c212a2aab676acd7f8e94cd3097dd0|2026-02-07
+
+M	fastapi/__init__.py
+@@2e7d3754cd1c85feb4dfa14ee29a509133cfc203|2026-02-07
+
+M	fastapi/_compat/__init__.py
+M	fastapi/_compat/v2.py
+M	fastapi/dependencies/utils.py
+M	fastapi/openapi/utils.py
+@@9f4ecf562cffd79a2d6bff0eb333df5669bd70e1|2026-02-08
+
+M	tests/test_additional_properties.py
+M	tests/test_additional_properties_bool.py
+M	tests/test_additional_response_extra.py
+M	tests/test_additional_responses_custom_validationerror.py
+M	tests/test_additional_responses_default_validationerror.py
+M	tests/test_additional_responses_response_class.py
+M	tests/test_additional_responses_router.py
+M	tests/test_additional_responses_union_duplicate_anyof.py
+M	tests/test_annotated.py
+M	tests/test_application.py
+M	tests/test_computed_fields.py
+M	tests/test_custom_route_class.py
+M	tests/test_dependency_duplicates.py
+M	tests/test_deprecated_openapi_prefix.py
+M	tests/test_duplicate_models_openapi.py
+M	tests/test_enforce_once_required_parameter.py
+M	tests/test_extra_routes.py
+M	tests/test_forms_single_param.py
+M	tests/test_generate_unique_id_function.py
+M	tests/test_generic_parameterless_depends.py
+M	tests/test_get_request_body.py
+M	tests/test_include_router_defaults_overrides.py
+M	tests/test_infer_param_optionality.py
+M	tests/test_modules_same_name_body/test_main.py
+M	tests/test_multi_body_errors.py
+M	tests/test_multi_query_errors.py
+M	tests/test_openapi_examples.py
+M	tests/test_openapi_query_parameter_extension.py
+M	tests/test_openapi_route_extensions.py
+M	tests/test_openapi_separate_input_output_schemas.py
+M	tests/test_param_in_path_and_dependency.py
+M	tests/test_param_include_in_schema.py
+M	tests/test_put_no_body.py
+M	tests/test_regex_deprecated_params.py
+M	tests/test_repeated_dependency_schema.py
+M	tests/test_repeated_parameter_alias.py
+M	tests/test_reponse_set_reponse_code_empty.py
+M	tests/test_request_body_parameters_media_type.py
+M	tests/test_request_params/test_cookie/test_optional_str.py
+M	tests/test_request_params/test_cookie/test_required_str.py
+M	tests/test_request_params/test_header/test_list.py
+M	tests/test_request_params/test_header/test_optional_list.py
+M	tests/test_request_params/test_header/test_optional_str.py
+M	tests/test_request_params/test_header/test_required_str.py
+M	tests/test_request_params/test_path/test_required_str.py
+M	tests/test_request_params/test_query/test_list.py
+M	tests/test_request_params/test_query/test_optional_list.py
+M	tests/test_request_params/test_query/test_optional_str.py
+M	tests/test_request_params/test_query/test_required_str.py
+M	tests/test_response_by_alias.py
+M	tests/test_response_class_no_mediatype.py
+M	tests/test_response_code_no_body.py
+M	tests/test_response_model_as_return_annotation.py
+M	tests/test_response_model_sub_types.py
+M	tests/test_schema_extra_examples.py
+M	tests/test_security_api_key_cookie.py
+M	tests/test_security_api_key_cookie_description.py
+M	tests/test_security_api_key_cookie_optional.py
+M	tests/test_security_api_key_header.py
+M	tests/test_security_api_key_header_description.py
+M	tests/test_security_api_key_header_optional.py
+M	tests/test_security_api_key_query.py
+M	tests/test_security_api_key_query_description.py
+M	tests/test_security_api_key_query_optional.py
+M	tests/test_security_http_base.py
+M	tests/test_security_http_base_description.py
+M	tests/test_security_http_base_optional.py
+M	tests/test_security_http_basic_optional.py
+M	tests/test_security_http_basic_realm.py
+M	tests/test_security_http_basic_realm_description.py
+M	tests/test_security_http_bearer.py
+M	tests/test_security_http_bearer_description.py
+M	tests/test_security_http_bearer_optional.py
+M	tests/test_security_http_digest.py
+M	tests/test_security_http_digest_description.py
+M	tests/test_security_http_digest_optional.py
+M	tests/test_security_oauth2.py
+M	tests/test_security_oauth2_authorization_code_bearer.py
+M	tests/test_security_oauth2_authorization_code_bearer_description.py
+M	tests/test_security_oauth2_optional.py
+M	tests/test_security_oauth2_optional_description.py
+M	tests/test_security_oauth2_password_bearer_optional.py
+M	tests/test_security_oauth2_password_bearer_optional_description.py
+M	tests/test_security_openid_connect.py
+M	tests/test_security_openid_connect_description.py
+M	tests/test_security_openid_connect_optional.py
+M	tests/test_starlette_exception.py
+M	tests/test_sub_callbacks.py
+M	tests/test_tuples.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial001.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial002.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial003.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial004.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial001.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial002.py
+M	tests/test_tutorial/test_bigger_applications/test_main.py
+M	tests/test_tutorial/test_body/test_tutorial001.py
+M	tests/test_tutorial/test_body/test_tutorial002.py
+M	tests/test_tutorial/test_body/test_tutorial003.py
+M	tests/test_tutorial/test_body/test_tutorial004.py
+M	tests/test_tutorial/test_body_fields/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial002.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial003.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial004.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial005.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial001_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial004.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial005.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial006.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial007.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial008.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial009.py
+M	tests/test_tutorial/test_body_updates/test_tutorial001.py
+M	tests/test_tutorial/test_body_updates/test_tutorial002.py
+M	tests/test_tutorial/test_conditional_openapi/test_tutorial001.py
+M	tests/test_tutorial/test_cookie_params/test_tutorial001.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial002_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_custom_response/test_tutorial005.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006c.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial003.py
+M	tests/test_tutorial/test_debugging/test_tutorial001.py
+M	tests/test_tutorial/test_dependencies/test_tutorial001_tutorial001_02.py
+M	tests/test_tutorial/test_dependencies/test_tutorial002_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_dependencies/test_tutorial005.py
+M	tests/test_tutorial/test_dependencies/test_tutorial006.py
+M	tests/test_tutorial/test_dependencies/test_tutorial011.py
+M	tests/test_tutorial/test_dependencies/test_tutorial012.py
+M	tests/test_tutorial/test_encoder/test_tutorial001.py
+M	tests/test_tutorial/test_events/test_tutorial001.py
+M	tests/test_tutorial/test_events/test_tutorial002.py
+M	tests/test_tutorial/test_events/test_tutorial003.py
+M	tests/test_tutorial/test_extending_openapi/test_tutorial001.py
+M	tests/test_tutorial/test_extra_models/test_tutorial001_tutorial002.py
+M	tests/test_tutorial/test_extra_models/test_tutorial004.py
+M	tests/test_tutorial/test_extra_models/test_tutorial005.py
+M	tests/test_tutorial/test_first_steps/test_tutorial001_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial001.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial002.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial003.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial004.py
+M	tests/test_tutorial/test_graphql/test_tutorial001.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial001.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial002.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial003.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial004.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial005.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial006.py
+M	tests/test_tutorial/test_header_params/test_tutorial001.py
+M	tests/test_tutorial/test_header_params/test_tutorial002.py
+M	tests/test_tutorial/test_header_params/test_tutorial003.py
+M	tests/test_tutorial/test_metadata/test_tutorial001.py
+M	tests/test_tutorial/test_metadata/test_tutorial001_1.py
+M	tests/test_tutorial/test_metadata/test_tutorial002.py
+M	tests/test_tutorial/test_metadata/test_tutorial003.py
+M	tests/test_tutorial/test_metadata/test_tutorial004.py
+M	tests/test_tutorial/test_middleware/test_tutorial001.py
+M	tests/test_tutorial/test_openapi_callbacks/test_tutorial001.py
+M	tests/test_tutorial/test_openapi_webhooks/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial002.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial003.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial004.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial006.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial002.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial002b.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial006.py
+M	tests/test_tutorial/test_path_params/test_tutorial001.py
+M	tests/test_tutorial/test_path_params/test_tutorial002.py
+M	tests/test_tutorial/test_path_params/test_tutorial003.py
+M	tests/test_tutorial/test_path_params/test_tutorial003b.py
+M	tests/test_tutorial/test_path_params/test_tutorial004.py
+M	tests/test_tutorial/test_path_params/test_tutorial005.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial001.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial004.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial005.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial006.py
+M	tests/test_tutorial/test_query_params/test_tutorial001.py
+M	tests/test_tutorial/test_query_params/test_tutorial002.py
+M	tests/test_tutorial/test_query_params/test_tutorial003.py
+M	tests/test_tutorial/test_query_params/test_tutorial004.py
+M	tests/test_tutorial/test_query_params/test_tutorial005.py
+M	tests/test_tutorial/test_query_params/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial001.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial002.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial003.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial004.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial005.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial006c.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial007.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial008.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial009.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial010.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial011.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial012.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial013.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial014.py
+M	tests/test_tutorial/test_request_files/test_tutorial001.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_03.py
+M	tests/test_tutorial/test_request_files/test_tutorial002.py
+M	tests/test_tutorial/test_request_files/test_tutorial003.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial001.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002.py
+M	tests/test_tutorial/test_request_forms/test_tutorial001.py
+M	tests/test_tutorial/test_request_forms_and_files/test_tutorial001.py
+M	tests/test_tutorial/test_response_directly/test_tutorial001.py
+M	tests/test_tutorial/test_response_directly/test_tutorial002.py
+M	tests/test_tutorial/test_response_model/test_tutorial001_tutorial001_01.py
+M	tests/test_tutorial/test_response_model/test_tutorial002.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_02.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_03.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_05.py
+M	tests/test_tutorial/test_response_status_code/test_tutorial001_tutorial002.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial002.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial003.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial004.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial005.py
+M	tests/test_tutorial/test_security/test_tutorial001.py
+M	tests/test_tutorial/test_security/test_tutorial002.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial004.py
+M	tests/test_tutorial/test_security/test_tutorial006.py
+M	tests/test_tutorial/test_security/test_tutorial007.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial001.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial002.py
+M	tests/test_tutorial/test_settings/test_app01.py
+M	tests/test_tutorial/test_static_files/test_tutorial001.py
+M	tests/test_tutorial/test_sub_applications/test_tutorial001.py
+M	tests/test_tutorial/test_testing/test_main_a.py
+M	tests/test_tutorial/test_testing/test_tutorial001.py
+M	tests/test_tutorial/test_using_request_directly/test_tutorial001.py
+M	tests/test_union_body.py
+M	tests/test_union_forms.py
+M	tests/test_union_inherited_body.py
+M	tests/test_webhooks_security.py
+@@dedf1409fe8c095b8881ab732e132e66e9eae997|2026-02-08
+
+M	fastapi/__init__.py
+@@376e1085807ddf6f899189340eb0d0217dbb74f5|2026-02-08
+
+M	scripts/docs.py
+@@227cb85a03ec6522f641467fbf6af9bc5b1c2e75|2026-02-09
+
+M	tests/test_request_params/test_path/test_required_str.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial001_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_custom_response/test_tutorial002_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial010.py
+@@ed2512a5ec33d9d70f7a9ef2e5f9fe52d3b77ab2|2026-02-09
+
+M	fastapi/routing.py
+M	tests/test_router_events.py
+@@0a4033aeeedcf8243502794648b25059e950e499|2026-02-09
+
+M	fastapi/__init__.py
+@@66dc695071d8a040db72d5546eb848a58b41152e|2026-02-10
+
+M	fastapi/exceptions.py
+@@df950111fe97c8040e49f4600d6f563456bbdba6|2026-02-10
+
+M	fastapi/routing.py
+A	tests/test_router_circular_import.py
+@@25270fcee0c71c3bc661e40501fa3838beb6d99b|2026-02-10
+
+M	fastapi/dependencies/utils.py
+@@38f965985e3111162070136acf92b0843c1d48b8|2026-02-10
+
+A	tests/test_list_bytes_file_order_preserved_issue_14811.py
+@@6ce5e3e961876c39d8a60a3a2cb4147a6748d116|2026-02-10
+
+M	tests/test_list_bytes_file_order_preserved_issue_14811.py
+@@8f82c94de0ff641a239db59e58dfdc6010a4b26a|2026-02-10
+
+M	fastapi/__init__.py
+@@ffb8965260c71657f26644673f218b99b1315cc7|2026-02-11
+
+M	pdm_build.py
+@@aac30fd7071d79798130137728aeb363c8c5f695|2026-02-11
+
+M	pdm_build.py
+@@bdd20051c42d08762b2cdcc6571e4356014de572|2026-02-11
+
+M	fastapi/__init__.py
+@@ad4e8e006016e088dbccdb73305a58a1338b1ad9|2026-02-11
+
+M	fastapi/_compat/shared.py
+M	fastapi/dependencies/utils.py
+A	tests/test_dependencies_utils.py
+@@3da206c06df1283518a54b18f27bed33f2d22612|2026-02-11
+
+M	fastapi/_compat/v2.py
+M	fastapi/applications.py
+M	fastapi/background.py
+M	fastapi/datastructures.py
+M	fastapi/dependencies/models.py
+M	fastapi/encoders.py
+M	fastapi/exceptions.py
+M	fastapi/openapi/docs.py
+M	fastapi/openapi/models.py
+M	fastapi/openapi/utils.py
+M	fastapi/param_functions.py
+M	fastapi/params.py
+M	fastapi/routing.py
+M	fastapi/security/api_key.py
+M	fastapi/security/http.py
+M	fastapi/security/oauth2.py
+M	fastapi/security/open_id_connect_url.py
+M	fastapi/security/utils.py
+M	fastapi/types.py
+M	fastapi/utils.py
+@@c9e2277d8b3b0feead4bdad97fca7cf05c9263fd|2026-02-12
+
+A	docs_src/additional_responses/tutorial001_py310.py
+D	docs_src/additional_responses/tutorial002_py39.py
+A	docs_src/additional_responses/tutorial003_py310.py
+D	docs_src/additional_responses/tutorial004_py39.py
+D	docs_src/additional_status_codes/tutorial001_an_py39.py
+D	docs_src/additional_status_codes/tutorial001_py39.py
+A	docs_src/advanced_middleware/tutorial001_py310.py
+A	docs_src/advanced_middleware/tutorial002_py310.py
+A	docs_src/advanced_middleware/tutorial003_py310.py
+R100	docs_src/app_testing/app_b_an_py39/__init__.py	docs_src/app_testing/app_a_py310/__init__.py
+A	docs_src/app_testing/app_a_py310/main.py
+A	docs_src/app_testing/app_a_py310/test_main.py
+D	docs_src/app_testing/app_b_an_py39/main.py
+D	docs_src/app_testing/app_b_an_py39/test_main.py
+D	docs_src/app_testing/app_b_py39/main.py
+D	docs_src/app_testing/app_b_py39/test_main.py
+A	docs_src/app_testing/tutorial001_py310.py
+A	docs_src/app_testing/tutorial002_py310.py
+A	docs_src/app_testing/tutorial003_py310.py
+A	docs_src/app_testing/tutorial004_py310.py
+R100	docs_src/app_testing/app_b_py39/__init__.py	docs_src/async_tests/app_a_py310/__init__.py
+A	docs_src/async_tests/app_a_py310/main.py
+A	docs_src/async_tests/app_a_py310/test_main.py
+A	docs_src/authentication_error_status_code/tutorial001_an_py310.py
+A	docs_src/background_tasks/tutorial001_py310.py
+D	docs_src/background_tasks/tutorial002_an_py39.py
+D	docs_src/background_tasks/tutorial002_py39.py
+A	docs_src/behind_a_proxy/tutorial001_01_py310.py
+A	docs_src/behind_a_proxy/tutorial001_py310.py
+A	docs_src/behind_a_proxy/tutorial002_py310.py
+A	docs_src/behind_a_proxy/tutorial003_py310.py
+A	docs_src/behind_a_proxy/tutorial004_py310.py
+R100	docs_src/bigger_applications/app_py39/internal/__init__.py	docs_src/bigger_applications/app_an_py310/__init__.py
+A	docs_src/bigger_applications/app_an_py310/dependencies.py
+R100	docs_src/bigger_applications/app_py39/routers/__init__.py	docs_src/bigger_applications/app_an_py310/internal/__init__.py
+R100	docs_src/bigger_applications/app_py39/internal/admin.py	docs_src/bigger_applications/app_an_py310/internal/admin.py
+A	docs_src/bigger_applications/app_an_py310/main.py
+A	docs_src/bigger_applications/app_an_py310/routers/__init__.py
+R100	docs_src/bigger_applications/app_py39/routers/items.py	docs_src/bigger_applications/app_an_py310/routers/items.py
+R100	docs_src/bigger_applications/app_py39/routers/users.py	docs_src/bigger_applications/app_an_py310/routers/users.py
+D	docs_src/body/tutorial001_py39.py
+D	docs_src/body/tutorial002_py39.py
+D	docs_src/body/tutorial003_py39.py
+D	docs_src/body/tutorial004_py39.py
+D	docs_src/body_fields/tutorial001_an_py39.py
+D	docs_src/body_fields/tutorial001_py39.py
+D	docs_src/body_multiple_params/tutorial001_an_py39.py
+D	docs_src/body_multiple_params/tutorial001_py39.py
+D	docs_src/body_multiple_params/tutorial002_py39.py
+D	docs_src/body_multiple_params/tutorial003_an_py39.py
+D	docs_src/body_multiple_params/tutorial003_py39.py
+D	docs_src/body_multiple_params/tutorial004_an_py39.py
+D	docs_src/body_multiple_params/tutorial004_py39.py
+D	docs_src/body_multiple_params/tutorial005_an_py39.py
+D	docs_src/body_multiple_params/tutorial005_py39.py
+D	docs_src/body_nested_models/tutorial001_py39.py
+D	docs_src/body_nested_models/tutorial002_py39.py
+D	docs_src/body_nested_models/tutorial003_py39.py
+D	docs_src/body_nested_models/tutorial004_py39.py
+D	docs_src/body_nested_models/tutorial005_py39.py
+D	docs_src/body_nested_models/tutorial006_py39.py
+D	docs_src/body_nested_models/tutorial007_py39.py
+A	docs_src/body_nested_models/tutorial008_py310.py
+A	docs_src/body_nested_models/tutorial009_py310.py
+D	docs_src/body_updates/tutorial001_py39.py
+D	docs_src/body_updates/tutorial002_py39.py
+A	docs_src/conditional_openapi/tutorial001_py310.py
+A	docs_src/configure_swagger_ui/tutorial001_py310.py
+A	docs_src/configure_swagger_ui/tutorial002_py310.py
+A	docs_src/configure_swagger_ui/tutorial003_py310.py
+D	docs_src/cookie_param_models/tutorial001_an_py39.py
+D	docs_src/cookie_param_models/tutorial001_py39.py
+D	docs_src/cookie_param_models/tutorial002_an_py39.py
+D	docs_src/cookie_param_models/tutorial002_py39.py
+D	docs_src/cookie_params/tutorial001_an_py39.py
+D	docs_src/cookie_params/tutorial001_py39.py
+A	docs_src/cors/tutorial001_py310.py
+A	docs_src/custom_docs_ui/tutorial001_py310.py
+A	docs_src/custom_docs_ui/tutorial002_py310.py
+D	docs_src/custom_request_and_route/tutorial001_an_py39.py
+D	docs_src/custom_request_and_route/tutorial001_py39.py
+D	docs_src/custom_request_and_route/tutorial002_an_py39.py
+D	docs_src/custom_request_and_route/tutorial002_py39.py
+D	docs_src/custom_request_and_route/tutorial003_py39.py
+A	docs_src/custom_response/tutorial001_py310.py
+A	docs_src/custom_response/tutorial001b_py310.py
+A	docs_src/custom_response/tutorial002_py310.py
+A	docs_src/custom_response/tutorial003_py310.py
+A	docs_src/custom_response/tutorial004_py310.py
+A	docs_src/custom_response/tutorial005_py310.py
+A	docs_src/custom_response/tutorial006_py310.py
+A	docs_src/custom_response/tutorial006b_py310.py
+A	docs_src/custom_response/tutorial006c_py310.py
+A	docs_src/custom_response/tutorial007_py310.py
+A	docs_src/custom_response/tutorial008_py310.py
+A	docs_src/custom_response/tutorial009_py310.py
+A	docs_src/custom_response/tutorial009b_py310.py
+A	docs_src/custom_response/tutorial009c_py310.py
+A	docs_src/custom_response/tutorial010_py310.py
+D	docs_src/dataclasses_/tutorial001_py39.py
+D	docs_src/dataclasses_/tutorial002_py39.py
+D	docs_src/dataclasses_/tutorial003_py39.py
+A	docs_src/debugging/tutorial001_py310.py
+D	docs_src/dependencies/tutorial001_02_an_py39.py
+D	docs_src/dependencies/tutorial001_an_py39.py
+D	docs_src/dependencies/tutorial001_py39.py
+D	docs_src/dependencies/tutorial002_an_py39.py
+D	docs_src/dependencies/tutorial002_py39.py
+D	docs_src/dependencies/tutorial003_an_py39.py
+D	docs_src/dependencies/tutorial003_py39.py
+D	docs_src/dependencies/tutorial004_an_py39.py
+D	docs_src/dependencies/tutorial004_py39.py
+D	docs_src/dependencies/tutorial005_an_py39.py
+D	docs_src/dependencies/tutorial005_py39.py
+A	docs_src/dependencies/tutorial006_an_py310.py
+A	docs_src/dependencies/tutorial006_py310.py
+A	docs_src/dependencies/tutorial007_py310.py
+A	docs_src/dependencies/tutorial008_an_py310.py
+A	docs_src/dependencies/tutorial008_py310.py
+A	docs_src/dependencies/tutorial008b_an_py310.py
+A	docs_src/dependencies/tutorial008b_py310.py
+A	docs_src/dependencies/tutorial008c_an_py310.py
+A	docs_src/dependencies/tutorial008c_py310.py
+A	docs_src/dependencies/tutorial008d_an_py310.py
+A	docs_src/dependencies/tutorial008d_py310.py
+A	docs_src/dependencies/tutorial008e_an_py310.py
+A	docs_src/dependencies/tutorial008e_py310.py
+A	docs_src/dependencies/tutorial010_py310.py
+A	docs_src/dependencies/tutorial011_an_py310.py
+A	docs_src/dependencies/tutorial011_py310.py
+A	docs_src/dependencies/tutorial012_an_py310.py
+A	docs_src/dependencies/tutorial012_py310.py
+D	docs_src/dependency_testing/tutorial001_an_py39.py
+D	docs_src/dependency_testing/tutorial001_py39.py
+D	docs_src/encoder/tutorial001_py39.py
+A	docs_src/events/tutorial001_py310.py
+A	docs_src/events/tutorial002_py310.py
+A	docs_src/events/tutorial003_py310.py
+A	docs_src/extending_openapi/tutorial001_py310.py
+D	docs_src/extra_data_types/tutorial001_an_py39.py
+D	docs_src/extra_data_types/tutorial001_py39.py
+D	docs_src/extra_models/tutorial001_py39.py
+D	docs_src/extra_models/tutorial002_py39.py
+D	docs_src/extra_models/tutorial003_py39.py
+A	docs_src/extra_models/tutorial004_py310.py
+A	docs_src/extra_models/tutorial005_py310.py
+A	docs_src/first_steps/tutorial001_py310.py
+A	docs_src/first_steps/tutorial003_py310.py
+A	docs_src/generate_clients/tutorial001_py310.py
+A	docs_src/generate_clients/tutorial002_py310.py
+A	docs_src/generate_clients/tutorial003_py310.py
+A	docs_src/generate_clients/tutorial004_py310.py
+A	docs_src/graphql_/tutorial001_py310.py
+A	docs_src/handling_errors/tutorial001_py310.py
+A	docs_src/handling_errors/tutorial002_py310.py
+A	docs_src/handling_errors/tutorial003_py310.py
+A	docs_src/handling_errors/tutorial004_py310.py
+A	docs_src/handling_errors/tutorial005_py310.py
+A	docs_src/handling_errors/tutorial006_py310.py
+D	docs_src/header_param_models/tutorial001_an_py39.py
+D	docs_src/header_param_models/tutorial001_py39.py
+D	docs_src/header_param_models/tutorial002_an_py39.py
+D	docs_src/header_param_models/tutorial002_py39.py
+D	docs_src/header_param_models/tutorial003_an_py39.py
+D	docs_src/header_param_models/tutorial003_py39.py
+D	docs_src/header_params/tutorial001_an_py39.py
+D	docs_src/header_params/tutorial001_py39.py
+D	docs_src/header_params/tutorial002_an_py39.py
+D	docs_src/header_params/tutorial002_py39.py
+D	docs_src/header_params/tutorial003_an_py39.py
+D	docs_src/header_params/tutorial003_py39.py
+A	docs_src/metadata/tutorial001_1_py310.py
+A	docs_src/metadata/tutorial001_py310.py
+A	docs_src/metadata/tutorial002_py310.py
+A	docs_src/metadata/tutorial003_py310.py
+A	docs_src/metadata/tutorial004_py310.py
+A	docs_src/middleware/tutorial001_py310.py
+D	docs_src/openapi_callbacks/tutorial001_py39.py
+A	docs_src/openapi_webhooks/tutorial001_py310.py
+A	docs_src/path_operation_advanced_configuration/tutorial001_py310.py
+A	docs_src/path_operation_advanced_configuration/tutorial002_py310.py
+A	docs_src/path_operation_advanced_configuration/tutorial003_py310.py
+D	docs_src/path_operation_advanced_configuration/tutorial004_py39.py
+A	docs_src/path_operation_advanced_configuration/tutorial005_py310.py
+A	docs_src/path_operation_advanced_configuration/tutorial006_py310.py
+R068	docs_src/path_operation_advanced_configuration/tutorial007_pv1_py39.py	docs_src/path_operation_advanced_configuration/tutorial007_py310.py
+D	docs_src/path_operation_configuration/tutorial001_py39.py
+D	docs_src/path_operation_configuration/tutorial002_py39.py
+A	docs_src/path_operation_configuration/tutorial002b_py310.py
+D	docs_src/path_operation_configuration/tutorial003_py39.py
+D	docs_src/path_operation_configuration/tutorial004_py39.py
+D	docs_src/path_operation_configuration/tutorial005_py39.py
+A	docs_src/path_operation_configuration/tutorial006_py310.py
+A	docs_src/path_params/tutorial001_py310.py
+A	docs_src/path_params/tutorial002_py310.py
+A	docs_src/path_params/tutorial003_py310.py
+A	docs_src/path_params/tutorial003b_py310.py
+A	docs_src/path_params/tutorial004_py310.py
+A	docs_src/path_params/tutorial005_py310.py
+A	docs_src/path_params_numeric_validations/tutorial002_an_py310.py
+A	docs_src/path_params_numeric_validations/tutorial002_py310.py
+A	docs_src/path_params_numeric_validations/tutorial003_an_py310.py
+A	docs_src/path_params_numeric_validations/tutorial003_py310.py
+A	docs_src/path_params_numeric_validations/tutorial004_an_py310.py
+A	docs_src/path_params_numeric_validations/tutorial004_py310.py
+A	docs_src/path_params_numeric_validations/tutorial005_an_py310.py
+A	docs_src/path_params_numeric_validations/tutorial005_py310.py
+R061	docs_src/path_params_numeric_validations/tutorial001_an_py39.py	docs_src/path_params_numeric_validations/tutorial006_an_py310.py
+R053	docs_src/path_params_numeric_validations/tutorial001_py39.py	docs_src/path_params_numeric_validations/tutorial006_py310.py
+D	docs_src/pydantic_v1_in_v2/tutorial001_an_py39.py
+D	docs_src/pydantic_v1_in_v2/tutorial002_an_py39.py
+D	docs_src/pydantic_v1_in_v2/tutorial003_an_py39.py
+D	docs_src/pydantic_v1_in_v2/tutorial004_an_py39.py
+A	docs_src/python_types/tutorial001_py310.py
+A	docs_src/python_types/tutorial002_py310.py
+A	docs_src/python_types/tutorial003_py310.py
+A	docs_src/python_types/tutorial004_py310.py
+A	docs_src/python_types/tutorial005_py310.py
+A	docs_src/python_types/tutorial006_py310.py
+A	docs_src/python_types/tutorial007_py310.py
+A	docs_src/python_types/tutorial008_py310.py
+A	docs_src/python_types/tutorial010_py310.py
+D	docs_src/python_types/tutorial011_py39.py
+D	docs_src/python_types/tutorial012_py39.py
+A	docs_src/python_types/tutorial013_py310.py
+D	docs_src/query_param_models/tutorial001_an_py39.py
+D	docs_src/query_param_models/tutorial001_py39.py
+D	docs_src/query_param_models/tutorial002_an_py39.py
+D	docs_src/query_param_models/tutorial002_py39.py
+A	docs_src/query_params/tutorial001_py310.py
+D	docs_src/query_params/tutorial002_py39.py
+D	docs_src/query_params/tutorial003_py39.py
+D	docs_src/query_params/tutorial004_py39.py
+A	docs_src/query_params/tutorial005_py310.py
+D	docs_src/query_params/tutorial006_py39.py
+D	docs_src/query_params_str_validations/tutorial001_py39.py
+D	docs_src/query_params_str_validations/tutorial002_an_py39.py
+D	docs_src/query_params_str_validations/tutorial003_an_py39.py
+D	docs_src/query_params_str_validations/tutorial003_py39.py
+D	docs_src/query_params_str_validations/tutorial004_an_py39.py
+D	docs_src/query_params_str_validations/tutorial004_py39.py
+D	docs_src/query_params_str_validations/tutorial004_regex_an_py310.py
+R065	docs_src/query_params_str_validations/tutorial002_py39.py	docs_src/query_params_str_validations/tutorial005_an_py310.py
+R064	docs_src/query_params_str_validations/tutorial009_py39.py	docs_src/query_params_str_validations/tutorial005_py310.py
+R069	docs_src/query_params_str_validations/tutorial006c_py39.py	docs_src/query_params_str_validations/tutorial006_an_py310.py
+R064	docs_src/query_params_str_validations/tutorial006c_an_py39.py	docs_src/query_params_str_validations/tutorial006_py310.py
+D	docs_src/query_params_str_validations/tutorial007_an_py39.py
+D	docs_src/query_params_str_validations/tutorial007_py39.py
+D	docs_src/query_params_str_validations/tutorial008_an_py39.py
+D	docs_src/query_params_str_validations/tutorial008_py39.py
+D	docs_src/query_params_str_validations/tutorial009_an_py39.py
+D	docs_src/query_params_str_validations/tutorial010_an_py39.py
+D	docs_src/query_params_str_validations/tutorial010_py39.py
+R052	docs_src/query_params_str_validations/tutorial011_an_py39.py	docs_src/query_params_str_validations/tutorial012_an_py310.py
+A	docs_src/query_params_str_validations/tutorial012_py310.py
+R056	docs_src/query_params_str_validations/tutorial011_py39.py	docs_src/query_params_str_validations/tutorial013_an_py310.py
+A	docs_src/query_params_str_validations/tutorial013_py310.py
+D	docs_src/query_params_str_validations/tutorial014_an_py39.py
+D	docs_src/query_params_str_validations/tutorial014_py39.py
+D	docs_src/query_params_str_validations/tutorial015_an_py39.py
+D	docs_src/request_files/tutorial001_02_an_py39.py
+D	docs_src/request_files/tutorial001_02_py39.py
+A	docs_src/request_files/tutorial001_03_an_py310.py
+A	docs_src/request_files/tutorial001_03_py310.py
+A	docs_src/request_files/tutorial001_an_py310.py
+A	docs_src/request_files/tutorial001_py310.py
+A	docs_src/request_files/tutorial002_an_py310.py
+A	docs_src/request_files/tutorial002_py310.py
+A	docs_src/request_files/tutorial003_an_py310.py
+A	docs_src/request_files/tutorial003_py310.py
+A	docs_src/request_form_models/tutorial001_an_py310.py
+A	docs_src/request_form_models/tutorial001_py310.py
+A	docs_src/request_form_models/tutorial002_an_py310.py
+A	docs_src/request_form_models/tutorial002_py310.py
+A	docs_src/request_forms/tutorial001_an_py310.py
+A	docs_src/request_forms/tutorial001_py310.py
+A	docs_src/request_forms_and_files/tutorial001_an_py310.py
+A	docs_src/request_forms_and_files/tutorial001_py310.py
+A	docs_src/response_change_status_code/tutorial001_py310.py
+A	docs_src/response_cookies/tutorial001_py310.py
+A	docs_src/response_cookies/tutorial002_py310.py
+D	docs_src/response_directly/tutorial001_py39.py
+A	docs_src/response_directly/tutorial002_py310.py
+A	docs_src/response_headers/tutorial001_py310.py
+A	docs_src/response_headers/tutorial002_py310.py
+D	docs_src/response_model/tutorial001_01_py39.py
+D	docs_src/response_model/tutorial001_py39.py
+D	docs_src/response_model/tutorial002_py39.py
+D	docs_src/response_model/tutorial003_01_py39.py
+A	docs_src/response_model/tutorial003_02_py310.py
+A	docs_src/response_model/tutorial003_03_py310.py
+D	docs_src/response_model/tutorial003_04_py39.py
+D	docs_src/response_model/tutorial003_05_py39.py
+D	docs_src/response_model/tutorial003_py39.py
+D	docs_src/response_model/tutorial004_py39.py
+D	docs_src/response_model/tutorial005_py39.py
+D	docs_src/response_model/tutorial006_py39.py
+A	docs_src/response_status_code/tutorial001_py310.py
+A	docs_src/response_status_code/tutorial002_py310.py
+D	docs_src/schema_extra_example/tutorial001_pv1_py310.py
+D	docs_src/schema_extra_example/tutorial001_pv1_py39.py
+D	docs_src/schema_extra_example/tutorial001_py39.py
+D	docs_src/schema_extra_example/tutorial002_py39.py
+D	docs_src/schema_extra_example/tutorial003_an_py39.py
+D	docs_src/schema_extra_example/tutorial003_py39.py
+D	docs_src/schema_extra_example/tutorial004_an_py39.py
+D	docs_src/schema_extra_example/tutorial004_py39.py
+D	docs_src/schema_extra_example/tutorial005_an_py39.py
+D	docs_src/schema_extra_example/tutorial005_py39.py
+A	docs_src/security/tutorial001_an_py310.py
+A	docs_src/security/tutorial001_py310.py
+D	docs_src/security/tutorial002_an_py39.py
+D	docs_src/security/tutorial002_py39.py
+D	docs_src/security/tutorial003_an_py39.py
+D	docs_src/security/tutorial003_py39.py
+D	docs_src/security/tutorial004_an_py39.py
+D	docs_src/security/tutorial004_py39.py
+D	docs_src/security/tutorial005_an_py39.py
+D	docs_src/security/tutorial005_py39.py
+A	docs_src/security/tutorial006_an_py310.py
+A	docs_src/security/tutorial006_py310.py
+A	docs_src/security/tutorial007_an_py310.py
+A	docs_src/security/tutorial007_py310.py
+D	docs_src/separate_openapi_schemas/tutorial001_py39.py
+D	docs_src/separate_openapi_schemas/tutorial002_py39.py
+A	docs_src/settings/app01_py310/__init__.py
+R059	docs_src/settings/app03_an_py39/config_pv1.py	docs_src/settings/app01_py310/config.py
+A	docs_src/settings/app01_py310/main.py
+A	docs_src/settings/app02_an_py310/__init__.py
+R058	docs_src/settings/app03_py39/config_pv1.py	docs_src/settings/app02_an_py310/config.py
+A	docs_src/settings/app02_an_py310/main.py
+A	docs_src/settings/app02_an_py310/test_main.py
+A	docs_src/settings/app02_py310/__init__.py
+A	docs_src/settings/app02_py310/config.py
+A	docs_src/settings/app02_py310/main.py
+A	docs_src/settings/app02_py310/test_main.py
+A	docs_src/settings/app03_an_py310/__init__.py
+A	docs_src/settings/app03_an_py310/config.py
+A	docs_src/settings/app03_an_py310/main.py
+A	docs_src/settings/app03_py310/__init__.py
+A	docs_src/settings/app03_py310/config.py
+A	docs_src/settings/app03_py310/main.py
+R089	docs_src/settings/tutorial001_pv1_py39.py	docs_src/settings/tutorial001_py310.py
+D	docs_src/sql_databases/tutorial001_an_py39.py
+D	docs_src/sql_databases/tutorial001_py39.py
+D	docs_src/sql_databases/tutorial002_an_py39.py
+D	docs_src/sql_databases/tutorial002_py39.py
+A	docs_src/static_files/tutorial001_py310.py
+A	docs_src/sub_applications/tutorial001_py310.py
+A	docs_src/templates/tutorial001_py310.py
+A	docs_src/using_request_directly/tutorial001_py310.py
+A	docs_src/websockets/tutorial001_py310.py
+D	docs_src/websockets/tutorial002_an_py39.py
+D	docs_src/websockets/tutorial002_py39.py
+A	docs_src/websockets/tutorial003_py310.py
+A	docs_src/wsgi/tutorial001_py310.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial001.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial002.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial003.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial004.py
+M	tests/test_tutorial/test_additional_status_codes/test_tutorial001.py
+M	tests/test_tutorial/test_advanced_middleware/test_tutorial001.py
+M	tests/test_tutorial/test_advanced_middleware/test_tutorial002.py
+M	tests/test_tutorial/test_advanced_middleware/test_tutorial003.py
+M	tests/test_tutorial/test_async_tests/test_main_a.py
+M	tests/test_tutorial/test_authentication_error_status_code/test_tutorial001.py
+M	tests/test_tutorial/test_background_tasks/test_tutorial001.py
+M	tests/test_tutorial/test_background_tasks/test_tutorial002.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial001.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial001_01.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial002.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial003.py
+M	tests/test_tutorial/test_behind_a_proxy/test_tutorial004.py
+M	tests/test_tutorial/test_bigger_applications/test_main.py
+M	tests/test_tutorial/test_body/test_tutorial001.py
+M	tests/test_tutorial/test_body/test_tutorial002.py
+M	tests/test_tutorial/test_body/test_tutorial003.py
+M	tests/test_tutorial/test_body/test_tutorial004.py
+M	tests/test_tutorial/test_body_fields/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial001.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial002.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial003.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial004.py
+M	tests/test_tutorial/test_body_multiple_params/test_tutorial005.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial001_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial004.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial005.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial006.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial007.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial008.py
+M	tests/test_tutorial/test_body_nested_models/test_tutorial009.py
+M	tests/test_tutorial/test_body_updates/test_tutorial001.py
+M	tests/test_tutorial/test_body_updates/test_tutorial002.py
+M	tests/test_tutorial/test_conditional_openapi/test_tutorial001.py
+M	tests/test_tutorial/test_configure_swagger_ui/test_tutorial001.py
+M	tests/test_tutorial/test_configure_swagger_ui/test_tutorial002.py
+M	tests/test_tutorial/test_configure_swagger_ui/test_tutorial003.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_cookie_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_cookie_params/test_tutorial001.py
+M	tests/test_tutorial/test_cors/test_tutorial001.py
+M	tests/test_tutorial/test_custom_docs_ui/test_tutorial001.py
+M	tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial001.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial002.py
+M	tests/test_tutorial/test_custom_request_and_route/test_tutorial003.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial002_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_custom_response/test_tutorial005.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial006c.py
+M	tests/test_tutorial/test_custom_response/test_tutorial007.py
+M	tests/test_tutorial/test_custom_response/test_tutorial008.py
+M	tests/test_tutorial/test_custom_response/test_tutorial009.py
+M	tests/test_tutorial/test_custom_response/test_tutorial009b.py
+M	tests/test_tutorial/test_custom_response/test_tutorial009c.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial001.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial002.py
+M	tests/test_tutorial/test_dataclasses/test_tutorial003.py
+M	tests/test_tutorial/test_debugging/test_tutorial001.py
+M	tests/test_tutorial/test_dependencies/test_tutorial001_tutorial001_02.py
+M	tests/test_tutorial/test_dependencies/test_tutorial002_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_dependencies/test_tutorial005.py
+M	tests/test_tutorial/test_dependencies/test_tutorial006.py
+M	tests/test_tutorial/test_dependencies/test_tutorial007.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008b.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008c.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008d.py
+M	tests/test_tutorial/test_dependencies/test_tutorial008e.py
+M	tests/test_tutorial/test_dependencies/test_tutorial010.py
+M	tests/test_tutorial/test_dependencies/test_tutorial011.py
+M	tests/test_tutorial/test_dependencies/test_tutorial012.py
+M	tests/test_tutorial/test_encoder/test_tutorial001.py
+M	tests/test_tutorial/test_events/test_tutorial001.py
+M	tests/test_tutorial/test_events/test_tutorial002.py
+M	tests/test_tutorial/test_events/test_tutorial003.py
+M	tests/test_tutorial/test_extending_openapi/test_tutorial001.py
+M	tests/test_tutorial/test_extra_data_types/test_tutorial001.py
+M	tests/test_tutorial/test_extra_models/test_tutorial001_tutorial002.py
+M	tests/test_tutorial/test_extra_models/test_tutorial003.py
+M	tests/test_tutorial/test_extra_models/test_tutorial004.py
+M	tests/test_tutorial/test_extra_models/test_tutorial005.py
+M	tests/test_tutorial/test_first_steps/test_tutorial001_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial001.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial002.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial003.py
+M	tests/test_tutorial/test_generate_clients/test_tutorial004.py
+M	tests/test_tutorial/test_graphql/test_tutorial001.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial001.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial002.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial003.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial004.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial005.py
+M	tests/test_tutorial/test_handling_errors/test_tutorial006.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_header_param_models/test_tutorial003.py
+M	tests/test_tutorial/test_header_params/test_tutorial001.py
+M	tests/test_tutorial/test_header_params/test_tutorial002.py
+M	tests/test_tutorial/test_header_params/test_tutorial003.py
+M	tests/test_tutorial/test_metadata/test_tutorial001.py
+M	tests/test_tutorial/test_metadata/test_tutorial001_1.py
+M	tests/test_tutorial/test_metadata/test_tutorial002.py
+M	tests/test_tutorial/test_metadata/test_tutorial003.py
+M	tests/test_tutorial/test_metadata/test_tutorial004.py
+M	tests/test_tutorial/test_middleware/test_tutorial001.py
+M	tests/test_tutorial/test_openapi_callbacks/test_tutorial001.py
+M	tests/test_tutorial/test_openapi_webhooks/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial002.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial003.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial004.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial006.py
+M	tests/test_tutorial/test_path_operation_advanced_configurations/test_tutorial007.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial001.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial002.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial002b.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial003_tutorial004.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial005.py
+M	tests/test_tutorial/test_path_operation_configurations/test_tutorial006.py
+M	tests/test_tutorial/test_path_params/test_tutorial001.py
+M	tests/test_tutorial/test_path_params/test_tutorial002.py
+M	tests/test_tutorial/test_path_params/test_tutorial003.py
+M	tests/test_tutorial/test_path_params/test_tutorial003b.py
+M	tests/test_tutorial/test_path_params/test_tutorial004.py
+M	tests/test_tutorial/test_path_params/test_tutorial005.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial001.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial002_tutorial003.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial004.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial005.py
+M	tests/test_tutorial/test_path_params_numeric_validations/test_tutorial006.py
+M	tests/test_tutorial/test_python_types/test_tutorial001_tutorial002.py
+M	tests/test_tutorial/test_python_types/test_tutorial003.py
+M	tests/test_tutorial/test_python_types/test_tutorial004.py
+M	tests/test_tutorial/test_python_types/test_tutorial005.py
+M	tests/test_tutorial/test_python_types/test_tutorial006.py
+M	tests/test_tutorial/test_python_types/test_tutorial007.py
+M	tests/test_tutorial/test_python_types/test_tutorial008.py
+M	tests/test_tutorial/test_python_types/test_tutorial008b.py
+M	tests/test_tutorial/test_python_types/test_tutorial009_tutorial009b.py
+M	tests/test_tutorial/test_python_types/test_tutorial009c.py
+M	tests/test_tutorial/test_python_types/test_tutorial010.py
+M	tests/test_tutorial/test_python_types/test_tutorial011.py
+D	tests/test_tutorial/test_python_types/test_tutorial012.py
+M	tests/test_tutorial/test_python_types/test_tutorial013.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial001.py
+M	tests/test_tutorial/test_query_param_models/test_tutorial002.py
+M	tests/test_tutorial/test_query_params/test_tutorial001.py
+M	tests/test_tutorial/test_query_params/test_tutorial002.py
+M	tests/test_tutorial/test_query_params/test_tutorial003.py
+M	tests/test_tutorial/test_query_params/test_tutorial004.py
+M	tests/test_tutorial/test_query_params/test_tutorial005.py
+M	tests/test_tutorial/test_query_params/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial001.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial002.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial003.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial004.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial005.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial006.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial006c.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial007.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial008.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial009.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial010.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial011.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial012.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial013.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial014.py
+M	tests/test_tutorial/test_query_params_str_validations/test_tutorial015.py
+M	tests/test_tutorial/test_request_files/test_tutorial001.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_02.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_03.py
+M	tests/test_tutorial/test_request_files/test_tutorial002.py
+M	tests/test_tutorial/test_request_files/test_tutorial003.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial001.py
+M	tests/test_tutorial/test_request_form_models/test_tutorial002.py
+M	tests/test_tutorial/test_request_forms/test_tutorial001.py
+M	tests/test_tutorial/test_request_forms_and_files/test_tutorial001.py
+M	tests/test_tutorial/test_response_change_status_code/test_tutorial001.py
+M	tests/test_tutorial/test_response_cookies/test_tutorial001.py
+M	tests/test_tutorial/test_response_cookies/test_tutorial002.py
+M	tests/test_tutorial/test_response_directly/test_tutorial001.py
+M	tests/test_tutorial/test_response_directly/test_tutorial002.py
+M	tests/test_tutorial/test_response_headers/test_tutorial001.py
+M	tests/test_tutorial/test_response_headers/test_tutorial002.py
+M	tests/test_tutorial/test_response_model/test_tutorial001_tutorial001_01.py
+M	tests/test_tutorial/test_response_model/test_tutorial002.py
+M	tests/test_tutorial/test_response_model/test_tutorial003.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_01.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_02.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_03.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_04.py
+M	tests/test_tutorial/test_response_model/test_tutorial003_05.py
+M	tests/test_tutorial/test_response_model/test_tutorial004.py
+M	tests/test_tutorial/test_response_model/test_tutorial005.py
+M	tests/test_tutorial/test_response_model/test_tutorial006.py
+M	tests/test_tutorial/test_response_status_code/test_tutorial001_tutorial002.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial001.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial002.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial003.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial004.py
+M	tests/test_tutorial/test_schema_extra_example/test_tutorial005.py
+M	tests/test_tutorial/test_security/test_tutorial001.py
+M	tests/test_tutorial/test_security/test_tutorial002.py
+M	tests/test_tutorial/test_security/test_tutorial003.py
+M	tests/test_tutorial/test_security/test_tutorial004.py
+M	tests/test_tutorial/test_security/test_tutorial005.py
+M	tests/test_tutorial/test_security/test_tutorial006.py
+M	tests/test_tutorial/test_security/test_tutorial007.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial001.py
+M	tests/test_tutorial/test_separate_openapi_schemas/test_tutorial002.py
+M	tests/test_tutorial/test_settings/test_app01.py
+M	tests/test_tutorial/test_settings/test_app02.py
+M	tests/test_tutorial/test_settings/test_app03.py
+M	tests/test_tutorial/test_settings/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial001.py
+M	tests/test_tutorial/test_sql_databases/test_tutorial002.py
+M	tests/test_tutorial/test_static_files/test_tutorial001.py
+M	tests/test_tutorial/test_sub_applications/test_tutorial001.py
+M	tests/test_tutorial/test_templates/test_tutorial001.py
+M	tests/test_tutorial/test_testing/test_main_a.py
+M	tests/test_tutorial/test_testing/test_main_b.py
+M	tests/test_tutorial/test_testing/test_tutorial001.py
+M	tests/test_tutorial/test_testing/test_tutorial002.py
+M	tests/test_tutorial/test_testing/test_tutorial003.py
+M	tests/test_tutorial/test_testing/test_tutorial004.py
+M	tests/test_tutorial/test_testing_dependencies/test_tutorial001.py
+M	tests/test_tutorial/test_using_request_directly/test_tutorial001.py
+M	tests/test_tutorial/test_websockets/test_tutorial001.py
+M	tests/test_tutorial/test_websockets/test_tutorial002.py
+M	tests/test_tutorial/test_websockets/test_tutorial003.py
+M	tests/test_tutorial/test_wsgi/test_tutorial001.py
+@@31d9750aceaff347bd55be37880b7f36bc26c1b1|2026-02-12
+
+M	scripts/docs.py
+@@a2e51363c721ee6fccb148bff95ca328b4efdfed|2026-02-12
+
+M	fastapi/__init__.py
+@@d11f820ac38bdea38e50c9ede001a6c9b57eac6e|2026-02-12
+
+M	docs_src/security/tutorial004_an_py310.py
+M	docs_src/security/tutorial004_py310.py
+M	docs_src/security/tutorial005_an_py310.py
+M	docs_src/security/tutorial005_py310.py
+@@bbb96d4a0abda689664582958eeb28e10179e6f5|2026-02-17
+
+D	docs_src/additional_responses/tutorial001_py39.py
+D	docs_src/additional_responses/tutorial003_py39.py
+D	docs_src/advanced_middleware/tutorial001_py39.py
+D	docs_src/advanced_middleware/tutorial002_py39.py
+D	docs_src/advanced_middleware/tutorial003_py39.py
+D	docs_src/app_testing/app_a_py39/__init__.py
+D	docs_src/app_testing/app_a_py39/main.py
+D	docs_src/app_testing/app_a_py39/test_main.py
+D	docs_src/app_testing/tutorial001_py39.py
+D	docs_src/app_testing/tutorial002_py39.py
+D	docs_src/app_testing/tutorial003_py39.py
+D	docs_src/app_testing/tutorial004_py39.py
+D	docs_src/async_tests/app_a_py39/__init__.py
+D	docs_src/async_tests/app_a_py39/main.py
+D	docs_src/async_tests/app_a_py39/test_main.py
+D	docs_src/authentication_error_status_code/tutorial001_an_py39.py
+D	docs_src/background_tasks/tutorial001_py39.py
+D	docs_src/behind_a_proxy/tutorial001_01_py39.py
+D	docs_src/behind_a_proxy/tutorial001_py39.py
+D	docs_src/behind_a_proxy/tutorial002_py39.py
+D	docs_src/behind_a_proxy/tutorial003_py39.py
+D	docs_src/behind_a_proxy/tutorial004_py39.py
+D	docs_src/bigger_applications/app_an_py39/__init__.py
+D	docs_src/bigger_applications/app_an_py39/dependencies.py
+D	docs_src/bigger_applications/app_an_py39/internal/__init__.py
+D	docs_src/bigger_applications/app_an_py39/internal/admin.py
+D	docs_src/bigger_applications/app_an_py39/main.py
+D	docs_src/bigger_applications/app_an_py39/routers/__init__.py
+D	docs_src/bigger_applications/app_an_py39/routers/items.py
+D	docs_src/bigger_applications/app_an_py39/routers/users.py
+D	docs_src/bigger_applications/app_py39/__init__.py
+D	docs_src/bigger_applications/app_py39/dependencies.py
+D	docs_src/bigger_applications/app_py39/main.py
+D	docs_src/body_nested_models/tutorial008_py39.py
+D	docs_src/body_nested_models/tutorial009_py39.py
+D	docs_src/conditional_openapi/tutorial001_py39.py
+D	docs_src/configure_swagger_ui/tutorial001_py39.py
+D	docs_src/configure_swagger_ui/tutorial002_py39.py
+D	docs_src/configure_swagger_ui/tutorial003_py39.py
+D	docs_src/cors/tutorial001_py39.py
+D	docs_src/custom_docs_ui/tutorial001_py39.py
+D	docs_src/custom_docs_ui/tutorial002_py39.py
+D	docs_src/custom_response/tutorial001_py39.py
+D	docs_src/custom_response/tutorial001b_py39.py
+D	docs_src/custom_response/tutorial002_py39.py
+D	docs_src/custom_response/tutorial003_py39.py
+D	docs_src/custom_response/tutorial004_py39.py
+D	docs_src/custom_response/tutorial005_py39.py
+D	docs_src/custom_response/tutorial006_py39.py
+D	docs_src/custom_response/tutorial006b_py39.py
+D	docs_src/custom_response/tutorial006c_py39.py
+D	docs_src/custom_response/tutorial007_py39.py
+D	docs_src/custom_response/tutorial008_py39.py
+D	docs_src/custom_response/tutorial009_py39.py
+D	docs_src/custom_response/tutorial009b_py39.py
+D	docs_src/custom_response/tutorial009c_py39.py
+D	docs_src/custom_response/tutorial010_py39.py
+D	docs_src/debugging/tutorial001_py39.py
+D	docs_src/dependencies/tutorial006_an_py39.py
+D	docs_src/dependencies/tutorial006_py39.py
+D	docs_src/dependencies/tutorial007_py39.py
+D	docs_src/dependencies/tutorial008_an_py39.py
+D	docs_src/dependencies/tutorial008_py39.py
+D	docs_src/dependencies/tutorial008b_an_py39.py
+D	docs_src/dependencies/tutorial008b_py39.py
+D	docs_src/dependencies/tutorial008c_an_py39.py
+D	docs_src/dependencies/tutorial008c_py39.py
+D	docs_src/dependencies/tutorial008d_an_py39.py
+D	docs_src/dependencies/tutorial008d_py39.py
+D	docs_src/dependencies/tutorial008e_an_py39.py
+D	docs_src/dependencies/tutorial008e_py39.py
+D	docs_src/dependencies/tutorial010_py39.py
+D	docs_src/dependencies/tutorial011_an_py39.py
+D	docs_src/dependencies/tutorial011_py39.py
+D	docs_src/dependencies/tutorial012_an_py39.py
+D	docs_src/dependencies/tutorial012_py39.py
+D	docs_src/events/tutorial001_py39.py
+D	docs_src/events/tutorial002_py39.py
+D	docs_src/events/tutorial003_py39.py
+D	docs_src/extending_openapi/tutorial001_py39.py
+D	docs_src/extra_models/tutorial004_py39.py
+D	docs_src/extra_models/tutorial005_py39.py
+D	docs_src/first_steps/tutorial001_py39.py
+D	docs_src/first_steps/tutorial003_py39.py
+D	docs_src/generate_clients/tutorial001_py39.py
+D	docs_src/generate_clients/tutorial002_py39.py
+D	docs_src/generate_clients/tutorial003_py39.py
+D	docs_src/generate_clients/tutorial004_py39.py
+D	docs_src/graphql_/tutorial001_py39.py
+D	docs_src/handling_errors/tutorial001_py39.py
+D	docs_src/handling_errors/tutorial002_py39.py
+D	docs_src/handling_errors/tutorial003_py39.py
+D	docs_src/handling_errors/tutorial004_py39.py
+D	docs_src/handling_errors/tutorial005_py39.py
+D	docs_src/handling_errors/tutorial006_py39.py
+D	docs_src/metadata/tutorial001_1_py39.py
+D	docs_src/metadata/tutorial001_py39.py
+D	docs_src/metadata/tutorial002_py39.py
+D	docs_src/metadata/tutorial003_py39.py
+D	docs_src/metadata/tutorial004_py39.py
+D	docs_src/middleware/tutorial001_py39.py
+D	docs_src/openapi_webhooks/tutorial001_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial001_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial002_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial003_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial005_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial006_py39.py
+D	docs_src/path_operation_advanced_configuration/tutorial007_py39.py
+D	docs_src/path_operation_configuration/tutorial002b_py39.py
+D	docs_src/path_operation_configuration/tutorial006_py39.py
+D	docs_src/path_params/tutorial001_py39.py
+D	docs_src/path_params/tutorial002_py39.py
+D	docs_src/path_params/tutorial003_py39.py
+D	docs_src/path_params/tutorial003b_py39.py
+D	docs_src/path_params/tutorial004_py39.py
+D	docs_src/path_params/tutorial005_py39.py
+D	docs_src/path_params_numeric_validations/tutorial002_an_py39.py
+D	docs_src/path_params_numeric_validations/tutorial002_py39.py
+D	docs_src/path_params_numeric_validations/tutorial003_an_py39.py
+D	docs_src/path_params_numeric_validations/tutorial003_py39.py
+D	docs_src/path_params_numeric_validations/tutorial004_an_py39.py
+D	docs_src/path_params_numeric_validations/tutorial004_py39.py
+D	docs_src/path_params_numeric_validations/tutorial005_an_py39.py
+D	docs_src/path_params_numeric_validations/tutorial005_py39.py
+D	docs_src/path_params_numeric_validations/tutorial006_an_py39.py
+D	docs_src/path_params_numeric_validations/tutorial006_py39.py
+D	docs_src/python_types/tutorial001_py39.py
+D	docs_src/python_types/tutorial002_py39.py
+D	docs_src/python_types/tutorial003_py39.py
+D	docs_src/python_types/tutorial004_py39.py
+D	docs_src/python_types/tutorial006_py39.py
+D	docs_src/python_types/tutorial007_py39.py
+D	docs_src/python_types/tutorial008_py39.py
+D	docs_src/python_types/tutorial008b_py39.py
+D	docs_src/python_types/tutorial009_py39.py
+D	docs_src/python_types/tutorial009b_py39.py
+D	docs_src/python_types/tutorial009c_py310.py
+D	docs_src/python_types/tutorial009c_py39.py
+D	docs_src/python_types/tutorial010_py39.py
+D	docs_src/python_types/tutorial013_py39.py
+D	docs_src/query_params/tutorial001_py39.py
+D	docs_src/query_params/tutorial005_py39.py
+D	docs_src/query_params_str_validations/tutorial005_an_py39.py
+D	docs_src/query_params_str_validations/tutorial005_py39.py
+D	docs_src/query_params_str_validations/tutorial006_an_py39.py
+D	docs_src/query_params_str_validations/tutorial006_py39.py
+D	docs_src/query_params_str_validations/tutorial012_an_py39.py
+D	docs_src/query_params_str_validations/tutorial012_py39.py
+D	docs_src/query_params_str_validations/tutorial013_an_py39.py
+D	docs_src/query_params_str_validations/tutorial013_py39.py
+D	docs_src/request_files/tutorial001_03_an_py39.py
+D	docs_src/request_files/tutorial001_03_py39.py
+D	docs_src/request_files/tutorial001_an_py39.py
+D	docs_src/request_files/tutorial001_py39.py
+D	docs_src/request_files/tutorial002_an_py39.py
+D	docs_src/request_files/tutorial002_py39.py
+D	docs_src/request_files/tutorial003_an_py39.py
+D	docs_src/request_files/tutorial003_py39.py
+D	docs_src/request_form_models/tutorial001_an_py39.py
+D	docs_src/request_form_models/tutorial001_py39.py
+D	docs_src/request_form_models/tutorial002_an_py39.py
+D	docs_src/request_form_models/tutorial002_py39.py
+D	docs_src/request_forms/tutorial001_an_py39.py
+D	docs_src/request_forms/tutorial001_py39.py
+D	docs_src/request_forms_and_files/tutorial001_an_py39.py
+D	docs_src/request_forms_and_files/tutorial001_py39.py
+D	docs_src/response_change_status_code/tutorial001_py39.py
+D	docs_src/response_cookies/tutorial001_py39.py
+D	docs_src/response_cookies/tutorial002_py39.py
+D	docs_src/response_directly/tutorial002_py39.py
+D	docs_src/response_headers/tutorial001_py39.py
+D	docs_src/response_headers/tutorial002_py39.py
+D	docs_src/response_model/tutorial003_02_py39.py
+D	docs_src/response_model/tutorial003_03_py39.py
+D	docs_src/response_status_code/tutorial001_py39.py
+D	docs_src/response_status_code/tutorial002_py39.py
+D	docs_src/security/tutorial001_an_py39.py
+D	docs_src/security/tutorial001_py39.py
+D	docs_src/security/tutorial006_an_py39.py
+D	docs_src/security/tutorial006_py39.py
+D	docs_src/security/tutorial007_an_py39.py
+D	docs_src/security/tutorial007_py39.py
+D	docs_src/settings/app01_py39/__init__.py
+D	docs_src/settings/app01_py39/config.py
+D	docs_src/settings/app01_py39/main.py
+D	docs_src/settings/app02_an_py39/__init__.py
+D	docs_src/settings/app02_an_py39/config.py
+D	docs_src/settings/app02_an_py39/main.py
+D	docs_src/settings/app02_an_py39/test_main.py
+D	docs_src/settings/app02_py39/__init__.py
+D	docs_src/settings/app02_py39/config.py
+D	docs_src/settings/app02_py39/main.py
+D	docs_src/settings/app02_py39/test_main.py
+D	docs_src/settings/app03_an_py39/__init__.py
+D	docs_src/settings/app03_an_py39/config.py
+D	docs_src/settings/app03_an_py39/main.py
+D	docs_src/settings/app03_py39/__init__.py
+D	docs_src/settings/app03_py39/config.py
+D	docs_src/settings/app03_py39/main.py
+D	docs_src/settings/tutorial001_py39.py
+D	docs_src/static_files/tutorial001_py39.py
+D	docs_src/sub_applications/tutorial001_py39.py
+D	docs_src/templates/tutorial001_py39.py
+D	docs_src/using_request_directly/tutorial001_py39.py
+D	docs_src/websockets/tutorial001_py39.py
+D	docs_src/websockets/tutorial003_py39.py
+D	docs_src/wsgi/tutorial001_py39.py
+D	tests/test_tutorial/test_python_types/test_tutorial009c.py
+@@faee822574d3c202123f48eb09b9bd207385335b|2026-02-17
+
+M	docs_src/extra_models/tutorial003_py310.py
+M	scripts/doc_parsing_utils.py
+M	scripts/mkdocs_hooks.py
+M	scripts/notify_translations.py
+M	scripts/people.py
+M	tests/main.py
+M	tests/test_additional_properties_bool.py
+M	tests/test_additional_responses_union_duplicate_anyof.py
+M	tests/test_callable_endpoint.py
+M	tests/test_compat.py
+M	tests/test_custom_middleware_exception.py
+M	tests/test_custom_schema_fields.py
+M	tests/test_dependency_contextvars.py
+M	tests/test_dependency_overrides.py
+M	tests/test_dependency_paramless.py
+M	tests/test_enforce_once_required_parameter.py
+M	tests/test_extra_routes.py
+M	tests/test_filter_pydantic_sub_model_pv2.py
+M	tests/test_form_default.py
+M	tests/test_forms_single_model.py
+M	tests/test_infer_param_optionality.py
+M	tests/test_invalid_sequence_param.py
+M	tests/test_jsonable_encoder.py
+M	tests/test_openapi_examples.py
+M	tests/test_openapi_query_parameter_extension.py
+M	tests/test_openapi_schema_type.py
+M	tests/test_openapi_separate_input_output_schemas.py
+M	tests/test_optional_file_list.py
+M	tests/test_param_class.py
+M	tests/test_param_include_in_schema.py
+M	tests/test_pydantic_v1_error.py
+M	tests/test_pydanticv2_dataclasses_uuid_stringified_annotations.py
+M	tests/test_request_params/test_body/test_list.py
+M	tests/test_request_params/test_body/test_optional_list.py
+M	tests/test_request_params/test_body/test_optional_str.py
+M	tests/test_request_params/test_body/test_required_str.py
+M	tests/test_request_params/test_cookie/test_optional_str.py
+M	tests/test_request_params/test_file/test_optional.py
+M	tests/test_request_params/test_file/test_optional_list.py
+M	tests/test_request_params/test_form/test_optional_list.py
+M	tests/test_request_params/test_form/test_optional_str.py
+M	tests/test_request_params/test_header/test_optional_list.py
+M	tests/test_request_params/test_header/test_optional_str.py
+M	tests/test_request_params/test_query/test_optional_list.py
+M	tests/test_request_params/test_query/test_optional_str.py
+M	tests/test_required_noneable.py
+M	tests/test_response_model_as_return_annotation.py
+M	tests/test_router_events.py
+M	tests/test_schema_extra_examples.py
+M	tests/test_security_api_key_cookie_optional.py
+M	tests/test_security_api_key_header_optional.py
+M	tests/test_security_api_key_query_optional.py
+M	tests/test_security_http_base_optional.py
+M	tests/test_security_http_basic_optional.py
+M	tests/test_security_http_bearer_optional.py
+M	tests/test_security_http_digest_optional.py
+M	tests/test_security_oauth2_authorization_code_bearer.py
+M	tests/test_security_oauth2_authorization_code_bearer_description.py
+M	tests/test_security_oauth2_authorization_code_bearer_scopes_openapi.py
+M	tests/test_security_oauth2_optional.py
+M	tests/test_security_oauth2_optional_description.py
+M	tests/test_security_oauth2_password_bearer_optional.py
+M	tests/test_security_oauth2_password_bearer_optional_description.py
+M	tests/test_security_openid_connect_optional.py
+M	tests/test_serialize_response.py
+M	tests/test_serialize_response_dataclass.py
+M	tests/test_serialize_response_model.py
+M	tests/test_skip_defaults.py
+M	tests/test_sub_callbacks.py
+M	tests/test_union_body.py
+M	tests/test_union_body_discriminator.py
+M	tests/test_union_body_discriminator_annotated.py
+M	tests/test_union_forms.py
+M	tests/test_union_inherited_body.py
+M	tests/test_validate_response.py
+M	tests/test_validate_response_dataclass.py
+M	tests/utils.py
+@@e8b98d21871f64234520c1e770f39e6bfea3b0d5|2026-02-21
+
+A	docs_src/json_base64_bytes/__init__.py
+A	docs_src/json_base64_bytes/tutorial001_py310.py
+M	fastapi/_compat/v2.py
+M	fastapi/datastructures.py
+A	scripts/playwright/json_base64_bytes/image01.py
+M	tests/test_request_params/test_file/test_list.py
+M	tests/test_request_params/test_file/test_optional.py
+M	tests/test_request_params/test_file/test_optional_list.py
+M	tests/test_request_params/test_file/test_required.py
+A	tests/test_tutorial/test_json_base64_bytes/__init__.py
+A	tests/test_tutorial/test_json_base64_bytes/test_tutorial001.py
+M	tests/test_tutorial/test_request_files/test_tutorial001.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_02.py
+M	tests/test_tutorial/test_request_files/test_tutorial001_03.py
+M	tests/test_tutorial/test_request_files/test_tutorial002.py
+M	tests/test_tutorial/test_request_files/test_tutorial003.py
+M	tests/test_tutorial/test_request_forms_and_files/test_tutorial001.py
+@@c91fed958e46492be96ab8bc19a16f74c3c2048a|2026-02-21
+
+M	fastapi/__init__.py
+@@f55ab7e020701de7b5e467dad9bafcf1aeab30c4|2026-02-21
+
+D	docs_src/python_types/tutorial005_py39.py
+@@083b6ebe9efa76cdee3fe3f74ea686a2ea860f51|2026-02-21
+
+D	pdm_build.py
+@@1e78a36b7310003f0ff634627d8a7bc53c6ccdee|2026-02-21
+
+M	fastapi/__init__.py
+@@590a5e535587cc07041ba12d308c748433ccb168|2026-02-22
+
+M	docs_src/custom_response/tutorial010_py310.py
+M	fastapi/_compat/v2.py
+M	fastapi/routing.py
+A	tests/test_dump_json_fast_path.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001.py
+A	tests/test_tutorial/test_custom_response/test_tutorial010.py
+@@eb544e704c02fd9bad34d23127cbb45255c00706|2026-02-22
+
+M	fastapi/__init__.py
+@@48e983573232eea970fb4e0261818d4ab9a481b2|2026-02-22
+
+M	fastapi/responses.py
+A	tests/test_deprecated_responses.py
+M	tests/test_orjson_response_class.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001.py
+M	tests/test_tutorial/test_custom_response/test_tutorial001b.py
+@@b423b73c355bc401cb49f43cb5ca14515ac088cd|2026-02-22
+
+M	fastapi/__init__.py
+@@a3c8c37272e456b331464b33603788ce1d244c94|2026-02-23
+
+M	scripts/people.py
+@@22354a253037e0fb23e55dabcb8767943e371702|2026-02-23
+
+A	docs_src/strict_content_type/__init__.py
+A	docs_src/strict_content_type/tutorial001_py310.py
+M	fastapi/applications.py
+M	fastapi/routing.py
+A	tests/test_strict_content_type_app_level.py
+A	tests/test_strict_content_type_nested.py
+A	tests/test_strict_content_type_router_level.py
+M	tests/test_tutorial/test_body/test_tutorial001.py
+A	tests/test_tutorial/test_strict_content_type/__init__.py
+A	tests/test_tutorial/test_strict_content_type/test_tutorial001.py
+@@5c863d0718cea2e0ed812fbbfdc5844a0a34b039|2026-02-23
+
+M	fastapi/__init__.py
+@@2686c7fbbf9abb17902a2981a9d9fca01f5117b8|2026-02-24
+
+M	fastapi/applications.py
+M	fastapi/openapi/docs.py
+A	tests/test_openapi_cache_root_path.py
+A	tests/test_swagger_ui_escape.py
+@@6c6883861516ac680485549053f389185e704394|2026-02-24
+
+M	fastapi/__init__.py
+@@daba0aa328c862dd15589ea5e3157e07aaa9679d|2026-02-24
+
+M	fastapi/__init__.py
+@@1fa1065f9e998f6e7baac52391b61132696c1de7|2026-02-25
+
+M	scripts/tests/test_translation_fixer/conftest.py
+@@728b097564f8cd70fc9541a6b1b0bc8d20926ede|2026-02-25
+
+M	fastapi/__init__.py
+@@5aacc7b6a0a3658bd0b956347102e398dd0ea5cf|2026-02-27
+
+M	tests/test_tutorial/test_additional_responses/test_tutorial002.py
+M	tests/test_tutorial/test_additional_responses/test_tutorial004.py
+M	tests/test_tutorial/test_background_tasks/test_tutorial001.py
+M	tests/test_tutorial/test_background_tasks/test_tutorial002.py
+M	tests/test_tutorial/test_custom_docs_ui/test_tutorial001.py
+M	tests/test_tutorial/test_custom_docs_ui/test_tutorial002.py
+M	tests/test_tutorial/test_events/test_tutorial002.py
+M	tests/test_tutorial/test_settings/test_app01.py
+M	tests/test_tutorial/test_static_files/test_tutorial001.py
+M	tests/test_tutorial/test_templates/test_tutorial001.py
+M	tests/test_tutorial/test_websockets/test_tutorial003.py
+M	tests/utils.py
+@@0901b4092c3688e6e9ac46c5717720cbe9731245|2026-02-27
+
+R100	docs_src/websockets/__init__.py	docs_src/websockets_/__init__.py
+R100	docs_src/websockets/tutorial001_py310.py	docs_src/websockets_/tutorial001_py310.py
+R100	docs_src/websockets/tutorial002_an_py310.py	docs_src/websockets_/tutorial002_an_py310.py
+R100	docs_src/websockets/tutorial002_py310.py	docs_src/websockets_/tutorial002_py310.py
+R100	docs_src/websockets/tutorial003_py310.py	docs_src/websockets_/tutorial003_py310.py
+M	tests/test_tutorial/test_websockets/test_tutorial001.py
+M	tests/test_tutorial/test_websockets/test_tutorial002.py
+M	tests/test_tutorial/test_websockets/test_tutorial003.py
+@@749cefdeb1428ba5c3911b03c4a72993f7eb3747|2026-02-27
+
+A	docs_src/stream_data/__init__.py
+A	docs_src/stream_data/tutorial001_py310.py
+A	docs_src/stream_data/tutorial002_py310.py
+A	docs_src/stream_json_lines/__init__.py
+A	docs_src/stream_json_lines/tutorial001_py310.py
+M	fastapi/dependencies/utils.py
+M	fastapi/openapi/utils.py
+M	fastapi/routing.py
+A	tests/test_stream_bare_type.py
+A	tests/test_stream_cancellation.py
+A	tests/test_stream_json_validation_error.py
+A	tests/test_tutorial/test_stream_data/__init__.py
+A	tests/test_tutorial/test_stream_data/test_tutorial001.py
+A	tests/test_tutorial/test_stream_data/test_tutorial002.py
+A	tests/test_tutorial/test_stream_json_lines/__init__.py
+A	tests/test_tutorial/test_stream_json_lines/test_tutorial001.py
+@@c3f54a0794d8acadb0059c55edbb314678253921|2026-02-27
+
+M	docs_src/custom_response/tutorial007_py310.py
+@@1377052c6cc5eff92a6bcbb54c0fcb66e14e06d7|2026-02-27
+
+M	docs_src/stream_data/tutorial002_py310.py
+M	tests/test_tutorial/test_stream_data/test_tutorial002.py
+@@d98eb74da906e39e8fc9573b33fe5eefb1ea07e4|2026-02-27
+
+M	fastapi/__init__.py

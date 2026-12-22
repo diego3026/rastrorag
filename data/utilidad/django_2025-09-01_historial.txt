@@ -1,0 +1,1652 @@
+@@51711717098d3f469f795dfa6bc3758b24f69ef7|2025-08-13
+
+M	django/db/models/sql/query.py
+M	tests/annotations/tests.py
+@@3485599ef08811e2fd066458aa083b2567f3cb84|2025-09-02
+
+M	django/template/base.py
+M	tests/template_tests/test_partials.py
+M	tests/template_tests/utils.py
+@@d82f25d3f0f4eb7be721a72d0e79a8d13d394d32|2025-09-02
+
+M	django/template/base.py
+M	django/template/defaulttags.py
+M	tests/template_tests/test_partials.py
+@@e197953f11a7726746bd7c80664cc38d5ea85588|2025-08-31
+
+M	django/middleware/common.py
+M	tests/middleware/tests.py
+@@34bd3ed944bf38792c631b55e581963d44d52284|2025-09-04
+
+M	django/template/base.py
+M	tests/template_tests/test_partials.py
+@@11c2c9ac17db1c04c6de302167d4b0a5539c90fd|2025-09-04
+
+M	tests/update/tests.py
+@@bad03eb108b029dad70cbd997f1fef221da3e415|2025-06-25
+
+M	django/db/models/sql/subqueries.py
+M	tests/composite_pk/test_update.py
+M	tests/update/models.py
+M	tests/update/tests.py
+@@2a636118dacdcda074c99ebd50311d64a8cca367|2025-08-19
+
+M	django/conf/global_settings.py
+M	django/db/backends/postgresql/features.py
+M	django/db/models/base.py
+M	tests/admin_scripts/tests.py
+D	tests/check_framework/apps.py
+M	tests/check_framework/test_model_checks.py
+M	tests/introspection/tests.py
+M	tests/migrations/test_migrations_no_changes/0001_initial.py
+M	tests/migrations/test_migrations_no_changes/0002_second.py
+M	tests/migrations/test_migrations_no_changes/0003_third.py
+M	tests/migrations/test_migrations_no_default/0001_initial.py
+M	tests/model_inheritance/test_abstract_inheritance.py
+M	tests/model_options/test_default_pk.py
+M	tests/postgres_tests/array_default_migrations/0001_initial.py
+M	tests/postgres_tests/array_index_migrations/0001_initial.py
+M	tests/postgres_tests/migrations/0002_create_test_models.py
+M	tests/postgres_tests/models.py
+M	tests/postgres_tests/test_constraints.py
+M	tests/schema/tests.py
+M	tests/test_sqlite.py
+@@41bc48ac1ed1d515977ebe965993b1ef83eafd02|2025-09-11
+
+M	django/contrib/auth/middleware.py
+M	tests/auth_tests/test_middleware.py
+@@7b26b64a63b5fc15134426a6ee0534dca2a1a855|2025-09-12
+
+M	django/template/base.py
+M	django/utils/deprecation.py
+M	tests/deprecation/tests.py
+@@55a0073b3beb9de8f7c1f7c44a7d0bc10126c841|2025-03-19
+
+M	django/db/backends/base/features.py
+M	django/db/backends/oracle/base.py
+M	django/db/backends/oracle/features.py
+M	django/db/backends/postgresql/features.py
+M	django/db/backends/sqlite3/features.py
+M	django/db/models/base.py
+M	django/db/models/fields/generated.py
+M	django/db/models/query.py
+M	django/db/models/sql/compiler.py
+M	tests/model_fields/test_generatedfield.py
+@@94680437a45a71c70ca8bd2e68b72aa1e2eff337|2025-03-19
+
+M	django/db/models/base.py
+M	tests/basic/tests.py
+M	tests/expressions/tests.py
+M	tests/field_defaults/tests.py
+M	tests/update_only_fields/tests.py
+@@0ce1084cb6fdd624f17dc1339317eb3963098ec4|2025-09-13
+
+M	django/core/files/storage/base.py
+@@e7740780d0a5cc3123e351d955cc9d9d44dcbd20|2025-09-15
+
+M	django/middleware/csrf.py
+@@6e89271a8507fe272d11814975500a1b40303a04|2025-09-15
+
+M	django/contrib/auth/management/__init__.py
+M	tests/auth_tests/test_management.py
+@@0e0b4214c350da9b627a67987b13ec334e1de033|2025-09-11
+
+M	django/test/testcases.py
+M	tests/test_utils/tests.py
+@@424e0d86973d88b402b55f20884938715aad740b|2025-09-15
+
+M	django/utils/http.py
+M	tests/utils_tests/test_http.py
+@@82b3b84a78055844ee07d5d97843a4fc72872e28|2025-08-24
+
+M	tests/gis_tests/inspectapp/tests.py
+@@308f674e6d0a89653b5071a2b0cfbf5747b33c89|2025-09-15
+
+M	tests/foreign_object/models/__init__.py
+M	tests/foreign_object/models/customers.py
+M	tests/foreign_object/tests.py
+@@8c621e96422e037c3997c8c9515bc050620852f6|2025-09-15
+
+M	django/db/models/base.py
+M	tests/foreign_object/tests.py
+@@e059bbec96ed85d5f4d63893d687c8af966430c8|2025-09-16
+
+M	django/db/models/base.py
+M	tests/queries/test_db_returning.py
+@@e08fa42fa6d0e9f2a74e8fcdc5a47f5c3b825877|2025-07-31
+
+M	django/db/models/query.py
+M	tests/prefetch_related/test_prefetch_related_objects.py
+@@218f69f05eb51da1ea17d62a914a67ceff5bfd55|2017-04-06
+
+M	django/contrib/postgres/search.py
+M	tests/postgres_tests/test_search.py
+@@4289966d1b8e848e5e460b7c782dac009d746b20|2025-07-17
+
+M	django/conf/global_settings.py
+A	django/tasks/__init__.py
+A	django/tasks/backends/__init__.py
+A	django/tasks/backends/base.py
+A	django/tasks/backends/dummy.py
+A	django/tasks/backends/immediate.py
+A	django/tasks/base.py
+A	django/tasks/checks.py
+A	django/tasks/exceptions.py
+A	django/tasks/signals.py
+M	django/utils/inspect.py
+A	django/utils/json.py
+A	tests/tasks/__init__.py
+A	tests/tasks/tasks.py
+A	tests/tasks/test_custom_backend.py
+A	tests/tasks/test_dummy_backend.py
+A	tests/tasks/test_immediate_backend.py
+A	tests/tasks/test_tasks.py
+M	tests/utils_tests/test_inspect.py
+A	tests/utils_tests/test_json.py
+@@2336d5d33a73032bd0d0745b21207ffc01f02b8e|2025-09-11
+
+M	tests/lookup/tests.py
+@@2063c88c34566f46ad120c5b37c9926ffd3f10a6|2025-09-11
+
+M	django/db/models/query.py
+@@606fc352799e372928fa2c978ab99f0fb6d6017c|2025-01-18
+
+M	django/test/runner.py
+M	tests/test_runner/models.py
+M	tests/test_runner/test_parallel.py
+@@1e7728888dbbff437ad9847c82b84feb81f785df|2025-09-10
+
+M	tests/admin_inlines/tests.py
+@@4fcc2883faa8e33152d9e45744354cff35636975|2025-09-16
+
+M	django/db/models/base.py
+M	tests/basic/tests.py
+M	tests/queries/test_db_returning.py
+@@b931156c207f661406635d49e0e29a51cacc1ab8|2025-09-17
+
+M	django/tasks/backends/base.py
+M	django/tasks/backends/dummy.py
+M	django/tasks/backends/immediate.py
+M	django/tasks/base.py
+M	tests/tasks/tasks.py
+M	tests/tasks/test_custom_backend.py
+M	tests/tasks/test_dummy_backend.py
+M	tests/tasks/test_immediate_backend.py
+M	tests/tasks/test_tasks.py
+@@c7b8f20d2ee629d1f1fdceff300d0f2e3dd6c5e6|2025-09-05
+
+M	django/__init__.py
+M	docs/conf.py
+@@a146fe293099d7f860ba13e4b3a571bbda55af22|2025-09-05
+
+M	django/contrib/staticfiles/finders.py
+M	tests/staticfiles_tests/test_finders.py
+@@32e266dc5b756b52e6db4f4f453f51274aa9234e|2025-09-05
+
+M	django/contrib/auth/__init__.py
+M	tests/async/test_async_auth.py
+M	tests/auth_tests/test_login.py
+@@7d7e5cd0554aab03d3e2732a67a2680d48fa48f7|2025-09-05
+
+M	django/contrib/postgres/aggregates/general.py
+M	django/contrib/postgres/aggregates/mixins.py
+M	tests/postgres_tests/test_aggregates.py
+@@0655d958bd7a4be7c47df3469f7cfa9af46e7a35|2025-09-05
+
+M	django/contrib/auth/middleware.py
+M	tests/auth_tests/test_remote_user.py
+@@b83204a06e2a4b01f8580b5452058729786ee1d5|2025-09-05
+
+M	django/contrib/auth/hashers.py
+M	tests/auth_tests/test_hashers.py
+@@cebbd5a6ad6b065ee2ea89fe7ded544b0bf48d12|2025-09-05
+
+M	django/utils/deprecation.py
+M	tests/runtests.py
+@@74a9c2711cd81708ae754c4d92432511efa96149|2025-04-14
+
+M	django/contrib/contenttypes/checks.py
+M	django/contrib/contenttypes/fields.py
+M	tests/contenttypes_tests/test_checks.py
+M	tests/contenttypes_tests/test_fields.py
+@@7528979153355faa49c3e49ba3ea233f998a7583|2025-09-18
+
+M	tests/deprecation/tests.py
+@@23b659402663dace32a04a0bf15dd13e5bfadc7e|2025-09-20
+
+M	django/db/models/sql/query.py
+M	tests/composite_pk/test_filter.py
+@@fd705912fff168d10c806568a222dfa25e3bb6a0|2025-09-18
+
+M	django/db/models/sql/query.py
+@@5ee651f2555f3258b136f6e8be90f018fd8ffbf0|2025-07-16
+
+M	django/db/models/options.py
+M	tests/apps/tests.py
+@@336e713e2a1ac143eeec021d66a6f3168f983183|2025-09-14
+
+M	django/db/migrations/autodetector.py
+@@a36df6890d8995480f2e95ba556b77cef975d4f6|2025-09-08
+
+M	django/views/generic/base.py
+M	tests/generic_views/test_base.py
+@@af84cfba5970fda8306860b650937701c7c03c6f|2025-09-17
+
+M	django/db/models/fields/json.py
+M	tests/model_fields/test_jsonfield.py
+@@dce1b9c2de00a3385c029c02dca325f44e7697a4|2025-09-11
+
+M	django/db/models/sql/query.py
+M	tests/annotations/tests.py
+@@f9a44cc0fac653f8e0c2ab1cdfb12b2cc5c63fc2|2025-06-27
+
+M	django/db/backends/base/schema.py
+M	django/db/backends/sqlite3/schema.py
+M	django/db/models/fields/related.py
+M	django/db/models/query.py
+M	django/db/models/sql/subqueries.py
+M	tests/composite_pk/test_update.py
+M	tests/model_fields/test_field_flags.py
+M	tests/update/tests.py
+@@e20e1890450011693df845394e0a133a202b5466|2024-09-29
+
+M	django/contrib/gis/db/backends/spatialite/operations.py
+M	django/contrib/gis/db/models/functions.py
+M	tests/gis_tests/geoapp/test_functions.py
+@@9af8225117bbc845a41ca27332c0ee1946322b90|2025-09-13
+
+M	django/conf/global_settings.py
+M	django/conf/locale/__init__.py
+A	django/conf/locale/ht/__init__.py
+A	django/conf/locale/ht/formats.py
+@@748551fea0b4e37231203a063356572a47e09efb|2025-09-02
+
+M	django/db/models/deletion.py
+M	tests/delete/models.py
+M	tests/delete/tests.py
+@@b67a36ec6f5895f3fa6147264bae55cb014fa2a7|2025-08-08
+
+M	django/conf/locale/fr_CA/formats.py
+M	tests/i18n/tests.py
+@@1acb00b26da13165e967bf2354fc917e38c382e4|2025-09-23
+
+M	django/db/backends/base/operations.py
+M	django/db/backends/oracle/operations.py
+M	django/db/backends/postgresql/operations.py
+M	django/db/models/fields/__init__.py
+@@68aae8878ff90dd787db55ecc44ee712525ccdc6|2025-09-24
+
+M	django/utils/autoreload.py
+M	tests/utils_tests/test_autoreload.py
+@@1820d35b17f0a95f4ce888971b9ca0c7a3697c83|2024-08-18
+
+M	django/db/models/query.py
+M	tests/composite_pk/tests.py
+M	tests/lookup/tests.py
+@@46bd92274c57fd6f138c067562696092732cec59|2025-09-11
+
+M	django/db/models/query.py
+@@7894776bc99e42f20e0919fc9027e6db542957d5|2025-09-18
+
+M	django/views/debug.py
+M	tests/view_tests/tests/test_debug.py
+@@1cb76b90e844308ae21d24115311bc354efe56e6|2025-09-24
+
+M	django/shortcuts.py
+@@be581ff473e8ade6365975db2df602f295a4cb4b|2025-09-12
+
+M	django/test/runner.py
+M	tests/test_runner/test_parallel.py
+@@e8190b370e508648b0f0ee9b86876f97d3997e14|2025-09-27
+
+M	django/db/backends/postgresql/features.py
+@@8b84364d469e394d9f04b4f96a7da1fc16d93fce|2025-09-29
+
+M	tests/migrations/test_base.py
+@@906a51e125c3007f86d42b81072a1dad7149af05|2025-09-29
+
+M	django/db/backends/postgresql/introspection.py
+@@8b241f84e25f679c459393dab2947c8354eb01a9|2025-09-19
+
+M	django/db/models/query.py
+M	tests/lookup/tests.py
+@@41b43c74bda19753c757036673ea9db74acf494a|2025-09-10
+
+M	django/db/models/sql/query.py
+M	tests/aggregation/tests.py
+M	tests/annotations/tests.py
+M	tests/expressions/test_queryset_values.py
+M	tests/queries/tests.py
+@@924a0c092e65fa2d0953fd1855d2dc8786d94de2|2025-09-16
+
+M	django/utils/archive.py
+M	tests/utils_tests/test_archive.py
+@@6cb641ba75b1e6eace9a46e3cbade70e4af2ff66|2025-10-02
+
+M	tests/test_runner/test_parallel.py
+@@2514857e3fae831106832cca8823237801cf2cad|2025-10-03
+
+M	django/views/i18n.py
+@@5bd775703c361d05458f1d81684500705d0f51ea|2025-10-03
+
+M	django/contrib/gis/db/backends/postgis/operations.py
+M	django/db/backends/postgresql/features.py
+M	tests/backends/postgresql/tests.py
+@@315dbe675df338ae66c8fa43274a76ecbed7ef67|2025-10-08
+
+M	django/db/backends/oracle/base.py
+M	django/db/backends/oracle/operations.py
+M	django/db/backends/oracle/utils.py
+@@0f75f8f1ff2078cde3c1701851c754b91c6baf44|2025-10-12
+
+M	django/views/generic/base.py
+@@edde2891c355103ba455f3fea95cff962e40962c|2025-10-12
+
+M	django/db/models/indexes.py
+M	tests/invalid_models_tests/test_models.py
+@@5b51e6f759f2ba993219347435149173c756c478|2025-09-19
+
+M	django/db/models/base.py
+M	tests/invalid_models_tests/test_models.py
+@@1ae8a42af1ed75fbddfd12ad88781b3f0a8e86ed|2025-10-13
+
+M	tests/model_fields/test_foreignkey.py
+@@54cfb5f328177b6fbf4eae827fbcbd757185dc85|2025-08-05
+
+M	django/contrib/postgres/fields/array.py
+M	django/contrib/postgres/fields/hstore.py
+M	django/contrib/postgres/fields/ranges.py
+M	django/contrib/postgres/forms/array.py
+M	django/core/checks/compatibility/django_4_0.py
+M	django/core/checks/security/base.py
+M	django/core/checks/security/csrf.py
+M	django/core/checks/security/sessions.py
+M	django/core/management/commands/startproject.py
+@@bc03f1064e10fa247a46d4e8a98ba9b26aa4790d|2025-05-22
+
+M	tests/admin_views/test_nav_sidebar.py
+M	tests/admin_views/tests.py
+M	tests/auth_tests/test_views.py
+@@d0c8f89c942d1379724bdd37127076d13452f71d|2025-07-13
+
+M	django/contrib/auth/forms.py
+M	tests/auth_tests/test_forms.py
+@@5d6c36d8349be277bbfab282a1b4aa98296d4842|2025-10-14
+
+M	django/db/models/base.py
+@@02eed4f37879b2077496f86bb1378a076b981233|2025-10-13
+
+M	django/db/models/query.py
+M	tests/composite_pk/test_aggregate.py
+@@118df57d8d983d56288255acb7268a2131d97db2|2025-10-14
+
+M	tests/gis_tests/geoapp/test_functions.py
+@@5a2490a19d81f6f2666dd90ce79e5724b9a20a39|2025-10-15
+
+M	tests/gis_tests/geoapp/test_functions.py
+@@6862d46dd96d71d80d6d2fa9873a93d811b39562|2025-10-09
+
+M	django/db/models/fields/files.py
+M	tests/file_storage/models.py
+M	tests/file_storage/tests.py
+@@bee64561a6e8cd22995c2b1254bab66dae892a6d|2025-10-15
+
+M	tests/composite_pk/test_aggregate.py
+@@e097e8a12f21a4e92594830f1ad1942b31916d0f|2023-11-29
+
+M	django/contrib/contenttypes/fields.py
+M	django/core/exceptions.py
+M	django/db/models/__init__.py
+M	django/db/models/base.py
+A	django/db/models/fetch_modes.py
+M	django/db/models/fields/related_descriptors.py
+M	django/db/models/query.py
+M	django/db/models/query_utils.py
+M	tests/basic/tests.py
+M	tests/defer/tests.py
+M	tests/generic_relations/tests.py
+M	tests/many_to_one/tests.py
+M	tests/one_to_one/tests.py
+M	tests/prefetch_related/tests.py
+M	tests/raw_query/tests.py
+@@a321d961b03d47b7f0c2e21a2370fc9e74c1889b|2025-09-05
+
+M	django/db/models/fetch_modes.py
+M	tests/queryset_pickle/tests.py
+@@821619aa8771ef211c4c4922001efdf914201ca3|2025-09-04
+
+M	django/db/models/fields/related_descriptors.py
+@@6dc9b04018032dccbb5ad8347f7ddf4341316166|2025-04-14
+
+M	django/contrib/contenttypes/fields.py
+M	django/db/models/fields/related_descriptors.py
+M	django/db/models/query.py
+M	tests/foreign_object/tests.py
+M	tests/generic_relations/tests.py
+M	tests/many_to_many/tests.py
+M	tests/many_to_one/tests.py
+M	tests/model_inheritance_regress/tests.py
+M	tests/one_to_one/tests.py
+M	tests/prefetch_related/tests.py
+M	tests/select_related/tests.py
+@@e244d8bbb743eec413eb241139b6345885db39d9|2025-09-04
+
+M	django/db/models/query.py
+M	tests/basic/tests.py
+@@d980d68609448a4c85763fa34e471ff80540888b|2025-10-16
+
+M	django/db/backends/postgresql/compiler.py
+M	tests/contenttypes_tests/test_views.py
+@@2d9c194d5a0d9ae746e16ee5f641e30d544dc31b|2025-10-17
+
+M	tests/gis_tests/geos_tests/test_io.py
+@@56977b466c33ca3da14a1ed2609172425a76a34e|2025-10-13
+
+M	tests/mail/tests.py
+@@0c487aa3a7b2417481bf48c1e5355c855873e210|2025-10-18
+
+M	django/contrib/admin/utils.py
+M	django/contrib/contenttypes/fields.py
+M	django/contrib/contenttypes/management/commands/remove_stale_contenttypes.py
+M	django/db/backends/base/features.py
+M	django/db/backends/base/operations.py
+M	django/db/backends/base/schema.py
+M	django/db/backends/mysql/features.py
+M	django/db/backends/mysql/schema.py
+M	django/db/backends/oracle/features.py
+M	django/db/backends/oracle/schema.py
+M	django/db/backends/postgresql/schema.py
+M	django/db/backends/sqlite3/schema.py
+M	django/db/migrations/serializer.py
+M	django/db/models/__init__.py
+M	django/db/models/base.py
+M	django/db/models/deletion.py
+M	django/db/models/fields/__init__.py
+M	django/db/models/fields/related.py
+M	tests/admin_utils/models.py
+M	tests/admin_utils/tests.py
+M	tests/contenttypes_tests/test_checks.py
+M	tests/delete/models.py
+M	tests/delete/tests.py
+M	tests/invalid_models_tests/test_models.py
+M	tests/invalid_models_tests/test_relative_fields.py
+M	tests/migrations/test_writer.py
+M	tests/schema/tests.py
+@@d506e4a52847ed4fb80754175d76b6b83ff90929|2025-10-18
+
+M	django/db/backends/sqlite3/features.py
+M	django/db/backends/sqlite3/introspection.py
+M	django/db/backends/sqlite3/schema.py
+M	tests/backends/sqlite/tests.py
+@@ca3e0484ef31d13053af6a9d50667813e22fc282|2025-10-19
+
+M	tests/admin_docs/test_utils.py
+@@344ae16e1e21ab7c0b594d755519738f7f16eaf1|2025-10-20
+
+M	tests/gis_tests/relatedapp/tests.py
+@@5625bd590766e5ca8c2c76ba2307b98f7450ff83|2025-10-20
+
+M	tests/gis_tests/test_geoforms.py
+@@9bb83925d6c231e964f8b54efbc982fb1333da27|2025-06-26
+
+M	django/core/servers/basehttp.py
+M	django/utils/log.py
+M	tests/servers/test_basehttp.py
+@@a0323a0c44135c28134672e6e633e5f4a7a68d5d|2025-10-11
+
+M	django/middleware/gzip.py
+M	django/utils/text.py
+M	tests/middleware/tests.py
+@@548209e620b3ca34396a360453f07c8dbb8aa6c7|2025-10-21
+
+M	tests/test_runner/test_parallel.py
+@@b6c9246d0a3ef5f9a40b15cc289b495351eae109|2025-10-21
+
+M	django/test/runner.py
+@@185b049e9e72a5ff4b07e33605e10eb4f52ca74c|2025-10-22
+
+M	tests/utils_tests/test_html.py
+@@74239181252ca73bebb84789856f5d8937d421b4|2025-10-23
+
+M	django/conf/locale/de_CH/formats.py
+M	django/conf/locale/fr_CH/formats.py
+@@6fcbbe0b855d8701a4da1b65772ccf326f996b9e|2025-10-24
+
+M	tests/bulk_create/tests.py
+@@3ff32c50d143d8a498f9a5dfef1a31b16a7456fe|2025-10-22
+
+M	django/db/models/sql/compiler.py
+M	tests/select_related/tests.py
+@@4744e9939b65d168c531e5e23d1ac8a4445ac7f9|2025-10-23
+
+M	django/db/models/query.py
+M	tests/distinct_on_fields/tests.py
+@@c87daabbf32779f5421a846dd33a7dd46cc27d54|2025-10-27
+
+M	django/contrib/gis/db/backends/mysql/operations.py
+M	django/contrib/gis/db/backends/mysql/schema.py
+M	django/db/backends/mysql/base.py
+M	django/db/backends/mysql/features.py
+M	django/db/backends/mysql/operations.py
+M	django/db/backends/mysql/schema.py
+M	tests/backends/mysql/tests.py
+M	tests/queries/test_explain.py
+@@ea3a71c2d09f8281d8a50ed20e40e1fb13db5cd9|2025-05-26
+
+M	django/db/models/sql/query.py
+M	tests/aggregation_regress/tests.py
+@@6436ec321073bf0622af815e0af08f54c97f9b30|2025-10-22
+
+M	tests/admin_scripts/tests.py
+@@9ba3f74a46d15f9f2f45ad4ef8cdd245a888e58e|2025-10-28
+
+M	django/db/backends/sqlite3/creation.py
+M	django/test/runner.py
+@@43933a1dca07047e95ec990d9289d0212668009e|2025-10-28
+
+M	django/db/models/sql/query.py
+M	tests/aggregation_regress/tests.py
+@@787cc96ef6197d73c7d4ad96f25500910c399603|2025-10-27
+
+M	django/contrib/gis/db/models/lookups.py
+M	django/db/models/fields/json.py
+M	django/db/models/lookups.py
+M	django/db/models/sql/compiler.py
+M	tests/custom_lookups/tests.py
+@@1aa69a7491ce7f7f1f164a26a3dfaaa1aeeab217|2025-10-21
+
+M	django/test/runner.py
+M	tests/test_runner/tests.py
+@@adc25a9a6696f7e2ab6181aabce3a23e027d6703|2025-08-07
+
+M	django/db/models/__init__.py
+M	django/db/models/fields/json.py
+M	tests/model_fields/models.py
+M	tests/model_fields/test_jsonfield.py
+@@be7f68422d4c6ae568a17f1fa91aac67d284df82|2025-10-21
+
+M	django/contrib/postgres/fields/array.py
+M	tests/postgres_tests/models.py
+M	tests/postgres_tests/test_array.py
+@@348ca845385beaddc7c862ff8ec369f041a5088d|2025-10-24
+
+M	django/db/models/fields/json.py
+M	tests/model_fields/test_jsonfield.py
+M	tests/postgres_tests/test_array.py
+@@3939cd279569fde44f557d79f20bb5b1a02440af|2025-10-30
+
+M	tests/admin_scripts/tests.py
+@@601914722956cc41f1f2c53972d669ddee6ffc04|2025-10-30
+
+M	django/utils/inspect.py
+M	tests/utils_tests/test_inspect.py
+@@05ba1a9228128614fb3c475f1c4bdf0160f44dba|2025-10-31
+
+M	django/core/management/commands/inspectdb.py
+M	django/db/backends/base/introspection.py
+M	django/db/backends/mysql/base.py
+M	django/db/backends/mysql/introspection.py
+M	django/db/backends/oracle/introspection.py
+M	django/db/backends/postgresql/introspection.py
+M	django/db/backends/sqlite3/introspection.py
+M	tests/inspectdb/models.py
+M	tests/inspectdb/tests.py
+M	tests/introspection/models.py
+M	tests/introspection/tests.py
+@@8af79e2c0c5608196369600268756772a6343525|2025-11-03
+
+M	django/db/migrations/serializer.py
+M	tests/migrations/test_writer.py
+@@e27cff68a32a0183c6b8d110b359c1c858f68cd7|2025-11-03
+
+M	django/db/migrations/loader.py
+M	tests/migrations/test_loader.py
+A	tests/migrations/test_migrations_squashed_replaced_order/__init__.py
+A	tests/migrations/test_migrations_squashed_replaced_order/app1/0001_initial.py
+A	tests/migrations/test_migrations_squashed_replaced_order/app1/0001_squashed_initial.py
+A	tests/migrations/test_migrations_squashed_replaced_order/app1/0002_squashed_initial.py
+A	tests/migrations/test_migrations_squashed_replaced_order/app1/__init__.py
+A	tests/migrations/test_migrations_squashed_replaced_order/app2/0001_initial.py
+A	tests/migrations/test_migrations_squashed_replaced_order/app2/0001_squashed_initial.py
+A	tests/migrations/test_migrations_squashed_replaced_order/app2/__init__.py
+@@74564946c3b42a2ef7d087047e49873847a7e1d9|2025-11-04
+
+M	django/db/models/base.py
+M	tests/composite_pk/test_checks.py
+@@c880530ddd4fabd5939bab0e148bebe36699432a|2025-10-16
+
+M	django/http/response.py
+M	tests/httpwrappers/tests.py
+@@98e642c69181c942d60a10ca0085d48c6b3068bb|2025-09-24
+
+M	django/db/models/query_utils.py
+M	tests/queries/test_q.py
+@@3c3f46357718166069948625354b8315a8505262|2025-09-24
+
+M	django/db/models/query.py
+M	tests/queries/tests.py
+@@dfcc662cf8fd7f897ddcdfeaf5cb4ae6c963ebf8|2025-11-06
+
+M	django/contrib/auth/checks.py
+M	tests/auth_tests/test_checks.py
+@@125b63ca745bace1e098ed3c7362d59136f68a8b|2025-11-06
+
+M	django/utils/html.py
+M	tests/utils_tests/test_html.py
+@@6d4d99b3cef4a6d931de02f89a493fb345dc438e|2025-11-06
+
+M	django/db/models/query.py
+M	tests/bulk_create/tests.py
+@@796cf3d325b4a1b9d9b5361c2c8c28a5edcfe89b|2025-11-07
+
+M	django/core/handlers/asgi.py
+@@2501958b5127020411df6271445ccfd0906df70e|2025-11-07
+
+M	django/core/handlers/asgi.py
+@@27687475265f88bc0a0bcbfe2ba26da306bbfc20|2025-04-10
+
+M	django/dispatch/dispatcher.py
+@@1c7db70e79dce82f50d5958da64ab8e2807a31df|2025-11-03
+
+M	django/utils/html.py
+M	django/utils/http.py
+M	django/utils/numberformat.py
+M	django/utils/text.py
+@@c4e07f94ebc1f9eaa3dae7b3dc6a2b9832182a10|2025-07-16
+
+M	django/db/backends/sqlite3/operations.py
+M	tests/backends/sqlite/tests.py
+@@e78420c2b8ef62acb6b7a37b71e3aa6833d630fb|2025-11-04
+
+M	tests/admin_scripts/tests.py
+@@fffa64abc3870989d62659453cb302857c539956|2025-11-07
+
+M	django/utils/numberformat.py
+M	tests/humanize_tests/tests.py
+@@c60a708b58d6c8725f2e9dc46ac43d38250989b8|2025-11-11
+
+M	tests/runtests.py
+@@66b5a6de78ac3bcdf586844eac61663fece10ab5|2025-11-09
+
+M	django/db/models/fields/json.py
+M	tests/model_fields/test_jsonfield.py
+@@5401b125abca53200eacb62c8a10e602359b76d4|2025-11-10
+
+M	django/contrib/admin/sites.py
+M	django/contrib/auth/views.py
+M	tests/admin_views/tests.py
+@@abfa4619fb818ff694c22e962a280673e085239e|2025-11-12
+
+M	django/db/models/constraints.py
+M	tests/model_forms/models.py
+M	tests/model_forms/tests.py
+@@1b539ef27e776bd6112e8f22e653feca5279c4fb|2025-11-08
+
+M	tests/check_framework/tests.py
+M	tests/migrations/test_commands.py
+@@96ee097bd68a93e0f360326271ebe78553fae15b|2025-11-08
+
+M	django/contrib/postgres/fields/array.py
+M	tests/postgres_tests/test_array.py
+@@3aba1fced8254435b947467739721ec6b4fb865c|2025-09-29
+
+M	django/core/checks/registry.py
+M	tests/check_framework/tests.py
+@@0eec2a163a4b2ea4e82c53ae1d7b71bf43ac911d|2025-11-11
+
+M	django/forms/boundfield.py
+M	tests/forms_tests/tests/test_forms.py
+M	tests/forms_tests/tests/test_i18n.py
+M	tests/forms_tests/widget_tests/test_clearablefileinput.py
+M	tests/forms_tests/widget_tests/test_selectdatewidget.py
+M	tests/model_forms/tests.py
+M	tests/model_formsets/tests.py
+@@35f86b641a4eb26fa2b7c3842b6d374834a4ea6b|2025-11-14
+
+M	django/contrib/postgres/apps.py
+M	django/db/backends/postgresql/base.py
+M	django/db/backends/postgresql/introspection.py
+M	tests/backends/postgresql/tests.py
+M	tests/postgres_tests/test_introspection.py
+@@1ce6e78dd4beed702f15fa0be798dd17a15d4ba8|2025-11-17
+
+M	django/core/management/commands/inspectdb.py
+M	django/db/backends/base/features.py
+M	django/db/backends/oracle/base.py
+M	django/db/backends/oracle/features.py
+M	django/db/backends/oracle/introspection.py
+M	django/db/backends/postgresql/base.py
+M	django/db/backends/postgresql/features.py
+M	django/db/backends/postgresql/introspection.py
+M	django/db/backends/sqlite3/features.py
+M	django/db/models/fields/__init__.py
+M	tests/inspectdb/models.py
+M	tests/inspectdb/tests.py
+M	tests/invalid_models_tests/test_ordinary_fields.py
+@@b07298a73a8d444b3618aad8005055bee5ead8cb|2025-11-18
+
+M	django/db/migrations/executor.py
+M	django/db/migrations/loader.py
+M	tests/migrations/test_commands.py
+@@e05f2a75695b5f5faa7682d4053db4776d4d6f93|2025-11-15
+
+M	django/utils/feedgenerator.py
+M	tests/syndication_tests/tests.py
+M	tests/utils_tests/test_feedgenerator.py
+@@97acd4d2f92eef8c285bac070d437bf0fd52e071|2025-11-19
+
+M	django/db/models/fields/__init__.py
+M	tests/invalid_models_tests/test_ordinary_fields.py
+@@07419875685997a30cd281396e0dc867e98aefe3|2025-11-17
+
+M	django/utils/html.py
+M	tests/utils_tests/test_html.py
+@@b1a65eac7c09250d36e12464fc8fff2a401246b6|2025-11-02
+
+M	django/core/management/base.py
+M	django/utils/version.py
+M	tests/admin_scripts/tests.py
+M	tests/user_commands/tests.py
+@@5834643f43a767fe19f2c6d10217b204e7584ec8|2025-11-20
+
+M	django/db/backends/postgresql/compiler.py
+M	tests/postgres_tests/fields.py
+M	tests/postgres_tests/migrations/0002_create_test_models.py
+M	tests/postgres_tests/models.py
+M	tests/postgres_tests/test_bulk_update.py
+@@7e4c4f43f51e829e6378a0305bfda81479a368ab|2025-11-21
+
+M	django/db/backends/oracle/features.py
+M	django/db/backends/oracle/operations.py
+@@be0620b49fce5ddd179356575603c4160390965e|2025-11-21
+
+M	tests/postgres_tests/test_ranges.py
+@@3f15935420c0f45760804b807a78a26f4ffe28e4|2025-11-21
+
+M	tests/template_tests/filter_tests/test_urlize.py
+@@a523d5c8336f5f7f5e24a1cc8034ce65aedec3c6|2025-11-20
+
+A	scripts/do_django_release.py
+@@789b07544798a9c83d0b74dce7c33fcd8d929a7d|2024-09-19
+
+M	tests/gis_tests/geos_tests/test_geos.py
+@@57c50d8c1996733cef45204ea069a2c01b2860cc|2025-11-20
+
+M	django/db/backends/base/features.py
+M	django/db/models/fields/related.py
+M	tests/admin_utils/models.py
+M	tests/admin_utils/tests.py
+M	tests/delete/models.py
+M	tests/delete/tests.py
+M	tests/inspectdb/models.py
+M	tests/inspectdb/tests.py
+M	tests/introspection/models.py
+M	tests/introspection/tests.py
+M	tests/invalid_models_tests/test_relative_fields.py
+@@2a6e0bd72d4a69725b957d6748a4b834f21b12b5|2025-11-24
+
+M	django/db/models/expressions.py
+M	tests/aggregation/test_filter_argument.py
+M	tests/expressions/tests.py
+@@d08ae991a83950aba5043f5a34f5af12d2effe9e|2025-11-24
+
+M	tests/auth_tests/test_handlers.py
+@@fab1f25d4ee159e256823ad427ec7074b83f0027|2025-11-18
+
+M	django/contrib/gis/gdal/libgdal.py
+@@e3d8f557ff3bab2b37a55db83f71ceb90bc4ebc8|2025-11-25
+
+M	tests/delete/models.py
+@@d86802f13fd821f006371b95d888d294297874fd|2024-09-23
+
+M	django/contrib/gis/db/backends/base/operations.py
+M	django/contrib/gis/db/backends/mysql/operations.py
+M	django/contrib/gis/db/backends/oracle/operations.py
+M	django/contrib/gis/db/backends/postgis/operations.py
+M	django/contrib/gis/db/backends/spatialite/operations.py
+M	django/contrib/gis/db/models/functions.py
+M	tests/gis_tests/geoapp/test_functions.py
+@@70e93bc17bc00c4d1ade9ba600ffe180a6973d66|2025-11-25
+
+M	django/contrib/gis/gdal/libgdal.py
+M	django/contrib/gis/gdal/prototypes/geom.py
+@@a08f1693f37e9aae9eca395020cce0638cb5aa5f|2025-11-26
+
+M	tests/file_storage/tests.py
+@@a8cf8c292cfee98fe6cc873ca5221935f1d02271|2025-11-26
+
+M	django/http/response.py
+M	django/utils/http.py
+M	tests/httpwrappers/tests.py
+@@532c1058a7dd2616181259c94eb92f2477038d2c|2025-11-26
+
+A	scripts/archive_eol_stable_branches.py
+@@e94b19f6abdda70689aa17e399ce5fdef7897674|2025-11-29
+
+M	tests/template_tests/test_library.py
+@@ce36c35e76f82f76cdfa5777456e794d481e5afc|2025-12-01
+
+M	django/core/exceptions.py
+@@34186e731ca20a2344b1f88fd543a854d6b13a00|2025-11-29
+
+M	django/contrib/admin/templatetags/base.py
+M	django/template/base.py
+M	django/template/library.py
+M	django/utils/inspect.py
+M	tests/admin_views/test_templatetags.py
+M	tests/template_tests/test_library.py
+M	tests/template_tests/test_parser.py
+@@cb1d2854ed2b13799f2b0cc6e04019df181bacd4|2025-12-02
+
+M	django/contrib/postgres/aggregates/general.py
+M	tests/postgres_tests/test_aggregates.py
+@@5b90ca1e7591fa36fccf2d6dad67cf1477e6293e|2025-11-17
+
+M	django/db/backends/postgresql/compiler.py
+M	tests/annotations/tests.py
+@@50efb718b31333051bc2dcb06911b8fa1358c98c|2025-10-11
+
+M	django/core/serializers/xml_serializer.py
+M	tests/serializers/test_deserialization.py
+@@d338c2243fa0786225e056c5d7003f7ad67d44de|2025-11-17
+
+M	tests/auth_tests/test_validators.py
+M	tests/postgres_tests/test_array.py
+M	tests/postgres_tests/test_ranges.py
+M	tests/test_client_regress/tests.py
+@@93540b34d4ef46f68df2c8bfe90447d0f649a852|2025-10-04
+
+M	django/core/serializers/base.py
+M	django/core/serializers/python.py
+M	django/core/serializers/xml_serializer.py
+M	tests/serializers/models/natural.py
+M	tests/serializers/test_natural.py
+@@bd4a562a8849147d4aa4bd42f7fdb1b51f89bb84|2025-11-26
+
+M	django/test/runner.py
+M	tests/test_runner/test_parallel.py
+@@17d644c8e257c2ea5cc738fb7a9c47989e29bf09|2025-12-03
+
+M	django/db/backends/base/features.py
+M	django/db/backends/postgresql/compiler.py
+M	django/db/backends/postgresql/features.py
+M	django/db/models/sql/compiler.py
+M	tests/annotations/tests.py
+@@16252e690720edace3e0e220b99d9141fe091fb4|2025-07-31
+
+M	django/contrib/admin/templatetags/admin_list.py
+M	tests/admin_changelist/test_date_hierarchy.py
+@@55888655a269f41025405b9a1bff14117ae58e2a|2025-11-10
+
+M	django/db/models/fields/__init__.py
+M	tests/backends/tests.py
+@@0ac548635eee801d5de49bec482b7b8e1e97ef59|2025-11-12
+
+M	django/contrib/admin/templatetags/admin_list.py
+M	django/contrib/admin/templatetags/admin_modify.py
+M	django/contrib/admin/templatetags/base.py
+M	django/template/library.py
+M	tests/admin_views/test_templatetags.py
+M	tests/template_tests/templatetags/custom.py
+M	tests/template_tests/templatetags/inclusion.py
+M	tests/template_tests/test_custom.py
+@@3ccef1d669de942b9f3280a35ad4d4422b0b46d2|2025-12-04
+
+M	django/core/files/base.py
+@@bbabbac936caf6db129427e6e65f03b6d0a68f62|2025-07-25
+
+M	tests/gis_tests/geoapp/models.py
+M	tests/gis_tests/geoapp/test_functions.py
+M	tests/gis_tests/geoapp/tests.py
+M	tests/gis_tests/utils.py
+@@66fed37ecb78daf0a50e95151a752b5760293514|2025-10-30
+
+M	django/db/models/fields/json.py
+M	tests/model_fields/test_jsonfield.py
+@@9b8e4c6d7d47f7b2e96817ba334e9fd53c10a0df|2025-11-14
+
+M	django/db/models/fields/json.py
+M	tests/model_fields/test_jsonfield.py
+@@7b54ddd5e64c96c641b70bb5f0e958a9e2035fb2|2025-11-14
+
+M	django/db/models/lookups.py
+M	tests/model_fields/test_jsonfield.py
+@@7b80b2186300620931009fd62c2969f108fe7a62|2025-12-11
+
+M	tests/utils_tests/test_html.py
+@@cd6278c4c09e4af9b2988d585b372d9abeeb63ee|2025-12-11
+
+M	tests/runtests.py
+@@dae08cf55b83caef5e8ee39b16417692e8565278|2025-12-09
+
+M	django/core/serializers/xml_serializer.py
+M	tests/fixtures/tests.py
+@@accceec9493d08e19d59fa1a59f69c0fdf23bb13|2025-11-15
+
+M	django/db/backends/base/features.py
+M	django/db/backends/mysql/features.py
+M	django/db/backends/oracle/features.py
+M	django/db/backends/postgresql/features.py
+M	django/db/backends/sqlite3/_functions.py
+M	django/db/backends/sqlite3/features.py
+M	django/db/models/functions/__init__.py
+A	django/db/models/functions/uuid.py
+M	tests/db_functions/migrations/0002_create_test_models.py
+M	tests/db_functions/models.py
+A	tests/db_functions/test_uuid.py
+@@e95468ed97b1c250939da316218c39dad577ba32|2025-11-20
+
+M	django/db/backends/base/features.py
+M	django/db/backends/postgresql/features.py
+M	django/db/models/functions/uuid.py
+M	tests/db_functions/migrations/0002_create_test_models.py
+M	tests/db_functions/models.py
+M	tests/db_functions/test_uuid.py
+@@0174a85770356fd12e4c8daa42a4f1c752ae00e6|2025-12-13
+
+M	django/db/backends/base/features.py
+M	django/db/backends/base/schema.py
+M	django/db/backends/oracle/features.py
+M	django/db/backends/oracle/schema.py
+M	tests/migrations/test_operations.py
+M	tests/model_fields/models.py
+M	tests/model_fields/test_generatedfield.py
+M	tests/schema/tests.py
+@@2ce5cb0f7a4618dfdc5f5c10e53e2e9b9543d298|2025-05-26
+
+M	django/db/models/sql/query.py
+M	tests/aggregation_regress/tests.py
+@@0071cb1efd559d721e5882da2e18556f867eed76|2025-11-20
+
+M	tests/migrations/test_loader.py
+@@922c4cf972e04b1ce7ecee592231106724dcfd09|2025-12-08
+
+M	django/template/defaulttags.py
+M	tests/template_tests/syntax_tests/test_querystring.py
+@@d1a4979fa55071581411b7d62eb1ee20f2380ae3|2025-09-16
+
+M	django/db/models/constraints.py
+M	tests/invalid_models_tests/test_models.py
+@@6cc1231285a20b11058143f8cb0a6b4b3999b23a|2025-12-15
+
+M	django/db/backends/base/schema.py
+M	tests/schema/tests.py
+@@0d8548e5831bc610102d5e4b8a2366f26818a28a|2025-11-22
+
+M	django/utils/dateparse.py
+M	tests/utils_tests/test_dateparse.py
+@@4774adfaa18391854bb5449b4bcb0e9ab5e66b73|2025-12-17
+
+M	django/contrib/admin/templatetags/admin_list.py
+M	django/utils/html.py
+@@c3b6c2969171d8867308406bb03d60f86a422904|2025-11-07
+
+M	django/db/models/fields/related_descriptors.py
+@@6fc2406fc534f97f245b8267703ab598a020fee5|2025-11-07
+
+M	django/db/models/fields/related_descriptors.py
+@@12d574407c466c7929e455cfcfef4c0ff564e465|2025-11-07
+
+M	django/db/models/fields/related_descriptors.py
+@@4702b36120ea4c736d3f6b5595496f96e0021e46|2025-11-07
+
+M	django/core/serializers/base.py
+M	django/db/models/fields/related_descriptors.py
+M	tests/m2m_signals/tests.py
+M	tests/serializers/test_data.py
+@@73c987eb3b6a96300f7238dff32caf53cafe2098|2025-12-08
+
+M	django/db/models/base.py
+M	tests/model_regress/models.py
+M	tests/model_regress/test_state.py
+@@b172cbdf33c3eaea6a5c4a53da2ed0e46306a625|2025-12-18
+
+M	django/db/models/constraints.py
+M	tests/constraints/tests.py
+@@7a2f35b1b755b20a1e4d290a88bf059e6897f798|2025-12-15
+
+M	django/db/backends/base/base.py
+M	django/test/testcases.py
+M	tests/test_utils/tests.py
+M	tests/transaction_hooks/tests.py
+@@948f1bf5a1c1c93ee9c6f4baa2fd990e31361f81|2025-12-18
+
+M	django/core/cache/backends/base.py
+M	tests/cache/tests.py
+@@33a0a6f033b9243e0cc98e76bd494de73cf144eb|2025-12-12
+
+M	django/db/migrations/autodetector.py
+M	tests/migrations/test_autodetector.py
+@@e49e14fd9032feb7a8cf254658ac4e74a4ffb712|2025-12-19
+
+M	django/forms/forms.py
+M	tests/forms_tests/tests/test_forms.py
+@@afaa527c437f95ab6f8860840d83480d4d15b099|2025-12-22
+
+M	django/db/backends/base/schema.py
+@@6025eab3c509b4de922117e16866bbfe0ee99aa6|2025-12-18
+
+M	django/db/models/fields/generated.py
+M	tests/invalid_models_tests/test_ordinary_fields.py
+@@d0d85cd165e54582cce98cf685252e771460a9d4|2025-12-18
+
+M	django/core/management/base.py
+M	tests/user_commands/tests.py
+@@9cc5c87ffb989991524ee4eb91a435d2296ded2b|2025-08-27
+
+M	tests/model_fields/test_jsonfield.py
+@@6ee8e9d56c17eb0014e73189950a9e8de2a8ec0e|2025-10-25
+
+M	django/db/models/fields/json.py
+M	tests/model_fields/test_jsonfield.py
+@@95394443bff2cd6c5cb47c752422fe1f391bb43d|2025-12-18
+
+M	django/core/serializers/xml_serializer.py
+M	tests/serializers/models/natural.py
+M	tests/serializers/test_natural.py
+@@163d92c1d66e2437a676da4ac8b11291dea3290b|2025-12-21
+
+M	django/db/models/lookups.py
+M	tests/lookup/tests.py
+@@84bae9c22a8ae7663c56cce5e0c611ea7c17fce1|2025-12-23
+
+M	django/db/backends/sqlite3/features.py
+M	tests/backends/sqlite/test_features.py
+@@968f3f96373e028f1486d135e38331fcd0e3a0ca|2025-12-23
+
+M	tests/model_fields/models.py
+@@1eac2659a102d42490f9401b08782633fa51f3e3|2025-12-17
+
+M	tests/auth_tests/test_views.py
+@@3923ebac28672ef4ebfbf2685fbc93206e6c136e|2025-12-24
+
+M	tests/lookup/tests.py
+@@165c3599965e63f88649a46fcc2ff681c52f2f66|2025-12-19
+
+M	django/utils/csp.py
+M	tests/utils_tests/test_csp.py
+@@8e4b531111ddd3256c45eee601947e475651e8e7|2025-12-19
+
+M	django/utils/functional.py
+M	tests/utils_tests/test_lazyobject.py
+@@7bf3ac3ee255bcfe329e3203c7a2555b1275d506|2025-12-14
+
+M	django/urls/resolvers.py
+A	tests/urlpatterns/lazy_path_urls.py
+M	tests/urlpatterns/test_resolvers.py
+@@6c2780ffe1aaf526e01287f9d0805143c23c7920|2025-12-24
+
+M	tests/resolve_url/tests.py
+M	tests/resolve_url/urls.py
+A	tests/resolve_url/views.py
+@@da19b3897dc7c2e99b120d40322b36b4f1a09fe8|2025-11-22
+
+M	django/db/backends/oracle/operations.py
+M	django/db/backends/postgresql/operations.py
+M	tests/backends/base/test_operations.py
+@@4afe463950453b6d71f0c98f23fd0f1f2bd341bc|2025-12-28
+
+M	django/contrib/gis/db/backends/base/features.py
+M	tests/gis_tests/distapp/tests.py
+M	tests/gis_tests/geoapp/test_regress.py
+M	tests/gis_tests/geoapp/tests.py
+M	tests/gis_tests/relatedapp/tests.py
+@@1c34b8716afde049f95ad1c72c2f8e148f826662|2025-12-28
+
+M	django/db/models/fields/__init__.py
+M	tests/invalid_models_tests/test_ordinary_fields.py
+@@cc0f6c4f74cc278fdab79b269401127f2d869334|2025-11-10
+
+M	django/dispatch/dispatcher.py
+M	tests/signals/tests.py
+@@c496a7df64ec0a80c2bab7f155aad567155fb37b|2025-12-30
+
+M	tests/schema/tests.py
+@@79ab0993d0f2253e10ea638bcefc98ec2d890a47|2025-12-27
+
+M	django/contrib/admin/widgets.py
+M	django/forms/widgets.py
+M	tests/forms_tests/widget_tests/test_clearablefileinput.py
+@@d6ae2ed868e43671afc4d433c3d8f4d27f7eb555|2025-12-23
+
+M	django/db/backends/postgresql/compiler.py
+M	tests/backends/postgresql/test_compilation.py
+@@3201a895cba335000827b28768a7b7105c81b415|2026-01-03
+
+M	django/db/backends/base/creation.py
+M	django/db/backends/oracle/creation.py
+M	tests/backends/base/test_creation.py
+@@030c63d329c4814da221528e823a4aaaaa40e4f1|2026-01-05
+
+M	django/contrib/auth/apps.py
+M	django/contrib/auth/management/__init__.py
+D	tests/auth_tests/operations_migrations/0001_initial.py
+D	tests/auth_tests/operations_migrations/0002_rename_oldmodel_to_newmodel.py
+D	tests/auth_tests/operations_migrations/__init__.py
+M	tests/auth_tests/test_management.py
+@@c68e4adea0703354508d51895b091771b1f6ac45|2025-11-25
+
+M	django/db/models/sql/compiler.py
+M	tests/queries/test_sqlcompiler.py
+@@7c1b3391d35fb10e912783fa6c87712e40de22dc|2026-01-07
+
+M	django/tasks/base.py
+@@459a3d17b973df23fc45328d4e976a270f0edd7f|2026-01-08
+
+M	django/contrib/postgres/constraints.py
+M	tests/postgres_tests/test_constraints.py
+@@9247410b4ba3b1f855567b8d84422d36345c690a|2026-01-04
+
+M	django/db/models/sql/compiler.py
+@@8a0315fab74d603813b2a64ab98d5a208a2eb6d1|2024-11-12
+
+M	tests/middleware/test_csp.py
+@@d61838761f17d7c934c7be288fadfa14f471b598|2025-12-25
+
+M	django/contrib/postgres/constraints.py
+M	tests/postgres_tests/test_constraints.py
+@@eeea8d2cba41229b10226d8b9be184f0b015e95c|2026-01-12
+
+M	django/contrib/admin/checks.py
+M	tests/modeladmin/test_checks.py
+@@21ceaf2fd75bb994b7a0e3b691171d6b34ffc913|2026-01-13
+
+M	django/contrib/admin/options.py
+M	django/contrib/admin/views/main.py
+M	tests/admin_changelist/tests.py
+@@2b192bff26cf956c168790fce6a637cbd814250b|2026-01-11
+
+M	django/db/models/fields/__init__.py
+@@a25158f5cc590f3dff4226c3a48257481e6e67a6|2026-01-07
+
+M	django/core/serializers/xml_serializer.py
+@@73c5e94521c5b97e27cd2fe2d5b5c2e65f402755|2026-01-07
+
+M	django/core/serializers/xml_serializer.py
+M	tests/fixtures/tests.py
+M	tests/serializers/test_deserialization.py
+@@040bb3eba72eb45020dd025d3f83094a0fcaf22f|2026-01-05
+
+M	django/db/models/query.py
+M	tests/defer/tests.py
+@@6a596373d464d1d8e9014d952286ab5f6d2a9983|2026-01-14
+
+M	django/db/backends/base/creation.py
+M	tests/backends/base/test_creation.py
+@@4ce4ed72a4ddc7d101df0fd31f1d0e449d8af501|2026-01-15
+
+M	django/db/models/sql/query.py
+M	tests/null_queries/models.py
+M	tests/null_queries/tests.py
+@@b98075dc6205374746cf1ad6d3533b9a1d9cf22e|2026-01-15
+
+M	django/db/backends/base/operations.py
+M	django/db/backends/oracle/operations.py
+M	django/db/backends/sqlite3/operations.py
+M	tests/backends/base/test_operations.py
+M	tests/backends/oracle/test_operations.py
+M	tests/backends/sqlite/test_operations.py
+M	tests/composite_pk/tests.py
+@@211b63142786ea77953de4f2850961e259c5b335|2026-01-15
+
+M	django/db/backends/postgresql/features.py
+A	tests/backends/postgresql/test_features.py
+@@a77e541d1d8766b0e7d2c4143076ef07973f5bd9|2026-01-10
+
+M	django/contrib/admin/utils.py
+@@0239e86f387127dace7273208c300b33a065e021|2026-01-16
+
+M	django/db/models/sql/query.py
+M	tests/annotations/tests.py
+@@0d31ca98830542088299d2078402891d08cc3a65|2026-01-08
+
+M	tests/gis_tests/gdal_tests/test_driver.py
+@@6cff02078799b7c683a0d39630d49ab4fe532e7c|2026-01-18
+
+M	django/contrib/gis/gdal/envelope.py
+M	django/contrib/gis/geos/mutable_list.py
+M	django/contrib/gis/measure.py
+M	django/contrib/gis/utils/layermapping.py
+M	django/core/checks/__init__.py
+M	django/core/management/commands/flush.py
+M	django/db/backends/mysql/base.py
+M	django/db/backends/mysql/introspection.py
+M	django/db/backends/oracle/introspection.py
+M	django/db/backends/postgresql/introspection.py
+M	django/db/backends/sqlite3/introspection.py
+M	django/db/models/__init__.py
+M	django/template/__init__.py
+M	django/test/runner.py
+M	docs/_ext/djangodocs.py
+M	tests/auth_tests/test_forms.py
+M	tests/backends/mysql/test_introspection.py
+M	tests/csrf_tests/views.py
+M	tests/forms_tests/tests/test_forms.py
+M	tests/forms_tests/tests/tests.py
+M	tests/forms_tests/widget_tests/test_clearablefileinput.py
+M	tests/forms_tests/widget_tests/test_multiwidget.py
+M	tests/forms_tests/widget_tests/test_nullbooleanselect.py
+M	tests/forms_tests/widget_tests/test_select.py
+M	tests/forms_tests/widget_tests/test_selectdatewidget.py
+M	tests/forms_tests/widget_tests/test_selectmultiple.py
+M	tests/forms_tests/widget_tests/test_splithiddendatetimewidget.py
+M	tests/generic_relations/test_forms.py
+M	tests/i18n/patterns/tests.py
+M	tests/m2m_through_regress/tests.py
+M	tests/mail/tests.py
+M	tests/migrations/test_multidb.py
+M	tests/model_forms/test_modelchoicefield.py
+M	tests/model_forms/tests.py
+M	tests/postgres_tests/test_array.py
+M	tests/serializers/test_deserialization.py
+M	tests/sitemaps_tests/test_http.py
+M	tests/sphinx/test_github_links.py
+M	tests/test_runner/test_parallel.py
+M	tests/test_utils/tests.py
+@@59fcd2a1990775d9e893a44a45222d8a54112570|2026-01-16
+
+M	django/db/migrations/graph.py
+@@748c2ba8370c66b098bd78b241c70d16712d1e93|2026-01-19
+
+M	tests/db_functions/migrations/0002_create_test_models.py
+M	tests/gis_tests/rasterapp/migrations/0002_rastermodels.py
+M	tests/migration_test_data_persistence/migrations/0002_add_book.py
+M	tests/postgres_tests/migrations/0002_create_test_models.py
+M	tests/sites_framework/migrations/0001_initial.py
+@@e5cbb8b4be04797deedc775a5143b5035e7dd3b7|2026-01-19
+
+A	scripts/check_migrations.py
+@@e083c62f51f408aaacbf55684daf83c78d0d1bc1|2026-01-16
+
+M	django/db/models/expressions.py
+M	tests/expressions/tests.py
+@@3851601b2e080df34fb9227fe5d2fd43af604263|2026-01-20
+
+M	tests/gis_tests/gdal_tests/test_driver.py
+@@b1ffa9a9d78b0c2c5ad6ed5a1d84e380d5cfd010|2024-12-13
+
+M	django/contrib/admin/options.py
+M	django/contrib/admin/views/main.py
+M	django/contrib/admin/widgets.py
+M	tests/admin_views/admin.py
+M	tests/admin_views/forms.py
+M	tests/admin_views/tests.py
+M	tests/admin_views/urls.py
+M	tests/admin_widgets/tests.py
+@@68d110f1fe593b7a368486c41cd062563a74fe0a|2026-01-23
+
+M	tests/asgi/tests.py
+@@c3c9f1908e62eea528377e3788e78594a8361189|2026-01-07
+
+M	django/db/backends/mysql/features.py
+M	tests/backends/mysql/tests.py
+@@e92d1e3b7858981185e93d717c5727544d66b66e|2026-01-13
+
+M	tests/admin_views/models.py
+M	tests/admin_views/tests.py
+@@229d026207dddd5b184e9569f104d315f1c79c81|2026-01-25
+
+M	tests/aggregation_regress/tests.py
+@@2e83eb5e78e8036141ae5b810fba4fd9e800f51f|2026-01-26
+
+M	django/core/management/commands/runserver.py
+M	tests/admin_scripts/tests.py
+@@5d5f95da40afbaede9f483de891c14f5da0e8218|2026-01-26
+
+M	tests/queries/test_qs_combinators.py
+@@83622b824b7014977dfc7086bbc2628ea53f4cd0|2026-01-23
+
+M	django/db/migrations/state.py
+M	tests/migrations/test_autodetector.py
+M	tests/migrations/test_base.py
+M	tests/migrations/test_operations.py
+@@2831eaed797627e6e6410b06f74dadeb63316e09|2026-01-20
+
+M	django/db/backends/sqlite3/operations.py
+M	tests/model_fields/models.py
+M	tests/model_fields/test_decimalfield.py
+@@fe189dc43ab3eddbbceefb6834893b73ca60d5ed|2026-01-26
+
+M	django/db/models/base.py
+M	tests/model_fields/models.py
+M	tests/model_fields/test_filefield.py
+@@b25bc2441827a31b5629e9f79ad7296b992648a2|2026-01-30
+
+M	tests/admin_changelist/tests.py
+@@4cecf3039586ea738afafb9a28c946bff42c37c1|2026-01-15
+
+M	django/contrib/admin/options.py
+M	tests/admin_changelist/models.py
+M	tests/admin_changelist/tests.py
+@@08a0b923298fd2489871cd88254d11f8246b8c93|2025-10-07
+
+M	tests/admin_views/models.py
+@@4a52533329a03207c1c4592a13fbb12b9ec5ef9e|2026-01-30
+
+M	django/contrib/auth/decorators.py
+M	django/contrib/auth/middleware.py
+M	django/core/handlers/base.py
+M	django/core/handlers/exception.py
+M	django/core/paginator.py
+M	django/dispatch/dispatcher.py
+M	django/test/testcases.py
+M	django/test/utils.py
+M	django/utils/decorators.py
+M	django/utils/deprecation.py
+M	django/views/decorators/cache.py
+M	django/views/decorators/clickjacking.py
+M	django/views/decorators/common.py
+M	django/views/decorators/csp.py
+M	django/views/decorators/csrf.py
+M	django/views/decorators/debug.py
+M	django/views/decorators/http.py
+M	django/views/decorators/vary.py
+M	django/views/generic/base.py
+M	tests/async/tests.py
+M	tests/auth_tests/test_decorators.py
+M	tests/decorators/test_cache.py
+M	tests/decorators/test_clickjacking.py
+M	tests/decorators/test_common.py
+M	tests/decorators/test_csp.py
+M	tests/decorators/test_csrf.py
+M	tests/decorators/test_gzip.py
+M	tests/decorators/test_http.py
+M	tests/decorators/test_vary.py
+M	tests/decorators/tests.py
+M	tests/middleware_exceptions/middleware.py
+M	tests/signals/tests.py
+@@bb8c14b4660ca0a35f0af73e8f3a671237860571|2026-01-30
+
+M	tests/schema/tests.py
+@@674eda1c03a3187905f48afee0f15226aa62fdf3|2026-01-31
+
+M	tests/admin_changelist/tests.py
+@@b665a67d61a8a4fd2ad85aeb77282bc49541723f|2026-01-23
+
+M	tests/admin_views/admin.py
+M	tests/admin_views/tests.py
+@@5798f4bb1750f68d3bfbaa75020db7fa02b4db15|2023-11-30
+
+M	tests/admin_views/tests.py
+@@1d4c52c8bf62cc912e5099e86ff229b69ce9d227|2026-01-31
+
+M	django/db/migrations/operations/special.py
+M	tests/migrations/test_operations.py
+@@24a14860ced5c456522d69c16afd2c631cc0456f|2026-02-02
+
+M	tests/admin_views/tests.py
+@@72ae25a9c2bb1a9e369e52e696a8b7d1a8df245e|2026-02-02
+
+M	django/core/cache/backends/redis.py
+M	tests/cache/tests.py
+@@3eb814e02a4c336866d4189fa0c24fd1875863ed|2025-11-19
+
+M	django/contrib/auth/handlers/modwsgi.py
+M	tests/auth_tests/test_handlers.py
+@@eb22e1d6d643360e952609ef562c139a100ea4eb|2026-01-14
+
+M	django/core/handlers/asgi.py
+M	tests/asgi/tests.py
+@@81aa5292967cd09319c45fe2c1a525ce7b6684d8|2026-01-19
+
+M	django/contrib/gis/db/backends/postgis/operations.py
+M	tests/gis_tests/rasterapp/test_rasterfield.py
+@@a33540b3e20b5d759aa8b2e4b9ca0e8edd285344|2026-01-21
+
+M	django/utils/text.py
+M	tests/utils_tests/test_text.py
+@@e891a84c7ef9962bfcc3b4685690219542f86a22|2026-01-21
+
+M	django/db/models/sql/query.py
+M	tests/aggregation/tests.py
+M	tests/annotations/tests.py
+M	tests/expressions/test_queryset_values.py
+M	tests/queries/tests.py
+@@69065ca869b0970dff8fdd8fafb390bf8b3bf222|2026-01-21
+
+M	django/db/models/sql/compiler.py
+M	tests/ordering/tests.py
+@@005d60d97c4dfb117503bdb6f2facfcaf9315d84|2026-01-21
+
+M	django/db/models/sql/query.py
+M	tests/filtered_relation/tests.py
+M	tests/ordering/tests.py
+@@6f8b2d1c6dfaab4b18a2b10bca4e54bdbabc10d8|2026-02-03
+
+M	tests/model_inheritance/tests.py
+M	tests/proxy_models/tests.py
+M	tests/queryset_pickle/tests.py
+@@087bb9e8f3478d53f12b1737af865992af17c5f2|2026-02-05
+
+M	django/db/models/query.py
+M	tests/queries/test_qs_combinators.py
+@@6380e3f01e10f815de8c0223e3fd4bacb69f3808|2026-02-05
+
+M	django/db/models/query.py
+M	tests/get_earliest_or_latest/models.py
+M	tests/get_earliest_or_latest/tests.py
+@@7c54fee7760b1c61fd7f9cb7cc6a2965f4236137|2026-01-18
+
+M	django/contrib/gis/forms/fields.py
+M	django/contrib/gis/forms/widgets.py
+M	tests/gis_tests/test_geoforms.py
+@@218077d944e5e57a560f256034f5c4f13e77ab14|2025-09-04
+
+M	django/contrib/gis/geos/coordseq.py
+M	django/contrib/gis/geos/prototypes/__init__.py
+M	django/contrib/gis/geos/prototypes/coordseq.py
+M	tests/gis_tests/geos_tests/test_coordseq.py
+@@ec2ccff9a512adc715c5fc620bbe80790857b147|2025-12-07
+
+M	django/contrib/gis/geos/coordseq.py
+@@226ca7b5ce283e1f891dbbbefb0afaebdaa09f28|2025-12-23
+
+M	django/core/management/commands/inspectdb.py
+M	django/db/backends/base/features.py
+M	tests/gis_tests/inspectapp/tests.py
+M	tests/inspectdb/tests.py
+@@d007fcf7291cc3c24d4545e23c759bde22b6a8a6|2026-02-06
+
+M	tests/admin_changelist/tests.py
+M	tests/admin_filters/tests.py
+M	tests/admin_inlines/tests.py
+M	tests/admin_utils/test_logentry.py
+M	tests/admin_views/admin.py
+M	tests/admin_views/models.py
+M	tests/admin_views/tests.py
+M	tests/auth_tests/test_context_processors.py
+M	tests/auth_tests/test_management.py
+M	tests/file_uploads/views.py
+M	tests/forms_tests/models.py
+M	tests/generic_views/test_dates.py
+M	tests/generic_views/test_edit.py
+M	tests/many_to_one/tests.py
+M	tests/model_forms/test_modelchoicefield.py
+M	tests/model_forms/tests.py
+M	tests/model_formsets/tests.py
+M	tests/modeladmin/tests.py
+M	tests/serializers/test_data.py
+M	tests/serializers/test_natural.py
+@@ef46215fdecb755c0b77c47fdb8fec670abb5e8b|2026-02-09
+
+M	tests/admin_changelist/tests.py
+M	tests/backends/base/test_base.py
+M	tests/fixtures_regress/tests.py
+M	tests/gis_tests/geoapp/test_expressions.py
+M	tests/migrations/test_executor.py
+M	tests/migrations/test_operations.py
+M	tests/test_utils/test_testcase.py
+M	tests/test_utils/tests.py
+M	tests/transaction_hooks/tests.py
+M	tests/transactions/tests.py
+@@977345f70df64a1d524e185e05b956e57c612110|2026-01-12
+
+M	django/contrib/gis/geos/libgeos.py
+M	django/contrib/gis/geos/prototypes/threadsafe.py
+@@3282d9f4edbe5d341a0fa2a8c62b435b3885ab64|2026-02-02
+
+M	django/db/models/aggregates.py
+M	tests/aggregation/tests.py
+@@56ed37e17e5b1a509aa68a0c797dcff34fcc1366|2026-02-09
+
+M	django/contrib/auth/__init__.py
+M	django/core/checks/security/csrf.py
+M	django/core/checks/urls.py
+M	django/db/models/expressions.py
+M	django/template/base.py
+M	django/utils/deprecation.py
+M	django/utils/inspect.py
+M	tests/auth_tests/test_auth_backends.py
+M	tests/check_framework/test_security.py
+M	tests/check_framework/test_urls.py
+A	tests/check_framework/urls/good_error_handler_deferred_annotations.py
+M	tests/deprecation/test_deprecate_posargs.py
+M	tests/expressions/tests.py
+M	tests/template_tests/tests.py
+@@7732f942a98a709750fc1fed2c69741183844a3c|2026-01-06
+
+M	django/http/request.py
+M	tests/requests_tests/tests.py
+@@bb7f4f8a734f0f4dccd88e130b1c2ccd68b2d097|2026-02-11
+
+M	tests/filtered_relation/tests.py
+@@97228a86d2b7d8011b97bebdfe0f126a536a3841|2026-02-11
+
+M	tests/admin_views/tests.py
+@@380d77cccefbe185ddb3f9368d8fdeb7b7cf7108|2026-02-11
+
+M	django/contrib/admin/options.py
+M	tests/admin_views/tests.py
+@@a7544eb3e0a6b411a5c540847a46ff0a0b715b97|2024-06-28
+
+M	tests/expressions/tests.py
+@@0dd9d5ee5c30e51754d93e926e24ff92654ecf5d|2026-02-11
+
+M	django/db/backends/sqlite3/operations.py
+@@055d7a682f4923fc5a50d7c1a12fd7f52675f7e8|2026-02-11
+
+M	django/db/backends/sqlite3/operations.py
+M	tests/backends/sqlite/tests.py
+@@8d2a925a0e0bc6d1161ab41ad35f8422c549cada|2024-09-07
+
+M	tests/queries/test_qs_combinators.py
+@@08b4dfc5734f5d2fce685eabcd65385a6656db2f|2026-01-10
+
+M	django/contrib/admin/views/main.py
+M	django/db/models/query.py
+M	tests/admin_changelist/tests.py
+M	tests/composite_pk/tests.py
+M	tests/ordering/models.py
+M	tests/ordering/tests.py
+@@4139cb8d35cfcb2beba6a8c629c20016ae84cf18|2026-02-17
+
+M	tests/gis_tests/geos_tests/test_io.py
+@@283ea9e9e014adf0013c18700c36b98efa2f0aac|2026-02-20
+
+M	django/contrib/admin/options.py
+M	django/contrib/admin/sites.py
+A	django/contrib/admin/templatetags/admin_filters.py
+M	django/contrib/admin/templatetags/admin_list.py
+M	django/contrib/admin/utils.py
+M	tests/admin_changelist/tests.py
+M	tests/admin_utils/tests.py
+M	tests/admin_views/admin.py
+M	tests/admin_views/tests.py
+@@cb24bebfab08f55b05599ea1bdcdc159f071225c|2026-02-20
+
+M	django/db/backends/oracle/features.py
+@@8d251b512bafd7b7f736cfcabeba0ae76106f2db|2026-02-20
+
+M	tests/admin_views/test_password_form.py
+@@04613791af21a124299e0883bcbd6bd3fa0ab51f|2026-02-21
+
+M	tests/i18n/tests.py
+@@f45bfa5e2801545c1c8787f59bee3867c9928871|2026-02-18
+
+M	django/contrib/contenttypes/models.py
+M	tests/contenttypes_tests/test_models.py
+@@e85db77e11e37d6ec82526557c4dafe4b30dc699|2026-02-19
+
+M	tests/test_client/tests.py
+M	tests/test_client/views.py
+@@158fd81ef5a5647d27eb3065063284f9ee0a3ca4|2026-02-03
+
+M	django/contrib/sessions/backends/base.py
+M	tests/sessions_tests/tests.py
+@@9a8461f92250b49994aa133b564ec68617f6d78c|2026-02-23
+
+M	tests/admin_views/tests.py
+@@2de474dffca008038a7f9fe10289f390c5f4f15b|2026-02-24
+
+M	django/template/smartif.py
+@@e84dc8715e91d51364ba6bda2b2fb07e7a8b750e|2026-02-16
+
+M	django/http/multipartparser.py
+M	tests/requests_tests/tests.py
+@@169152f8f5ac586e19779faf9943086fe0f416e9|2026-02-14
+
+M	django/contrib/contenttypes/management/__init__.py
+M	tests/contenttypes_tests/test_operations.py
+@@bbc6818bc12f14c1764a7eb68556018195f56b59|2026-02-25
+
+M	django/utils/text.py
+M	tests/utils_tests/test_text.py
+@@497d9cdc67f0bdae929fcde677b5f441e94a6c8b|2026-02-18
+
+M	django/tasks/signals.py
+M	tests/tasks/test_immediate_backend.py
+@@a91e03d7c388ada569a212bafdbdff9c9bff47f2|2026-02-25
+
+M	tests/cache/tests.py
+@@f991a1883889a520679fe41112281435581211e1|2026-02-25
+
+M	tests/migrations/test_loader.py
+@@e6108b7388775f4996a5906e0525fbdd40d2df51|2025-12-27
+
+M	django/core/serializers/python.py
+M	django/core/serializers/xml_serializer.py
+M	tests/serializers/test_natural.py
+@@71d1e92e11093feb9a337f6d77078c5e75cbb92f|2026-02-25
+
+M	tests/admin_scripts/tests.py
+M	tests/test_runner/test_debug_sql.py
+M	tests/test_utils/test_simpletestcase.py
+@@d4ab33af061c13e290b6996756b2c72578891285|2026-02-26
+
+M	tests/test_client/tests.py
+@@187a789f99ecbc708de517c6b54d480b68ba59fe|2025-08-07
+
+M	django/contrib/auth/forms.py
+M	tests/admin_inlines/tests.py
+M	tests/admin_views/admin.py
+M	tests/admin_views/models.py
+M	tests/admin_views/tests.py
+M	tests/admin_widgets/tests.py
+M	tests/auth_tests/test_templates.py
+M	tests/auth_tests/test_views.py
+@@a040f555069971192220122555f187530d679d53|2025-04-20
+
+M	django/contrib/auth/apps.py
+M	django/contrib/auth/management/__init__.py
+A	tests/auth_tests/operations_migrations/0001_initial.py
+A	tests/auth_tests/operations_migrations/0002_rename_oldmodel_to_newmodel.py
+A	tests/auth_tests/operations_migrations/__init__.py
+M	tests/auth_tests/test_management.py
+@@97cab5fe6526ca175ae520711c61a25c4f8cbb11|2026-02-27
+
+M	django/core/paginator.py
+@@e4372f1b5c8877bd0ed792606eb97641ca913368|2026-02-27
+
+M	django/db/models/expressions.py
+M	tests/expressions/tests.py
+@@b415cef5d21cd5beac212a833f9f0b7727899f64|2026-02-27
+
+M	django/db/backends/sqlite3/creation.py
+M	tests/backends/sqlite/test_creation.py
+@@21664867b60a49c25cf93191a81f335a5eafca53|2026-02-10
+
+M	tests/admin_inlines/tests.py
+@@202eca7795710c82cd64a248650afc64f905a17e|2026-02-16
+
+M	django/db/backends/base/operations.py
+M	django/db/models/functions/datetime.py

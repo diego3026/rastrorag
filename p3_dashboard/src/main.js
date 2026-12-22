@@ -16,6 +16,7 @@ import { rastroVivo } from "./presentacion/rastro_vivo.js";
 import { aviso } from "./presentacion/aviso.js";
 import { panel, simulacion, atlas, versiones } from "./presentacion/vistas/modelo.js";
 import { datos, calibracion, politicasVista } from "./presentacion/vistas/datos.js";
+import { control } from "./presentacion/vistas/control.js";
 import { inicio, literatura, metricas, roadmap, ciencia, arquitectura } from "./presentacion/vistas/paquete.js";
 
 const VISTA_RENDER = {
@@ -23,6 +24,7 @@ const VISTA_RENDER = {
   simulacion: () => simulacion.render(),
   atlas: (lento) => atlas.render(lento),
   versiones: () => versiones.render(),
+  control: () => control.render(),
   datos: () => datos.render(),
   calibracion: () => calibracion.render(),
   politicas: () => politicasVista.render(),

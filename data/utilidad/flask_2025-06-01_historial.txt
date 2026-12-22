@@ -1,0 +1,57 @@
+@@e9741288637e0d9abe95311247b4842a017f7d5c|2025-06-08
+
+M	src/flask/ctx.py
+M	src/flask/helpers.py
+M	src/flask/sansio/app.py
+M	src/flask/sansio/scaffold.py
+M	src/flask/sessions.py
+M	src/flask/testing.py
+@@211cce038ab6354a15a76b2c7f98fa98bfc9e6a3|2025-06-09
+
+M	docs/conf.py
+@@85c5d93cbd049c4bd0679c36fd1ddcae8c37b642|2025-06-12
+
+M	docs/conf.py
+@@ed1c9e953e2d67c0994e32e6c8d878291e36d4f7|2025-08-19
+
+M	src/flask/sansio/app.py
+M	src/flask/sansio/blueprints.py
+M	tests/test_blueprints.py
+M	tests/test_templating.py
+@@330123258e8c3dc391cbe55ab1ed94891ca83af3|2025-08-19
+
+M	src/flask/helpers.py
+M	src/flask/sansio/app.py
+M	src/flask/sansio/blueprints.py
+M	src/flask/templating.py
+M	src/flask/testing.py
+M	tests/test_helpers.py
+M	tests/test_testing.py
+@@adf363679da2d9a5ddc564bb2da563c7ca083916|2025-09-19
+
+M	src/flask/app.py
+M	src/flask/cli.py
+M	src/flask/ctx.py
+M	src/flask/debughelpers.py
+M	src/flask/globals.py
+M	src/flask/helpers.py
+M	src/flask/json/__init__.py
+M	src/flask/sansio/app.py
+M	src/flask/sansio/scaffold.py
+M	src/flask/templating.py
+M	src/flask/testing.py
+M	tests/conftest.py
+M	tests/test_appctx.py
+M	tests/test_reqctx.py
+M	tests/test_session_interface.py
+M	tests/test_testing.py
+@@70d04b5a2620705011e65f79ccfd52caa86f5d6a|2025-11-17
+
+M	src/flask/app.py
+M	src/flask/ctx.py
+M	src/flask/templating.py
+M	tests/test_reqctx.py
+M	tests/test_subclassing.py
+@@96a01e420b741c59af59301f15612fde39bfb39d|2025-11-17
+
+M	src/flask/sessions.py

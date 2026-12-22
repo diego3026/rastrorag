@@ -1,0 +1,36 @@
+@@f8bec2f7ca9d7c03981a12ff8866a9b3923f1699|2026-01-30
+
+M	setup.py
+M	src/requests/__init__.py
+M	src/requests/_internal_utils.py
+M	src/requests/adapters.py
+M	src/requests/auth.py
+M	src/requests/certs.py
+M	src/requests/exceptions.py
+M	src/requests/help.py
+M	src/requests/hooks.py
+M	src/requests/models.py
+M	src/requests/sessions.py
+M	src/requests/utils.py
+M	tests/test_lowlevel.py
+M	tests/test_requests.py
+M	tests/test_testserver.py
+@@cb2c800518423e0042789ab09f8f6e719428a444|2026-01-30
+
+M	setup.py
+@@0c2bbe73982a70623fb81bf16b2507ea0ca80b99|2026-02-06
+
+M	setup.py
+@@47914226c2968802f2cdee3f6f0f6e06e4472f64|2026-02-12
+
+M	src/requests/utils.py
+M	tests/test_utils.py
+@@5f338446f9eabd956e7e132668f330d9de4fc368|2026-02-13
+
+M	src/requests/sessions.py
+@@5e7cb71cd719394f8fc56ea55da3f58bb22ae2b6|2026-02-13
+
+M	src/requests/__version__.py
+@@4bd79e397304d46dfccd76f36c07f66c0295ff82|2026-02-22
+
+M	src/requests/__init__.py

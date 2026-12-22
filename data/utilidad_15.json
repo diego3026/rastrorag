@@ -1,0 +1,133 @@
+{
+ "Dmax": 0.24527565205683582,
+ "horizonte": 180,
+ "ventanas": [
+  {
+   "repo": "requests",
+   "t0": "2025-06-01",
+   "umbral": 0,
+   "calendario": 0,
+   "reindex": 0,
+   "reindexCal": 0
+  },
+  {
+   "repo": "requests",
+   "t0": "2025-09-01",
+   "umbral": 1,
+   "calendario": 30,
+   "reindex": 1,
+   "reindexCal": 1
+  },
+  {
+   "repo": "requests",
+   "t0": "2025-12-01",
+   "umbral": 4,
+   "calendario": 64,
+   "reindex": 4,
+   "reindexCal": 4
+  },
+  {
+   "repo": "flask",
+   "t0": "2025-06-01",
+   "umbral": 1,
+   "calendario": 71,
+   "reindex": 1,
+   "reindexCal": 1
+  },
+  {
+   "repo": "flask",
+   "t0": "2025-09-01",
+   "umbral": 1,
+   "calendario": 17,
+   "reindex": 1,
+   "reindexCal": 1
+  },
+  {
+   "repo": "flask",
+   "t0": "2025-12-01",
+   "umbral": 0,
+   "calendario": 0,
+   "reindex": 0,
+   "reindexCal": 0
+  },
+  {
+   "repo": "fastapi",
+   "t0": "2025-06-01",
+   "umbral": 0,
+   "calendario": 0,
+   "reindex": 0,
+   "reindexCal": 0
+  },
+  {
+   "repo": "fastapi",
+   "t0": "2025-09-01",
+   "umbral": 3,
+   "calendario": 31,
+   "reindex": 3,
+   "reindexCal": 3
+  },
+  {
+   "repo": "fastapi",
+   "t0": "2025-12-01",
+   "umbral": 3,
+   "calendario": 93,
+   "reindex": 3,
+   "reindexCal": 3
+  },
+  {
+   "repo": "commons-lang",
+   "t0": "2025-06-01",
+   "umbral": 5,
+   "calendario": 31,
+   "reindex": 5,
+   "reindexCal": 5
+  },
+  {
+   "repo": "commons-lang",
+   "t0": "2025-09-01",
+   "umbral": 2,
+   "calendario": 42,
+   "reindex": 2,
+   "reindexCal": 2
+  },
+  {
+   "repo": "commons-lang",
+   "t0": "2025-12-01",
+   "umbral": 2,
+   "calendario": 43,
+   "reindex": 2,
+   "reindexCal": 2
+  },
+  {
+   "repo": "django",
+   "t0": "2025-06-01",
+   "umbral": 0,
+   "calendario": 0,
+   "reindex": 0,
+   "reindexCal": 0
+  },
+  {
+   "repo": "django",
+   "t0": "2025-09-01",
+   "umbral": 0,
+   "calendario": 0,
+   "reindex": 0,
+   "reindexCal": 0
+  },
+  {
+   "repo": "django",
+   "t0": "2025-12-01",
+   "umbral": 0,
+   "calendario": 0,
+   "reindex": 0,
+   "reindexCal": 0
+  }
+ ],
+ "total": {
+  "umbral": 22,
+  "calendario": 422,
+  "mejor": 9,
+  "igual": 6,
+  "peor": 0
+ }
+}

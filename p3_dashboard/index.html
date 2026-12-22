@@ -222,8 +222,21 @@ git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01
   <!-- ============ MÉTRICAS · M7 ============ -->
   <section data-vista="metricas" id="m7" class="hoja">
     <div class="scroll"><table id="tbl-metricas"></table></div>
+    <h3 class="sub">Utilidad en las 15 ventanas medidas</h3>
+    <div class="scroll"><table id="tbl-util15"></table></div>
+    <h3 class="sub">Sensibilidad ±20 %: qué parámetro cambia la conclusión</h3>
+    <div class="scroll"><table id="tbl-sens"></table></div>
     <h3 class="sub">Pruebas automáticas</h3>
     <div class="scroll"><table id="tbl-tests"><tr><td>Corriendo…</td></tr></table></div>
+  </section>
+
+  <!-- ============ CONTROL · M4 ============ -->
+  <section data-vista="control" id="m4c" class="hoja">
+    <p class="nota" id="ctl-objetivo"></p>
+    <div class="bloque"><h3>Costo total J según el nivel de alerta</h3><div id="ctl-graf"></div></div>
+    <h3 class="sub">Caso base frente a intervención</h3>
+    <div class="scroll"><table id="tbl-ctl"></table></div>
+    <p class="nota">Siguiente versión (v2, marzo de 2027): control por inducción al punto fijo (FPIC) sobre el intervalo entre reindexaciones, comparado con esta regla de umbral con la misma condición inicial, métrica y costo.</p>
   </section>
 
   <!-- ============ ROADMAP · M8 ============ -->

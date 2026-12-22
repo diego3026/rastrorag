@@ -1,0 +1,150 @@
+{
+ "nominal": {
+  "adopta": true,
+  "Pmax": 11.84,
+  "Dmax": 0.245,
+  "thetaT": 0.501
+ },
+ "filas": [
+  {
+   "parametro": "c",
+   "cambio": "−20 %",
+   "valor": 0.04,
+   "adopta": true,
+   "Pmax": 14.8,
+   "Dmax": 0.245,
+   "thetaT": 0.501,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "c",
+   "cambio": "+20 %",
+   "valor": 0.06,
+   "adopta": true,
+   "Pmax": 9.87,
+   "Dmax": 0.245,
+   "thetaT": 0.501,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "gamma",
+   "cambio": "−20 %",
+   "valor": 0.32,
+   "adopta": true,
+   "Pmax": 15.66,
+   "Dmax": 0.307,
+   "thetaT": 0.504,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "gamma",
+   "cambio": "+20 %",
+   "valor": 0.48,
+   "adopta": true,
+   "Pmax": 9.52,
+   "Dmax": 0.204,
+   "thetaT": 0.499,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "q0",
+   "cambio": "−20 %",
+   "valor": 0.44,
+   "adopta": true,
+   "Pmax": 63.02,
+   "Dmax": 0.245,
+   "thetaT": 0.376,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "q0",
+   "cambio": "+20 %",
+   "valor": 0.66,
+   "adopta": false,
+   "Pmax": null,
+   "Dmax": 0.245,
+   "thetaT": null,
+   "cambiaConclusion": true
+  },
+  {
+   "parametro": "a",
+   "cambio": "−20 %",
+   "valor": 1.6,
+   "adopta": true,
+   "Pmax": 11.84,
+   "Dmax": 0.245,
+   "thetaT": 0.501,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "a",
+   "cambio": "+20 %",
+   "valor": 2.4,
+   "adopta": true,
+   "Pmax": 11.84,
+   "Dmax": 0.245,
+   "thetaT": 0.501,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "b",
+   "cambio": "−20 %",
+   "valor": 0.16,
+   "adopta": true,
+   "Pmax": 11.84,
+   "Dmax": 0.245,
+   "thetaT": 0.501,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "b",
+   "cambio": "+20 %",
+   "valor": 0.24,
+   "adopta": true,
+   "Pmax": 11.84,
+   "Dmax": 0.245,
+   "thetaT": 0.501,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "theta",
+   "cambio": "−20 %",
+   "valor": 0.44,
+   "adopta": false,
+   "Pmax": 11.84,
+   "Dmax": 0.696,
+   "thetaT": 0.501,
+   "cambiaConclusion": true
+  },
+  {
+   "parametro": "theta",
+   "cambio": "+20 %",
+   "valor": 0.66,
+   "adopta": true,
+   "Pmax": 11.84,
+   "Dmax": -0.206,
+   "thetaT": 0.501,
+   "cambiaConclusion": false
+  },
+  {
+   "parametro": "Qstar",
+   "cambio": "−20 %",
+   "valor": 0.4879,
+   "adopta": false,
+   "Pmax": null,
+   "Dmax": -0.318,
+   "thetaT": null,
+   "cambiaConclusion": true
+  },
+  {
+   "parametro": "Qstar",
+   "cambio": "+20 %",
+   "valor": 0.7318,
+   "adopta": true,
+   "Pmax": 47.99,
+   "Dmax": 0.621,
+   "thetaT": 0.466,
+   "cambiaConclusion": false
+  }
+ ]
+}

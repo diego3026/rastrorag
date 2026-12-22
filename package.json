@@ -10,7 +10,8 @@
     "build": "vite build --config p3_dashboard/vite.config.js",
     "preview": "vite preview --config p3_dashboard/vite.config.js",
     "test": "vitest run",
-    "metricas": "node scripts/calcular_metricas.mjs"
+    "metricas": "node scripts/calcular_metricas.mjs",
+    "evidencia": "node scripts/control_J.mjs && node scripts/utilidad_15.mjs && node scripts/sensibilidad_20.mjs && cp data/control_J.json data/utilidad_15.json data/sensibilidad_20.json p3_dashboard/data/"
   },
   "devDependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",
