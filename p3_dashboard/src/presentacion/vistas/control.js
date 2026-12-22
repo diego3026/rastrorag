@@ -1,6 +1,7 @@
 /* Vista M4 · Control: objetivo de control J(θ), caso base frente a intervención y robustez.
  * Datos: p3_dashboard/data/control_J.json (escrito por scripts/control_J.mjs vía `npm run evidencia`). */
 import CJ from "../../../data/control_J.json";
+import LC from "../../../data/lazo_cerrado.json";
 
 const $ = (s) => document.querySelector(s);
 const f = (x, d = 2) => (x === null || x === undefined || !isFinite(x) ? "—" : x.toFixed(d).replace(".", ","));
@@ -46,6 +47,10 @@ export const control = {
       <tr><td>Costo: reindexaciones por día</td><td class="num">${f(base.costo, 3)}</td><td class="num">${f(rob.costo, 3)}</td><td class="num">${pct(rob.costo, base.costo)}</td></tr>
       <tr><td><b>Costo total J</b></td><td class="num">${f(base.J, 3)}</td><td class="num"><b>${f(rob.J, 3)}</b></td><td class="num"><b>${pct(rob.J, base.J)}</b></td></tr>
       <tr><td colspan="4" class="nota">La intervención paga más reindexaciones a cambio de más confianza; el balance total mejora. Óptimo por γ: ${GAMMAS.map((g) => `θ* = ${f(CJ.out[g].best.th, 2)} con γ = ${g.replace(".", ",")}`).join(" · ")}. Regla robusta (min-máx sobre γ): θ = ${f(CJ.robusto.th, 2)}, peor J = ${f(CJ.robusto.Jmax, 3)}. Fuente: <code>data/control_J.json</code> · <code>npm run evidencia</code>.</td></tr>`;
+    const nom = { "abierto_calendario_7d": "Lazo abierto · cada 7 días", "abierto_calendario_tau*": `Lazo abierto · cada τ* = ${f(LC.tau_star, 2)} días`, "cerrado_FPIC_N1": "Lazo cerrado · FPIC N = 1", "cerrado_FPIC_N2": "Lazo cerrado · FPIC N = 2", "cerrado_umbral_0.57": "Lazo cerrado · umbral 0,57 con git diff" };
+    $("#tbl-lazo").innerHTML = `<tr><th>Estrategia (ráfagas ×6, misma condición inicial)</th><th class="num">J</th><th class="num">Reindexaciones</th><th class="num">Días sobre el límite</th><th>¿Se apaga la confianza?</th></tr>` +
+      Object.keys(nom).map((k) => { const r = LC.comparacion[k]; return `<tr><td>${nom[k]}</td><td class="num">${f(r.J, 3)}</td><td class="num">${r.reindex}</td><td class="num">${f(r.dias_viejos, 0)}</td><td>${r.apagado ? '<span class="sem mal">sí</span>' : "no"}</td></tr>`; }).join("") +
+      `<tr><td colspan="5" class="nota">Ley FPIC: τ(k) = (τ̂(k) + N·τ*)/(N + 1), con τ̂ estimado del desfase medido (ruido 10 %, retardo 1 día). Estabilidad: punto fijo del mapa de Poincaré T* = ${f(LC.estabilidad.T_punto_fijo, 3)}, pendiente λ = ${f(LC.estabilidad.pendiente_lambda, 2)} (estable). Histéresis k_h = 3: el piso sube de ${f(LC.histeresis[0].theta_T_sim, 3)} a ${f(LC.histeresis.at(-1).theta_T_sim, 3)}; el nivel 0,57 no se afecta. Fuente: <code>data/lazo_cerrado.json</code> · <code>p1_modelo/lazo_cerrado.py</code>.</td></tr>`;
   },
 };
 export default control;

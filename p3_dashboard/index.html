@@ -236,7 +236,9 @@ git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01
     <div class="bloque"><h3>Costo total J según el nivel de alerta</h3><div id="ctl-graf"></div></div>
     <h3 class="sub">Caso base frente a intervención</h3>
     <div class="scroll"><table id="tbl-ctl"></table></div>
-    <p class="nota">Siguiente versión (v2, marzo de 2027): control por inducción al punto fijo (FPIC) sobre el intervalo entre reindexaciones, comparado con esta regla de umbral con la misma condición inicial, métrica y costo.</p>
+    <h3 class="sub">Lazo abierto frente a lazo cerrado (FPIC)</h3>
+    <div class="scroll"><table id="tbl-lazo"></table></div>
+    <p class="nota"><b>Una línea:</b> mantengo la confianza del equipo sobre el piso θ<sub>T</sub> = 0,501 moviendo el momento de reindexar, ante ráfagas de commits, con el menor costo J. El 0,501 es el piso; el 0,57 es el punto recomendado.</p>
   </section>
 
   <!-- ============ ROADMAP · M8 ============ -->

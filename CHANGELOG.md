@@ -10,8 +10,9 @@ Formato semver (Agregado, Cambiado, Corregido).
 - `npm run evidencia`, `DUE_DILIGENCE.md`, `LEEME.md`, Reporte v1 (`reporte/`) y pitch v3.0.0 con la estructura de la guía Shark Tank.
 ### Cambiado
 - La utilidad deja de apoyarse en 3 ventanas y pasa a las 15 medidas; las cifras del pitch (fastapi 93 → 3, flask 17 → 1, requests 0 → 0) se mantienen y ahora tienen prueba automática.
+- Condiciones del Chair (Ficha T3): protocolo preregistrado de las 50 preguntas para γ (`p1_modelo/protocolo_gamma.md`); lazo cerrado FPIC con estabilidad (λ = 0,75), robustez ±20 %, saturación, ruido y retardo; barrido de histéresis (`p1_modelo/lazo_cerrado.py`, `data/lazo_cerrado.json`, Fig. LC1); tabla de lazo abierto frente a cerrado en el módulo Control; cifras alineadas (R = 0,525; app 1.5.0; 19 pruebas; 0,501 piso frente a 0,57 recomendado; el 25 % es el límite con θ = 0,55 y con 0,57 la alerta se dispara al 16 %); Reporte v1.1.0; Ficha T3 respondida.
 ### Pendiente (v+1)
-- DOI de Zenodo; calibración de γ (TRL 5, 15-mar-2027); FPIC (v2); sombra digital (TRL 6, 30-jun-2027).
+- DOI de Zenodo; calibración de γ (TRL 5, 15-mar-2027); FPIC con ráfagas reales y validación dejando un repo fuera; sombra digital (TRL 6, 30-jun-2027).
 ### Razón
 - Due diligence W3-3: cada cifra del pitch debe reproducirse con el código etiquetado; tips de Nodito 01–08.
 

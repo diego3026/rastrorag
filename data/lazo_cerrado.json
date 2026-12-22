@@ -1,0 +1,201 @@
+{
+ "parametros": {
+  "c": 0.05,
+  "gamma": 0.4,
+  "q0": 0.55,
+  "a": 2.0,
+  "b": 0.2,
+  "eps": 0.0001,
+  "Qstar": 0.6098306434905543
+ },
+ "theta": 0.57,
+ "lambda_costo": 0.5,
+ "tau_star": 3.565,
+ "comparacion": {
+  "abierto_calendario_7d": {
+   "Tbar": 0.115,
+   "perd": 0.8078,
+   "costo": 0.1443,
+   "J": 0.88,
+   "dias_viejos": 168.2,
+   "apagado": true,
+   "reindex": 44
+  },
+  "abierto_calendario_tau*": {
+   "Tbar": 0.3253,
+   "perd": 0.4564,
+   "costo": 0.2787,
+   "J": 0.5957,
+   "dias_viejos": 33.8,
+   "apagado": false,
+   "reindex": 85
+  },
+  "cerrado_umbral_0.57": {
+   "Tbar": 0.3844,
+   "perd": 0.3575,
+   "costo": 0.3541,
+   "J": 0.5346,
+   "dias_viejos": 13.1,
+   "apagado": false,
+   "reindex": 108
+  },
+  "cerrado_FPIC_N0": {
+   "Tbar": 0.3404,
+   "perd": 0.431,
+   "costo": 0.3082,
+   "J": 0.5851,
+   "dias_viejos": 34.8,
+   "apagado": false,
+   "reindex": 94
+  },
+  "cerrado_FPIC_N1": {
+   "Tbar": 0.3459,
+   "perd": 0.4219,
+   "costo": 0.2885,
+   "J": 0.5661,
+   "dias_viejos": 31.8,
+   "apagado": false,
+   "reindex": 88
+  },
+  "cerrado_FPIC_N2": {
+   "Tbar": 0.3396,
+   "perd": 0.4325,
+   "costo": 0.2885,
+   "J": 0.5767,
+   "dias_viejos": 33.8,
+   "apagado": false,
+   "reindex": 88
+  },
+  "cerrado_FPIC_N4": {
+   "Tbar": 0.3309,
+   "perd": 0.447,
+   "costo": 0.282,
+   "J": 0.588,
+   "dias_viejos": 35.1,
+   "apagado": false,
+   "reindex": 86
+  },
+  "cerrado_FPIC_N8": {
+   "Tbar": 0.3299,
+   "perd": 0.4486,
+   "costo": 0.2852,
+   "J": 0.5912,
+   "dias_viejos": 32.8,
+   "apagado": false,
+   "reindex": 87
+  }
+ },
+ "estabilidad": {
+  "T_punto_fijo": 0.3854,
+  "pendiente_lambda": 0.7531,
+  "estable": true,
+  "N_minimo_FPIC": 0
+ },
+ "robustez": [
+  {
+   "caso": "gamma −20 %",
+   "J_fpic": 0.558,
+   "J_umbral": 0.4953,
+   "J_calendario": 0.7255,
+   "apaga_fpic": false,
+   "apaga_umbral": false,
+   "apaga_calendario": false
+  },
+  {
+   "caso": "gamma +20 %",
+   "J_fpic": 0.6114,
+   "J_umbral": 0.5677,
+   "J_calendario": 1.0042,
+   "apaga_fpic": false,
+   "apaga_umbral": false,
+   "apaga_calendario": true
+  },
+  {
+   "caso": "q0 −20 %",
+   "J_fpic": 0.2982,
+   "J_umbral": 0.3037,
+   "J_calendario": 0.3647,
+   "apaga_fpic": false,
+   "apaga_umbral": false,
+   "apaga_calendario": false
+  },
+  {
+   "caso": "q0 +20 %",
+   "nota": "no aplica: el equipo exige más calidad (q0) de la que el asistente puede dar (Q*); ningún control evita el abandono"
+  },
+  {
+   "caso": "c −20 %",
+   "J_fpic": 0.5612,
+   "J_umbral": 0.4983,
+   "J_calendario": 0.7515,
+   "apaga_fpic": false,
+   "apaga_umbral": false,
+   "apaga_calendario": false
+  },
+  {
+   "caso": "c +20 %",
+   "J_fpic": 0.6082,
+   "J_umbral": 0.566,
+   "J_calendario": 0.9822,
+   "apaga_fpic": false,
+   "apaga_umbral": false,
+   "apaga_calendario": true
+  },
+  {
+   "caso": "saturación τ ≤ 4 días",
+   "J_fpic": 0.5763,
+   "apaga_fpic": false,
+   "dias_viejos": 33.7
+  },
+  {
+   "caso": "ruido 30 %",
+   "J_fpic": 0.6075,
+   "apaga_fpic": false,
+   "dias_viejos": 48.5
+  },
+  {
+   "caso": "retardo 3 días",
+   "J_fpic": 0.591,
+   "apaga_fpic": false,
+   "dias_viejos": 32.3
+  }
+ ],
+ "histeresis": [
+  {
+   "k_h": 1.0,
+   "theta_T_sim": 0.5092,
+   "T_fijo": 0.3854,
+   "lambda": 0.7531,
+   "J_umbral_0.57": 0.5346,
+   "apaga_umbral_0.57": false,
+   "J_calendario_7d": 0.88
+  },
+  {
+   "k_h": 1.5,
+   "theta_T_sim": 0.5155,
+   "T_fijo": 0.3854,
+   "lambda": 0.7531,
+   "J_umbral_0.57": 0.5346,
+   "apaga_umbral_0.57": false,
+   "J_calendario_7d": 0.9491
+  },
+  {
+   "k_h": 2.0,
+   "theta_T_sim": 0.5194,
+   "T_fijo": 0.3854,
+   "lambda": 0.7531,
+   "J_umbral_0.57": 0.5347,
+   "apaga_umbral_0.57": false,
+   "J_calendario_7d": 1.0025
+  },
+  {
+   "k_h": 3.0,
+   "theta_T_sim": 0.5245,
+   "T_fijo": 0.3854,
+   "lambda": 0.7531,
+   "J_umbral_0.57": 0.5349,
+   "apaga_umbral_0.57": false,
+   "J_calendario_7d": 1.048
+  }
+ ]
+}

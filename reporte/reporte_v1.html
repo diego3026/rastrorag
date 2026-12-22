@@ -25,7 +25,7 @@ figure{margin:2mm 0 3mm;break-inside:avoid} figure img{width:100%} figcaption{fo
 
 <h1>RastroRAG · Reporte técnico v1</h1>
 <div class="meta">Diego David Oñate Acuña · E11 · Modelado y Simulación 2026-II · Maestría en Ingeniería, Universidad del Magdalena<br>
-MS26_E11_Reporte_v1.0.0_2026-12-22 · Modelo RastroRAG-Core 1.0.0 · Brújula RastroRAG 1.5.0 · TRL 4 · github.com/diego3026/rastrorag · Licencia MIT</div>
+MS26_E11_Reporte_v1.0.0_2026-12-22 · Modelo RastroRAG-Core 1.0.0 · Brújula RastroRAG 1.5.0 · v1.1 · TRL 4 · github.com/diego3026/rastrorag · Licencia MIT</div>
 
 <div class="res"><b>Resumen.</b> Un asistente de IA que responde sobre el código de un equipo (RAG) consulta una copia del código, el índice, que envejece con cada commit. RastroRAG modela el desfase del índice, la calidad de recuperación y la confianza del equipo, con reindexación cuando la calidad cae a un nivel de alerta θ. El modelo predice que la confianza no decae de forma gradual sino que se apaga en un umbral (θ<sub>T</sub> = 0,501; 11,8 días máximos sin reindexar con parámetros de ejemplo). En 15 ventanas reales de 5 repositorios, reindexar por umbral en lugar de por calendario, con el mismo número de reindexaciones, reduce los días sobre el límite de 422 a 22. El objetivo de control J recomienda θ = 0,57, un 21 % mejor que la regla de partida y robusto en γ ∈ [0,2; 0,8]. La parte humana (confianza) sigue sin validar.</div>
 
@@ -69,6 +69,18 @@ D⁺ = 0  si  Q ≤ θ  y  t − t_último ≥ τ   reindexación</div>
 <tr><td><b>J</b></td><td class="n">0,610</td><td class="n"><b>0,482</b></td><td class="n"><b>−21 %</b></td></tr>
 <tr><td colspan="4" style="font-size:8.6pt;color:#4E6660">Robustez: θ* = 0,59 / 0,58 / 0,57 para γ = 0,2 / 0,4 / 0,8; regla min-máx θ = 0,57 (peor J = 0,630).</td></tr></table></div>
 <p><b>Sensibilidad ±20 %</b> (uno a la vez, <code>data/sensibilidad_20.json</code>): la conclusión «el equipo adopta con θ = 0,55» cambia solo con q0 +20 %, Q* −20 % o θ −20 %. Robustez global R = 0,525 (en rojo, umbral 0,9): el punto de operación queda cerca de la frontera θ<sub>T</sub>. <b>Siguiente paso (v2):</b> FPIC sobre el intervalo entre reindexaciones, comparado con esta regla con la misma condición inicial, métrica y costo.</p>
+
+<h2>5b. Lazo cerrado (FPIC), histéresis y protocolo para γ</h2>
+<p><b>Lazo:</b> mantengo la confianza T sobre el piso θ<sub>T</sub> = 0,501 moviendo el momento de reindexar (perilla τ o θ), ante ráfagas de commits, con el menor J. Ley FPIC: τ(k) = (τ̂(k) + N·τ*)/(N + 1), τ̂ estimado del desfase medido (ruido 10 %, retardo 1 día), τ* = 3,56 días. Misma condición inicial, perturbación (ráfagas ×6, 4 días cada 45) y métrica.</p>
+<div class="dos"><figure><img src="../p1_modelo/figs/LC1_lazo.png"><figcaption>Fig. R5 · Lazo abierto (cada 7 días) frente a cerrado (FPIC N = 2). <code>p1_modelo/lazo_cerrado.py</code>.</figcaption></figure>
+<table><tr><th>Estrategia</th><th class="n">J</th><th class="n">Reindex.</th><th class="n">Días sobre límite</th></tr>
+<tr><td>Abierto, cada 7 días (se apaga)</td><td class="n">0,880</td><td class="n">44</td><td class="n">168</td></tr>
+<tr><td>Abierto, cada τ*</td><td class="n">0,596</td><td class="n">85</td><td class="n">34</td></tr>
+<tr><td>FPIC N = 1</td><td class="n">0,566</td><td class="n">88</td><td class="n">32</td></tr>
+<tr><td>Umbral 0,57 con <code>git diff</code></td><td class="n"><b>0,535</b></td><td class="n">108</td><td class="n">13</td></tr>
+<tr><td colspan="4" style="font-size:8.6pt;color:#4E6660">Estabilidad: punto fijo del mapa de Poincaré T* = 0,385, λ = 0,75 (estable). Robustez ±20 % en γ, c y q0−: ni FPIC ni el umbral apagan la confianza; el calendario semanal sí con γ o c +20 %. Saturación, ruido 30 % y retardo 3 días: sin apagado.</td></tr></table></div>
+<p><b>Histéresis</b> (pérdida k<sub>h</sub> veces más rápida que la ganancia): el piso sube de 0,509 a 0,524 con k<sub>h</sub> = 3 y el nivel 0,57 no se afecta. <b>Conclusión:</b> la mejor ley es el umbral sobre D medido con <code>git diff</code>; FPIC con N = 1 sirve si solo se puede programar por intervalos y mejora 5 % al calendario equivalente. <b>Protocolo para γ</b> (preregistrado): índice congelado en flask y fastapi, 50 preguntas con respuesta conocida, recall@5 en 6 cortes, ajuste Q/Q* = 1 − γD con bootstrap; éxito si el IC 95 % mide menos de 0,15 (<code>p1_modelo/protocolo_gamma.md</code>).</p>
+<p><b>Cifras alineadas:</b> robustez R = 0,525 (0,53 en la lámina es redondeo); app 1.5.0; 19 pruebas. El «1 de cada 4 archivos» es el límite con θ = 0,55; con el nivel recomendado 0,57 la alerta se dispara al 16 % (1 de cada 6). <b>0,501 es el piso donde el equipo abandona; 0,57 es el punto recomendado dentro de la zona de adopción.</b></p>
 
 <h2>6. Madurez y límites</h2>
 <p><b>TRL 4</b>: verificado ×2, contrastado con la literatura, métricas y utilidad en datos reales. <b>Hito TRL 5</b> (15-mar-2027): calibrar γ con un índice congelado y 50 preguntas con respuesta conocida en 2 repositorios (IC 95 % de ancho &lt; 0,15). <b>Hito TRL 6</b> (30-jun-2027): alerta en vivo leyendo <code>git diff</code> de un equipo real.</p>
