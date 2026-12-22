@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Reporte v1 · RastroRAG · MS26_E11</title>
+<style>
+@font-face{font-family:S;src:url(../design-system/fuentes/schibsted-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:S;font-weight:600;src:url(../design-system/fuentes/schibsted-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:S;font-weight:800;src:url(../design-system/fuentes/schibsted-grotesk-latin-800-normal.woff2)}
+@page{size:A4;margin:16mm 17mm}
+body{font-family:S,Arial,sans-serif;color:#10302A;font-size:10.6pt;line-height:1.45;margin:0}
+h1{font-size:21pt;font-weight:800;margin:0 0 1mm;line-height:1.15}
+h2{font-size:13pt;font-weight:800;color:#0E6B66;margin:5mm 0 1.5mm;break-after:avoid}
+h3{font-size:11pt;margin:3mm 0 1mm;break-after:avoid}
+p{margin:0 0 2.2mm} ul{margin:0 0 2.2mm;padding-left:5mm} li{margin-bottom:1mm}
+.meta{color:#4E6660;font-size:9.3pt;border-bottom:2px solid #0E6B66;padding-bottom:3mm;margin-bottom:3mm}
+.res{background:#EAF1EE;border-left:4px solid #E0A13A;padding:3mm 4mm;border-radius:0 6px 6px 0;margin:2mm 0 3mm}
+table{border-collapse:collapse;width:100%;font-size:9.3pt;margin:1mm 0 3mm;break-inside:avoid}
+th{background:#10302A;color:#fff;text-align:left;padding:1.5mm 2mm;font-weight:600} td{padding:1.4mm 2mm;border-bottom:1px solid #DCE5E0;vertical-align:top}
+td.n,th.n{text-align:right}
+code{font-family:monospace;font-size:8.8pt}
+.eq{font-family:monospace;font-size:9.6pt;background:#F4F7F5;padding:2.5mm 4mm;border-radius:6px;margin:1mm 0 3mm;white-space:pre}
+figure{margin:2mm 0 3mm;break-inside:avoid} figure img{width:100%} figcaption{font-size:8.6pt;color:#4E6660}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.pie{color:#84978F;font-size:8.4pt;margin-top:4mm;border-top:1px solid #DCE5E0;padding-top:2mm}
+.borr{border:1px dashed #C2780F;padding:2.5mm 3.5mm;border-radius:6px}
+</style></head><body>
+
+<h1>RastroRAG · Reporte técnico v1</h1>
+<div class="meta">Diego David Oñate Acuña · E11 · Modelado y Simulación 2026-II · Maestría en Ingeniería, Universidad del Magdalena<br>
+MS26_E11_Reporte_v1.0.0_2026-12-22 · Modelo RastroRAG-Core 1.0.0 · Brújula RastroRAG 1.5.0 · TRL 4 · github.com/diego3026/rastrorag · Licencia MIT</div>
+
+<div class="res"><b>Resumen.</b> Un asistente de IA que responde sobre el código de un equipo (RAG) consulta una copia del código, el índice, que envejece con cada commit. RastroRAG modela el desfase del índice, la calidad de recuperación y la confianza del equipo, con reindexación cuando la calidad cae a un nivel de alerta θ. El modelo predice que la confianza no decae de forma gradual sino que se apaga en un umbral (θ<sub>T</sub> = 0,501; 11,8 días máximos sin reindexar con parámetros de ejemplo). En 15 ventanas reales de 5 repositorios, reindexar por umbral en lugar de por calendario, con el mismo número de reindexaciones, reduce los días sobre el límite de 422 a 22. El objetivo de control J recomienda θ = 0,57, un 21 % mejor que la regla de partida y robusto en γ ∈ [0,2; 0,8]. La parte humana (confianza) sigue sin validar.</div>
+
+<h2>1. Pregunta Faro y quién decide</h2>
+<p><b>¿Cuántos días tolera el índice antes de que el equipo deje de confiar en el asistente, y cuándo conviene reindexar?</b> Decide el líder de ingeniería que mantiene un asistente RAG sobre el código de su equipo. La decisión es el nivel de alerta θ (o, en palabras del líder, «cada cuánto reindexar»).</p>
+
+<h2>2. Modelo v1 (híbrido)</h2>
+<div class="eq">dD/dt = c (1 − D)                    desfase del índice (fracción de archivos desactualizados)
+Q     = Q* (1 − γ D)                  calidad de recuperación
+dT/dt = ε + T [ a (Q − q0) − b T ]    confianza del equipo
+D⁺ = 0  si  Q ≤ θ  y  t − t_último ≥ τ   reindexación</div>
+<p>Trazabilidad: <code>Q()</code>, <code>fT()</code>, <code>Dmax()</code>, <code>simular()</code> y <code>analitica()</code> en <code>p1_modelo/rastro_core.js</code>; Atlas en MATLAB/Octave (<code>p2_atlas/</code>). Valores y unidades en <code>p1_modelo/supuestos.md</code>.</p>
+<table><tr><th>Supuesto</th><th>Evidencia hoy</th><th>Efecto si falla</th></tr>
+<tr><td>Tasa de cambio c constante</td><td>Falla en parte: 7 de 15 ventanas con ráfagas</td><td>El calendario subestima el riesgo → se recomienda umbral</td></tr>
+<tr><td>Calidad lineal en el desfase (γ = 0,4)</td><td>Sin calibrar</td><td>Mueve días máximos (9,5–15,7 con ±20 %)</td></tr>
+<tr><td>Calidad mínima del equipo q0 = 0,55</td><td>Supuesto</td><td>Con +20 % el equipo no adopta: cambia la conclusión</td></tr>
+<tr><td>Confianza simétrica (a, b)</td><td>Supuesto</td><td>No mueve los umbrales (±20 %); v2 agrega histéresis</td></tr></table>
+
+<h2>3. Atlas y verificación ×2</h2>
+<div class="dos">
+<figure><img src="../pitch/img/g_confianza.png"><figcaption>Fig. R1 · Sin reindexar la confianza se apaga; con θ = 0,57 se sostiene cerca de 0,40. Simulación del núcleo, parámetros de ejemplo.</figcaption></figure>
+<figure><img src="../pitch/img/A4_zonas.png"><figcaption>Fig. R2 · Lámina A4: regímenes en (c, θ). Transcrítica en θ<sub>T</sub> = 0,501, borde no suave en θ<sub>B</sub> = 0,366, punto codim 2 en c* = 0,592/día. <code>MS26_E11_Atlas_A4_codim2.m</code>.</figcaption></figure></div>
+<table><tr><th>Prueba</th><th class="n">Resultado</th><th>Archivo</th></tr>
+<tr><td>θ<sub>T</sub> analítico frente a simulación completa</td><td class="n">error 4,0·10⁻⁹</td><td><code>metricas.json</code></td></tr>
+<tr><td>Período numérico frente a analítico</td><td class="n">6,4·10⁻⁵</td><td><code>p2_atlas/README.md</code></td></tr>
+<tr><td>Reproducción de Cho y Garcia-Molina (2003), doi:10.1145/958942.958945</td><td class="n">1,3·10⁻⁷</td><td>prueba T11</td></tr>
+<tr><td>Mapa A4 frente a regiones analíticas · con paso a la mitad</td><td class="n">97,4 % · 99,9 %</td><td><code>MS26_E11_Atlas_A4_codim2.m</code></td></tr>
+<tr><td>Barridos de ida y vuelta; 3 condiciones iniciales; h y h/2</td><td class="n">sin histéresis numérica</td><td>A1–A2 · <code>metricas.json</code></td></tr></table>
+
+<h2>4. Datos reales y utilidad</h2>
+<p>Se midió c en 5 repositorios públicos (flask, fastapi, requests, django, commons-lang), 3 fechas cada uno: mediana 0,002/día, pero con ráfagas de hasta 57 % de archivos en un día. Con los comandos de «Cargar datos» se compararon las dos reglas sobre 180 días de commits reales por ventana.</p>
+<figure><img src="R3_utilidad_15.png"><figcaption><code>data/utilidad_15.json</code> · <code>scripts/utilidad_15.mjs</code> · pruebas T12–T13. El umbral gana en 9 ventanas, empata en 6 (índice que nunca llega al límite) y no pierde en ninguna. Proxy: días con más del 25 % de archivos desactualizados, no respuestas medidas.</figcaption></figure>
+
+<h2>5. Control y optimización</h2>
+<p><b>Objetivo:</b> minimizar J = pérdida de confianza + 0,5 · reindexaciones/día, con pérdida = 1 − T̄/T*<sub>fresco</sub> en los días 60–365. <b>Perilla:</b> θ. <b>Intervención:</b> pasar de θ = 0,55 a 0,57.</p>
+<div class="dos"><figure><img src="../pitch/img/g_equilibrio.png"><figcaption>Fig. R4 · J(θ) con γ = 0,4. <code>scripts/control_J.mjs</code>.</figcaption></figure>
+<table><tr><th>γ = 0,4</th><th class="n">Base 0,55</th><th class="n">0,57</th><th class="n">Cambio</th></tr>
+<tr><td>Confianza media T̄</td><td class="n">0,286</td><td class="n">0,394</td><td class="n">+38 %</td></tr>
+<tr><td>Pérdida de confianza</td><td class="n">0,523</td><td class="n">0,342</td><td class="n">−34 %</td></tr>
+<tr><td>Reindexaciones/día (costo)</td><td class="n">0,175</td><td class="n">0,279</td><td class="n">+59 %</td></tr>
+<tr><td><b>J</b></td><td class="n">0,610</td><td class="n"><b>0,482</b></td><td class="n"><b>−21 %</b></td></tr>
+<tr><td colspan="4" style="font-size:8.6pt;color:#4E6660">Robustez: θ* = 0,59 / 0,58 / 0,57 para γ = 0,2 / 0,4 / 0,8; regla min-máx θ = 0,57 (peor J = 0,630).</td></tr></table></div>
+<p><b>Sensibilidad ±20 %</b> (uno a la vez, <code>data/sensibilidad_20.json</code>): la conclusión «el equipo adopta con θ = 0,55» cambia solo con q0 +20 %, Q* −20 % o θ −20 %. Robustez global R = 0,525 (en rojo, umbral 0,9): el punto de operación queda cerca de la frontera θ<sub>T</sub>. <b>Siguiente paso (v2):</b> FPIC sobre el intervalo entre reindexaciones, comparado con esta regla con la misma condición inicial, métrica y costo.</p>
+
+<h2>6. Madurez y límites</h2>
+<p><b>TRL 4</b>: verificado ×2, contrastado con la literatura, métricas y utilidad en datos reales. <b>Hito TRL 5</b> (15-mar-2027): calibrar γ con un índice congelado y 50 preguntas con respuesta conocida en 2 repositorios (IC 95 % de ancho &lt; 0,15). <b>Hito TRL 6</b> (30-jun-2027): alerta en vivo leyendo <code>git diff</code> de un equipo real.</p>
+<p><b>Límites:</b> la confianza no está medida con personas; los 12 días usan c = 0,05/día de ejemplo; la utilidad usa un proxy de desfase; el costo por reindexación no depende aún de la representación.</p>
+
+<h2>7. Reflexión en tres roles</h2>
+<p class="borr"><b>Borrador para revisar por el autor.</b><br>
+<b>Como investigador:</b> aprendí que el resultado más fuerte no fue la bifurcación sino la medición: el supuesto de tasa constante falló en parte, y eso cambió la recomendación de calendario a umbral. Me incomoda que la confianza siga siendo un supuesto.<br>
+<b>Como quien decide (líder de ingeniería):</b> la regla «actualiza cuando cambie 1 de cada 4 archivos» se puede aplicar el lunes con un <code>git diff</code>; el costo extra de reindexar se justifica si el equipo deja de abandonar el asistente.<br>
+<b>Como comunidad (ciencia abierta):</b> todo el código, los datos de los commits y las pruebas son públicos y se reproducen con tres comandos; el uso de IA está declarado en <code>p4_portafolio/declaracion_IA.md</code>.</p>
+
+<div class="pie">Uso de IA: apoyo de Claude (Anthropic) en código, scripts y redacción; las decisiones de modelado y la verificación son del autor (ver declaración). Todas las cifras se reproducen con <code>npm test</code> y <code>npm run evidencia</code>; ver <code>DUE_DILIGENCE.md</code>.</div>
+</body></html>

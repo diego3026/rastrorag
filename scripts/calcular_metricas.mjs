@@ -52,7 +52,7 @@ const tarde = med.filter((d) => { const k = d.curva.findIndex((v) => v >= an.Dma
 
 const fecha = new Date().toISOString().slice(0, 10);
 const out = {
-  fecha, version_modelo: "1.0.0", version_app: "1.3.0",
+  fecha, version_modelo: "1.0.0", version_app: "1.5.0",
   equipo: `${os.cpus()[0]?.model?.trim() || "CPU"} · Node ${process.version}`,
   umbrales: { error: 1e-3, t95_ms: 200, robustez: 0.9, utilidad: "cambia_decision = true" },
   versiones: {

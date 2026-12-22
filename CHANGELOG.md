@@ -1,6 +1,20 @@
 # CHANGELOG
 Formato semver (Agregado, Cambiado, Corregido).
 
+## Paquete v1.1.0 · App [1.5.0] · 2026-12-22 · due diligence W3-3
+### Añadido
+- Módulo **Control (M4)** en el Dashboard: J(θ) para γ = 0,2; 0,4 y 0,8, caso base (θ = 0,55) frente a intervención (θ = 0,57) con confianza, pérdida, costo y J, y regla robusta min-máx.
+- **Utilidad en las 15 ventanas** medidas (5 repos × 3 fechas): calendario 422 días sobre el límite, umbral 22; gana en 9, empata en 6, no pierde en ninguna (`scripts/utilidad_15.mjs`, `data/utilidad/`, `data/utilidad_15.json`). Tabla en Métricas.
+- **Sensibilidad ±20 %** uno a la vez (`scripts/sensibilidad_20.mjs`, `data/sensibilidad_20.json`): la conclusión cambia solo con q0 +20 %, Q* −20 % o θ −20 %. Tabla en Métricas.
+- Pruebas **T12–T14** que recalculan las cifras del pitch (93 → 3, 17 → 1, 15 ventanas, 12 días, Dmax, θ = 0,57 y −21 %). Total: 19 pruebas.
+- `npm run evidencia`, `DUE_DILIGENCE.md`, `LEEME.md`, Reporte v1 (`reporte/`) y pitch v3.0.0 con la estructura de la guía Shark Tank.
+### Cambiado
+- La utilidad deja de apoyarse en 3 ventanas y pasa a las 15 medidas; las cifras del pitch (fastapi 93 → 3, flask 17 → 1, requests 0 → 0) se mantienen y ahora tienen prueba automática.
+### Pendiente (v+1)
+- DOI de Zenodo; calibración de γ (TRL 5, 15-mar-2027); FPIC (v2); sombra digital (TRL 6, 30-jun-2027).
+### Razón
+- Due diligence W3-3: cada cifra del pitch debe reproducirse con el código etiquetado; tips de Nodito 01–08.
+
 ## [1.4.0] · 2026-12-17 · cierre de la semana 2
 ### Añadido
 - Cabecera con «Para», «Decide» e insignia TRL leídos de `identidad.json` y `trl.json`.

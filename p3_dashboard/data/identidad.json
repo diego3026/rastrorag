@@ -4,7 +4,7 @@
   "significado_en": "Retrieval Aging Simulator for Tracking Repository Obsolescence in RAG",
   "modelo": "RastroRAG-Core v1.0.0",
   "dashboard": "Brújula RastroRAG",
-  "version_dashboard": "1.4.0",
+  "version_dashboard": "1.5.0",
   "usuario": "Líder de ingeniería que mantiene un asistente RAG sobre el código de su equipo",
   "decision": "Fijar el umbral de calidad θ (o el desfase máximo Dmax) que dispara la reindexación del índice",
   "decision_frase": "El líder de ingeniería decide cuándo reindexar el índice, cada vez que cambia el código, moviendo el umbral θ y mirando los días que tolera la confianza del equipo; si se equivoca, el equipo abandona el asistente o se gastan reindexaciones inútiles.",

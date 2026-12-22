@@ -32,7 +32,7 @@ td:first-child{font-weight:600;white-space:nowrap}
 <svg viewBox="0 0 64 64" role="img" aria-label="RastroRAG"><rect width="64" height="64" rx="14" fill="#10302A"/>
 <circle cx="9" cy="52" r="3.2" fill="#F2F5F3" opacity=".16"/><circle cx="17" cy="45" r="3.4" fill="#F2F5F3" opacity=".28"/><circle cx="24" cy="37" r="3.6" fill="#F2F5F3" opacity=".42"/><circle cx="30" cy="28.5" r="3.8" fill="#F2F5F3" opacity=".6"/><circle cx="37" cy="21" r="4" fill="#F2F5F3" opacity=".8"/><circle cx="48" cy="14" r="6.2" fill="#F2F5F3"/><circle cx="48" cy="14" r="10" fill="none" stroke="#E0A13A" stroke-width="2.4"/></svg>
 <div><h1>Manual de usuario · Brújula RastroRAG</h1>
-<div class="meta">App 1.4.0 · Modelo RastroRAG-Core 1.0.0 · TRL 4 · MS26_E11_W3_ManualUsuario_v1.0_2026-12-19 · Licencia MIT</div></div>
+<div class="meta">App 1.5.0 · Modelo RastroRAG-Core 1.0.0 · TRL 4 · MS26_E11_W3_ManualUsuario_v1.0_2026-12-19 · Licencia MIT</div></div>
 </div>
 
 <h2>1. Para qué sirve</h2>
@@ -78,7 +78,7 @@ git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01
 <img src="../../pitch/img/politicas.png" alt="Políticas"></div>
 
 <div class="paso"><div><h3><span class="num">5</span>Decide y guarda la evidencia</h3>
-<p>En <b>Métricas y pruebas</b> revisa qué tan confiable es el resultado (error frente a la solución exacta, robustez y las 16 pruebas automáticas). Luego pulsa <b>Exportar reporte</b> (barra superior) para guardar un resumen con los parámetros y la decisión, y compartirlo con tu equipo.</p></div>
+<p>En <b>Métricas y pruebas</b> revisa qué tan confiable es el resultado (error frente a la solución exacta, robustez y las 19 pruebas automáticas). Luego pulsa <b>Exportar reporte</b> (barra superior) para guardar un resumen con los parámetros y la decisión, y compartirlo con tu equipo.</p></div>
 <img src="../../pitch/img/metricas.png" alt="Métricas"></div>
 
 <h2>4. Reglas prácticas para decidir</h2>
@@ -96,6 +96,7 @@ git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01
 <tr><td>Simulación</td><td>Mover el nivel de alerta y ver calidad, confianza y días que aguanta el índice.</td></tr>
 <tr><td>Atlas</td><td>Mapa de zonas: dónde el equipo adopta el asistente y dónde lo abandona, y en qué zona estás tú.</td></tr>
 <tr><td>Versiones</td><td>Comparar la versión simple del modelo, la actual y el modelo clásico de la literatura.</td></tr>
+<tr><td>Control</td><td>Ver el nivel de alerta que mejor equilibra confianza y costo (0,57) y cuánto cambia frente al de partida.</td></tr>
 <tr><td>Cargar datos</td><td>Traer el historial de git de tu repositorio o tus mediciones de calidad.</td></tr>
 <tr><td>Calibración</td><td>Ajustar el modelo a tus datos y ver si cambia la decisión.</td></tr>
 <tr><td>Políticas</td><td>Umbral frente a calendario sobre commits reales.</td></tr>
@@ -125,7 +126,7 @@ git ls-tree -r --name-only $(git rev-list -n1 --first-parent --before=2025-09-01
 </table>
 
 <h2>8. Cómo citar y dónde reportar</h2>
-<p>Oñate Acuña, D. D. (2026). <i>RastroRAG: Brújula para decidir cuándo reindexar un asistente RAG de código</i> (v1.4.0) [Software]. Universidad del Magdalena. https://github.com/diego3026/rastrorag</p>
+<p>Oñate Acuña, D. D. (2026). <i>RastroRAG: Brújula para decidir cuándo reindexar un asistente RAG de código</i> (v1.5.0) [Software]. Universidad del Magdalena. https://github.com/diego3026/rastrorag</p>
 <p>Errores y sugerencias: pestaña <i>Issues</i> del repositorio. El código, las pruebas y los datos están en el mismo repositorio bajo licencia MIT.</p>
 <div class="caja"><b>Uso de IA:</b> este manual se redactó con apoyo de un asistente de IA (Claude) a partir de la app y del reporte del autor; el autor revisó y es responsable del contenido.</div>
 

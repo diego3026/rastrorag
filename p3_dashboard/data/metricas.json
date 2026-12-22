@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-22",
   "version_modelo": "1.0.0",
-  "version_app": "1.4.0",
+  "version_app": "1.5.0",
   "equipo": "Intel(R) Xeon(R) Processor @ 2.10GHz · Node v22.23.5",
   "umbrales": {
     "error": 0.001,
@@ -18,8 +18,8 @@
         "def": "e_rel del equilibrio T* simulado frente al analítico (índice siempre fresco)"
       },
       "tiempo": {
-        "t50_ms": 1.04,
-        "t95_ms": 2.22,
+        "t50_ms": 0.93,
+        "t95_ms": 1.84,
         "n": 20
       },
       "robustez": {
@@ -41,8 +41,8 @@
         "def": "e_rel de θ_T por bisección sobre la simulación completa frente al analítico"
       },
       "tiempo": {
-        "t50_ms": 1.28,
-        "t95_ms": 1.47,
+        "t50_ms": 0.88,
+        "t95_ms": 1.1,
         "n": 20
       },
       "robustez": {
@@ -67,8 +67,8 @@
         "def": "e_rel de la frescura media simulada frente a la fórmula publicada (1 − e^{−λI})/(λI)"
       },
       "tiempo": {
-        "t50_ms": 1.1,
-        "t95_ms": 1.36,
+        "t50_ms": 0.8,
+        "t95_ms": 1.02,
         "n": 20
       },
       "robustez": {

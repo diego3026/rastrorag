@@ -1,6 +1,6 @@
 {
   "name": "rastrorag",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "RastroRAG: modelo híbrido de desfase del índice RAG y confianza del equipo, con app de simulación, calibración y políticas",
   "type": "module",
   "license": "MIT",

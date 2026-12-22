@@ -1,6 +1,6 @@
 # RastroRAG
 
-**Paquete v1.0.0** · Modelo: **RastroRAG-Core v1.0.0** · App: **Brújula RastroRAG v1.3.0** · TRL 4
+**Paquete v1.1.0** · Modelo: **RastroRAG-Core v1.0.0** · App: **Brújula RastroRAG v1.5.0** · TRL 4 · Empieza por `LEEME.md` y `DUE_DILIGENCE.md`
 
 Tablero en línea: https://diego3026.github.io/rastrorag/
 
